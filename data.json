@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:07:18.769173+00:00",
+ "generated_at": "2026-11-29T16:28:15.004491+00:00",
  "items": [
   {
    "title": "Admin regna ancora sovrana",
@@ -112,6 +112,22 @@
    "seen_at": "2026-11-29T11:02:34.863921+00:00",
    "published_at": "2026-11-28T17:09:51+00:00",
    "batch_at": "2026-11-29T11:01:34.211737+00:00"
+  },
+  {
+   "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+   "subtitle": "Odysseus asks the oracle for the route to Ithaca and faces a blinking cursor.",
+   "original_title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+   "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+   "source": "IEEE Spectrum",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Odysseus turns to the oracle for the shortest route to Ithaca while avoiding monsters and demanding Wi-Fi, only to receive a clueless offer for a scenic detour.\n\nWhen he asks what lies beyond the known world, the machine replies with twelve sources and \"one confident island that has never existed.\"\n\nLeft with a blinking cursor after asking why knowledge matters if it has never crossed the salt sea, still polytropos, Odysseus sets out to sea and asks \"Who, then, is navigating whom?\"",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-11-29T16:28:20.257012+00:00",
+   "published_at": "2026-11-28T14:00:01+00:00",
+   "batch_at": "2026-11-29T16:28:15.004491+00:00"
   },
   {
    "title": "Il lunapark di Gasperini: la Roma gira a pieno regime",
@@ -5785,96 +5801,6 @@
    "seen_at": "2026-11-16T11:05:58.672780+00:00",
    "published_at": "2026-11-15T19:17:43+00:00",
    "batch_at": "2026-11-16T11:04:45.941438+00:00"
-  },
-  {
-   "title": "Come trasformare appunti manoscritti in PDF strutturati con Gemini, ChatGPT e Claude",
-   "subtitle": "Guida pratica per digitalizzare appunti e modificarli direttamente via AI.",
-   "original_title": "Gemini permette di trasformare gli appunti scritti a mano in PDF modificabili: come funziona",
-   "link": "https://www.geopop.it/gemini-permette-di-trasformare-gli-appunti-scritti-a-mano-in-pdf-modificabili-come-funziona/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "I chatbot basati su intelligenza artificiale come Gemini, ChatGPT e Claude permettono di convertire fotografie di appunti manoscritti in documenti PDF modificabili. L'aggiornamento recente di Gemini consente di visualizzare e modificare il file direttamente nell'interfaccia della chat prima del download, sebbene sia necessaria una verifica manuale per evitare errori di trascrizione.",
-   "bullets": [
-    "Caricare le immagini in ordine e con buona illuminazione per facilitare il riconoscimento ottico dei caratteri scritti a mano.",
-    "Utilizzare prompt dettagliati per definire la struttura del documento finale, imponendo la correzione ortografica senza alterare i contenuti originali.",
-    "Gemini permette di visualizzare e modificare i PDF generati direttamente all'interno della conversazione.",
-    "ChatGPT e Claude offrono funzionalità analoghe di trascrizione e conversione in PDF tramite l'allegato delle immagini.",
-    "Prestare attenzione alla precisione su numeri, date, formule e simboli, oltre a valutare i rischi legati alla privacy e al trattamento dei dati personali prima di caricare le immagini."
-   ],
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-11-15T14:56:22.398810+00:00",
-   "published_at": "2026-11-15T14:00:34+00:00",
-   "batch_at": "2026-11-15T14:56:07.712557+00:00"
-  },
-  {
-   "title": "Riflessioni e contrasti sulla qualità della vita urbana a Tel Aviv",
-   "subtitle": "Analisi dell'architettura, dei servizi e delle contraddizioni sociali di Tel Aviv.",
-   "original_title": "Tel Aviv è la città più bella del mondo",
-   "link": "https://ilnemico.it/blogs/news/tel-aviv-e-la-citta-piu-bella-del-mondo",
-   "source": "Il Nemico",
-   "category": "mondo",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Il testo analizza l'offerta urbana e la qualità della vita a Tel Aviv, evidenziandone l'efficienza dei servizi, l'architettura modernista in stile Bauhaus e la vivace scena culturale. Vengono tuttavia messe in luce le profonde contraddizioni sociali, i segni lasciati dal servizio militare obbligatorio e il clima di rimozione del conflitto circostante.",
-   "bullets": [
-    "Infrastrutture urbane efficienti: strade pulite, parchi sportivi diffusi, trasporti capillari e musei gratuiti.",
-    "Gestione delle acque: sistemi di drenaggio avanzati che liberano rapidamente le strade ma riversano gli eccessi fognari in mare.",
-    "Architettura e urbanistica: forte presenza di edifici in stile modernista e Bauhaus sorti su un territorio originariamente agricolo.",
-    "Tensioni latenti: episodi occasionali di stress post-traumatico tra la popolazione legati al servizio di leva obbligatorio e al contesto bellico."
-   ],
-   "relevance": 2,
-   "score": 6,
-   "seen_at": "2026-11-15T14:57:37.203527+00:00",
-   "published_at": "2026-11-15T13:53:32+00:00",
-   "batch_at": "2026-11-15T14:56:07.712557+00:00"
-  },
-  {
-   "title": "Maintaining Fitness During the Holiday Season",
-   "subtitle": "How to maintain gains with reduced training volume and high intensity.",
-   "original_title": "6 Tips for Maintaining Your Fitness Routine During the Busy Holiday Season",
-   "link": "https://www.runnersworld.com/training/a74415331/holiday-fitness-maintenance-tips/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Research shows that reducing workout time by two-thirds while maintaining intensity preserves fitness gains. Cutting training frequency to twice a week for up to 15 weeks can maintain short-term endurance and VO2 max during busy periods like the holidays.",
-   "bullets": [
-    "A 2021 study in the Journal of Strength and Conditioning Research indicates workout duration can be cut by two-thirds if intensity remains high.",
-    "Training just twice a week for up to 15 weeks maintains short-term endurance and VO2 max in active adults.",
-    "Setting a minimum baseline, such as running just one mile a day or committing to 20 minutes, lowers the barrier to starting.",
-    "Cross-training with step aerobics, jump training, or kettlebell work prevents training plateaus during the winter months."
-   ],
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-11-15T14:56:49.935387+00:00",
-   "published_at": "2026-11-15T13:00:00+00:00",
-   "batch_at": "2026-11-15T14:56:07.712557+00:00"
-  },
-  {
-   "title": "Euclid rilascia DR1-Foundation: la mappa 3D del cosmo",
-   "subtitle": "Il telescopio ESA mappa 900 milioni di galassie e 1,7 milioni di GB di dati",
-   "original_title": "Euclid sta creando la mappa 3D più grande dell’Universo: il telescopio ESA individua 900mln di galassie",
-   "link": "https://www.geopop.it/euclid-sta-creando-la-mappa-3d-piu-grande-delluniverso-il-telescopio-esa-individua-900mln-di-galassie/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Il telescopio spaziale Euclid dell'ESA ha pubblicato DR1-Foundation, il primo grande pacchetto di dati che copre 1.900 gradi quadrati di cielo in 1,7 milioni di gigabyte. Il rilascio include oltre un miliardo di oggetti celesti, tra cui 900 milioni di galassie e 60 milioni di quasar, gettando le basi per studiare la materia oscura e l'energia oscura lungo gli ultimi 10 miliardi di anni di storia cosmica.",
-   "bullets": [
-    "Il dataset DR1-Foundation raccoglie 13 mesi di osservazioni su 1.900 gradi quadrati, pari a circa il 14% della copertura prevista per l'intera missione.",
-    "Il rilascio contiene oltre 900 milioni di galassie, 60 milioni di candidati quasar, 160 milioni di spettri e 15.000 candidati lenti gravitazionali forti.",
-    "Lo strumento VIS utilizza una fotocamera da 600 megapixel nella luce visibile per registrare la morfologia delle galassie.",
-    "Lo strumento NISP opera nell'infrarosso tramite 16 sensori da 2000x2000 pixel per eseguire spettroscopia e misurare la distanza degli oggetti.",
-    "Il sistema sfrutta una combinazione di algoritmi di apprendimento automatico e il contributo di volontari tramite la piattaforma Space Warps."
-   ],
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-11-15T14:56:30.731668+00:00",
-   "published_at": "2026-11-15T12:00:11+00:00",
-   "batch_at": "2026-11-15T14:56:07.712557+00:00"
   },
   {
    "title": "Come unire competenze fotografiche e intelligenza artificiale nello sviluppo di una startup",
