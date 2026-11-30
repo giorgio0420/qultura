@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-11-30T15:05:24.522511+00:00",
+ "generated_at": "2026-11-30T16:31:56.057113+00:00",
  "items": [
+  {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "subtitle": "Open language models designed for modest hardware and deep research.",
+   "original_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Olmicro provides researchers and developers with a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters, built for research and experimentation on modest compute resources. Our largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers, supporting context lengths of up to 64K tokens through a hybrid architecture.\n\nAll models share a hybrid architecture combining 80% recurrent Gated DeltaNet layers with 20% full-attention layers, dropping positional encodings entirely. This design allows the recurrent layers to maintain a fixed-size representation of earlier tokens regardless of input length. At 65,536 tokens, Olmicro 2.7B requires just 1.55 gibibytes of context memory, roughly a fifth of what an equivalent all-attention model would require, making working with long documents feasible on laptops and consumer GPUs.\n\nPost-training experiments demonstrate that even the smallest Olmicro models can be adapted to develop stronger reasoning capabilities with relatively little compute. Applying reinforcement learning directly to each base model, without instruction tuning, at least doubled accuracy on MATH-500 across all five model sizes in just 400 training steps, with Olmicro 2.7B improving from 37.4% to 77.3%.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-11-30T16:32:16.895419+00:00",
+   "published_at": "2026-11-30T16:17:39+00:00",
+   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+  },
+  {
+   "title": "Stati Generali della Space Economy: nasce lo Smart Space Act",
+   "subtitle": "Venti tappe, dieci miliardi e un modulo lunare da costruire a Torino.",
+   "original_title": "Stati Generali della Space Economy: nasce lo Smart Space Act",
+   "link": "https://www.asi.it/2026/11/stati-generali-della-space-economy-nasce-lo-smart-space-act/",
+   "source": "Agenzia Spaziale Italiana",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Negli spazi del MiCo di Milano si sono chiusi gli Stati Generali della Space Economy con la presentazione dello Smart Space Pact, un documento di sintesi nato da un percorso di sei mesi e venti tappe che ha cucito insieme istituzioni, distretti aerospaziali, ricerca e imprese di tutta Italia.\n\nIl lavoro della plenaria si è diviso tra tavoli a porte chiuse dedicati a domanda pubblica, sicurezza, intelligenza artificiale applicata ai territori e infrastrutture orbitali, tracciando le coordinate di un settore che punta a non perdere colpi in un mercato globale in rapida evoluzione. Per farlo, come ha ricordato il Ministro Adolfo Urso, il Paese può contare su una filiera d'eccellenza che spazia dai satelliti ai sistemi di lancio, inclusi progetti concreti come il modulo abitativo lunare che ospiterà gli astronauti della missione Artemis III, tra cui l'italiano Luca Parmitano.\n\nIl testo programmatico viene ora consegnato al Comitato interministeriale e guarda dritto alla Conferenza ministeriale intermedia dell'Agenzia spaziale europea in programma a Roma, un passaggio cruciale in cui l'Italia intende far valere la propria autonomia strategica e la maturità del suo ecosistema industriale.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-11-30T16:32:32.172843+00:00",
+   "published_at": "2026-11-30T16:13:02+00:00",
+   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+  },
+  {
+   "title": "Granite Docling V2",
+   "subtitle": "Compact open vision-language models for end-to-end document conversion.",
+   "original_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Documents are far more than plain text, carrying meaning through tables, formulas, code, and reading order that conventional conversion tools routinely lose. IBM's Docling team is releasing Granite Docling V2, featuring two compact open models designed to turn any page into a complete, structured document in a single step.\n\nThe release includes a 2B model focused on maximum accuracy across dense pages and complex layouts, and a 500M model that dynamically inspects difficult areas to maintain high processing speeds. Both models output directly into DocLang, preserving every heading, table, and picture in its exact reading order.\n\nThe resulting output converts cleanly into Markdown, HTML, or JSON, making it immediately useful for search, RAG, and agents. Available under an Apache 2.0 license, the models integrate with standard stacks including Hugging Face Transformers, vLLM, and Apple silicon via MLX-VLM.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-11-30T16:32:22.210531+00:00",
+   "published_at": "2026-11-30T15:10:01+00:00",
+   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+  },
   {
    "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
    "subtitle": "Skip the OCR pipeline and search page images directly at 35 pages per second.",
@@ -224,6 +272,22 @@
    "seen_at": "2026-11-30T11:05:09.207952+00:00",
    "published_at": "2026-11-30T00:00:00+00:00",
    "batch_at": "2026-11-30T11:03:32.097665+00:00"
+  },
+  {
+   "title": "Chi paga il prezzo del decoro urbano?",
+   "subtitle": "Il capitalismo estetico plasma le città e nasconde la povertà.",
+   "original_title": "Chi paga il prezzo del decoro urbano? | La lezione di Giovanni Semi | Lucy sulla cultura",
+   "link": "https://www.youtube.com/watch?v=f6zN8AjGRV8",
+   "source": "Lucy sulla Cultura (YouTube)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il desiderio di vivere in città belle ha un costo sociale occulto, perché l'estetizzazione dello spazio urbano è un dispositivo del capitalismo per produrre desideri e rimuovere il conflitto. Il sociologo Giovanni Semi legge questa trasformazione attraverso il concetto di regime estetico di Jacques Rancière, analizzando come le immagini, gli oggetti e i quartieri definiscano chi ha diritto di abitare e raccontare la città.\n\nIl primo livello di questa estetica è visivo e si manifesta nei rendering digitali, immagini pubblicitarie che parlano al futuro mostrando una luce fredda, un verde innaturale e schiere di giovani che non faticano mai. Sono rappresentazioni ideologiche che epurano lo spazio da sporcizia, rifiuti e persone sgradevoli, istruendo il nostro desiderio a prezzo di una totale finzione.\n\nIl secondo ambito riguarda gli oggetti e l'arredo urbano, apparentemente neutri ma carichi di funzioni escludenti. Le fioriere antiterrorismo e le panchine ostili, come quelle progettate per impedire di sdraiarsi, sono armi invisibili contro i senzatetto e le popolazioni marginali. La polvere viene nascosta sotto il tappeto del design, sebbene periodicamente la realtà dei marginali torni a galla.\n\nL'ultimo fronte è quello spaziale e periferico, segnato da una doppia dinamica di stigmatizzazione e fascinazione. Le periferie sono descritte dai media come luoghi di degrado e no-go zones, ma al tempo stesso saccheggiate dalla cultura pop, dalla trap e dalla moda per estrarre immaginario e valore, rivelando che la vera creatività vive fuori dal centro. Per uscire da questa logica coloniale, conclude Semi, serve una manutenzione dei rapporti sociali e un approccio multidisciplinare capace di accogliere prospettive multiple, riducendo l'arroganza umana.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-11-30T16:33:23.945328+00:00",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "batch_at": "2026-11-30T16:31:56.057113+00:00"
   },
   {
    "title": "Marathon Training Used to Stress Me Out. This One Adjustment Changed Everything.",
