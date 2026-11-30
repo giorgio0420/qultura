@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-11-30T16:31:56.057113+00:00",
+ "generated_at": "2026-11-30T16:34:02.300845+00:00",
  "items": [
   {
    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "subtitle": "Open language models designed for modest hardware and deep research.",
+   "subtitle": "Open-source hybrid language models built for modest compute hardware.",
    "original_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
    "link": "https://huggingface.co/blog/allenai/olmicro",
    "source": "Hugging Face",
    "category": "ai",
    "kind": "rss",
    "lang": "en",
-   "summary": "Olmicro provides researchers and developers with a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters, built for research and experimentation on modest compute resources. Our largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers, supporting context lengths of up to 64K tokens through a hybrid architecture.\n\nAll models share a hybrid architecture combining 80% recurrent Gated DeltaNet layers with 20% full-attention layers, dropping positional encodings entirely. This design allows the recurrent layers to maintain a fixed-size representation of earlier tokens regardless of input length. At 65,536 tokens, Olmicro 2.7B requires just 1.55 gibibytes of context memory, roughly a fifth of what an equivalent all-attention model would require, making working with long documents feasible on laptops and consumer GPUs.\n\nPost-training experiments demonstrate that even the smallest Olmicro models can be adapted to develop stronger reasoning capabilities with relatively little compute. Applying reinforcement learning directly to each base model, without instruction tuning, at least doubled accuracy on MATH-500 across all five model sizes in just 400 training steps, with Olmicro 2.7B improving from 37.4% to 77.3%.",
+   "summary": "Building on the legacy of Pythia, Olmicro introduces a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters, designed to give researchers and developers a way to study modern language models with modest compute resources. The largest model, Olmicro 2.7B, matches strong open base models of similar size while training on substantially fewer tokens than most of its peers, and all five models support context lengths of up to 64K tokens.\n\nThe models share a hybrid architecture that combines 80% recurrent Gated DeltaNet layers with 20% full-attention layers, dispensing with positional encodings entirely. This layout drastically slashes memory usage. At 65,536 tokens, Olmicro 2.7B requires just 1.55 gibibytes of context memory, roughly a fifth of what an equivalent all-attention model would require, making working with long documents feasible on consumer GPUs.\n\nPost-training experiments show that even the smallest variants provide capable starting points for advanced reasoning research. Applying reinforcement learning directly to each base model without prior instruction tuning at least doubled accuracy on MATH-500 across all five model sizes in just 400 training steps, proving that small models can be effectively adapted with minimal compute budgets.",
    "relevance": 4,
    "score": 12,
-   "seen_at": "2026-11-30T16:32:16.895419+00:00",
+   "seen_at": "2026-11-30T16:34:22.782390+00:00",
    "published_at": "2026-11-30T16:17:39+00:00",
-   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+   "batch_at": "2026-11-30T16:34:02.300845+00:00"
   },
   {
-   "title": "Stati Generali della Space Economy: nasce lo Smart Space Act",
-   "subtitle": "Venti tappe, dieci miliardi e un modulo lunare da costruire a Torino.",
+   "title": "Stati Generali della Space Economy",
+   "subtitle": "Dal MiCo lo Smart Space Pact e la corsa italiana allo spazio",
    "original_title": "Stati Generali della Space Economy: nasce lo Smart Space Act",
    "link": "https://www.asi.it/2026/11/stati-generali-della-space-economy-nasce-lo-smart-space-act/",
    "source": "Agenzia Spaziale Italiana",
    "category": "ai",
    "kind": "rss",
    "lang": "it",
-   "summary": "Negli spazi del MiCo di Milano si sono chiusi gli Stati Generali della Space Economy con la presentazione dello Smart Space Pact, un documento di sintesi nato da un percorso di sei mesi e venti tappe che ha cucito insieme istituzioni, distretti aerospaziali, ricerca e imprese di tutta Italia.\n\nIl lavoro della plenaria si è diviso tra tavoli a porte chiuse dedicati a domanda pubblica, sicurezza, intelligenza artificiale applicata ai territori e infrastrutture orbitali, tracciando le coordinate di un settore che punta a non perdere colpi in un mercato globale in rapida evoluzione. Per farlo, come ha ricordato il Ministro Adolfo Urso, il Paese può contare su una filiera d'eccellenza che spazia dai satelliti ai sistemi di lancio, inclusi progetti concreti come il modulo abitativo lunare che ospiterà gli astronauti della missione Artemis III, tra cui l'italiano Luca Parmitano.\n\nIl testo programmatico viene ora consegnato al Comitato interministeriale e guarda dritto alla Conferenza ministeriale intermedia dell'Agenzia spaziale europea in programma a Roma, un passaggio cruciale in cui l'Italia intende far valere la propria autonomia strategica e la maturità del suo ecosistema industriale.",
+   "summary": "Milano ha ospitato la plenaria degli Stati Generali della Space Economy, chiudendo un percorso itinerante di venti tappe che ha cucito insieme istituzioni, distretti aerospaziali, centri di ricerca e finanza da Nord a Sud. L'evento ha visto la presentazione dello Smart Space Pact, un documento di indirizzo dinamico pensato per raccogliere il lavoro dei tavoli strategici dedicati alla domanda pubblica, alla sicurezza e all'intelligenza artificiale applicata ai territori.\n\nIl settore si presenta all'appuntamento con i muscoli tesi e una filiera che copre l'intera catena del valore, dai lanciatori ai moduli abitativi lunari. L'Italia ha destinato oltre dieci miliardi di attività spaziali in questa legislatura e punta a consolidare la propria autonomia strategica in vista della Conferenza ministeriale dell'Agenzia spaziale europea in programma a Roma.\n\nL'obiettivo dichiarato è tradurre il confronto in priorità operative e regole chiare, muovendosi con la rapidità che un mercato globale in forte evoluzione impone. Come sottolineato dai promotori, \"in un mercato internazionale in rapida evoluzione non basta essere eccellenti, dobbiamo essere anche molto veloci\".",
    "relevance": 3,
    "score": 9,
-   "seen_at": "2026-11-30T16:32:32.172843+00:00",
+   "seen_at": "2026-11-30T16:34:41.712830+00:00",
    "published_at": "2026-11-30T16:13:02+00:00",
-   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+   "batch_at": "2026-11-30T16:34:02.300845+00:00"
   },
   {
-   "title": "Granite Docling V2",
-   "subtitle": "Compact open vision-language models for end-to-end document conversion.",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "subtitle": "IBM drops two open vision-language models that parse complex pages without flattening them.",
    "original_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
    "source": "Hugging Face",
    "category": "ai",
    "kind": "rss",
    "lang": "en",
-   "summary": "Documents are far more than plain text, carrying meaning through tables, formulas, code, and reading order that conventional conversion tools routinely lose. IBM's Docling team is releasing Granite Docling V2, featuring two compact open models designed to turn any page into a complete, structured document in a single step.\n\nThe release includes a 2B model focused on maximum accuracy across dense pages and complex layouts, and a 500M model that dynamically inspects difficult areas to maintain high processing speeds. Both models output directly into DocLang, preserving every heading, table, and picture in its exact reading order.\n\nThe resulting output converts cleanly into Markdown, HTML, or JSON, making it immediately useful for search, RAG, and agents. Available under an Apache 2.0 license, the models integrate with standard stacks including Hugging Face Transformers, vLLM, and Apple silicon via MLX-VLM.",
+   "summary": "Documents carry meaning in their layout, tables, formulas, and reading order, yet most conversion tools reduce them to plain text. IBM's Docling team is releasing Granite Docling V2, featuring two compact, open models designed to turn any page into a structured document in a single step.\n\nThe release includes the 2B model for maximum accuracy across dense scientific papers, financial reports, and forms, alongside a 500M model that hits 18.49 pages per second on a single GPU by looking closely only at complex pages.\n\nBoth models output DocLang, preserving every heading, table, and picture in its exact reading order. The resulting output converts easily into Markdown, HTML, or JSON, and both models are available under the Apache 2.0 license.",
    "relevance": 3,
    "score": 9,
-   "seen_at": "2026-11-30T16:32:22.210531+00:00",
+   "seen_at": "2026-11-30T16:34:28.601057+00:00",
    "published_at": "2026-11-30T15:10:01+00:00",
-   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+   "batch_at": "2026-11-30T16:34:02.300845+00:00"
   },
   {
    "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
@@ -274,6 +274,38 @@
    "batch_at": "2026-11-30T11:03:32.097665+00:00"
   },
   {
+   "title": "I comportamenti che distruggono la coppia",
+   "subtitle": "Quando l'amore finisce o siamo noi a rovinarlo?",
+   "original_title": "9 comportamenti che rovinano un amore",
+   "link": "https://www.youtube.com/watch?v=OtWeyt0AR1E",
+   "source": "Michele Mezzanotte (YouTube)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "La psicologia deve uscire dalla stanza d'analisi per incontrare le persone reali in relazione, dove alcuni comportamenti possono deteriorare il legame o rivelare che la coppia è già morta. Il primo errore è usare la fragilità dell'altro come arma durante un litigio, attuando il disprezzo che mina quella \"base sicura\" teorizzata da Bowlby, ovvero lo spazio invalicabile del noi che serve a difendersi dal resto del mondo.\n\nUn altro comportamento distruttivo è trasformare l'errore in difetto, prendendo un'azione sbagliata per colpire l'identità stessa del partner, scavando una spaccatura profonda nella stima reciproca. A questo si aggiungono lo stonewalling e l'atteggiamento difensivo, forme di chiusura in cui ci si trincera dietro il silenzio o si tratta l'altro come un nemico per non perdere potere, rinunciando a portare i propri problemi dentro la coppia e generando soltanto la finzione di un noi.\n\nQuando la relazione si sposta sulla contabilità dell'amore, pesando chi dà di più e chi di meno, entra in gioco un giudizio che spezza la spontaneità dei sentimenti. Il tradimento, sia esso emotivo o di fiducia come il parlare male del partner alle spalle, rappresenta un ritiro dalla relazione e spesso un modo per abbandonarla prima di esserne abbandonati, rendendo poi quasi impossibile ricostruire la fiducia senza anni di lavoro comune.\n\nAltrettanto tossica è la pretesa di voler risolvere l'altro come fosse un problema o una patologia da curare, trasformandosi in salvatori e relegando il partner nel ruolo perenne di paziente debole e malato. Infine, la distruzione passa anche attraverso l'ignorare i piccoli gesti e i riti quotidiani come la colazione insieme o la pizza del sabato sera, la cui assenza lascia spazio unicamente alla freddezza e alla distanza.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-11-30T16:34:49.445555+00:00",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "batch_at": "2026-11-30T16:34:02.300845+00:00"
+  },
+  {
+   "title": "Perché Pedro Sanchez ha perso",
+   "subtitle": "I fattori dietro la sconfitta della sinistra riformista in Spagna",
+   "original_title": "Perché Sanchez ha perso?",
+   "link": "https://www.youtube.com/watch?v=p6oLsNoGky0",
+   "source": "BarbaSophia (Matteo Saudino)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Pedro Sanchez ha voluto e perso le elezioni, trasformando il voto in un plebiscito su se stesso dopo le lacerazioni sul caro affitti. La destra dei Popolari unita a Vox conquista una solida maggioranza con 186 deputati, superando la soglia di 176 necessaria per governare.\n\nLa sconfitta nasce da molteplici fattori concreti: la questione migratoria e la spinta di Vox sulla re-emigrazione, gli scandali che hanno lambito la famiglia del premier incrinandone l'immagine di duro e puro, e la gestione disastrosa del sistema ferroviario segnato da due gravi incidenti in pochi mesi.\n\nA pesare è stato anche il logoramento della sinistra radicale, i cui alleati sono evaporati o sono stati risucchiati dal partito di maggioranza a causa di riforme promesse e non mantenute sulla casa e sui salari. Otto anni di governo, infine, rappresentavano un'anomalia difficile da sostenere nel ciclo dell'alternanza politica.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-11-30T16:35:07.802222+00:00",
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "batch_at": "2026-11-30T16:34:02.300845+00:00"
+  },
+  {
    "title": "Chi paga il prezzo del decoro urbano?",
    "subtitle": "Il capitalismo estetico plasma le città e nasconde la povertà.",
    "original_title": "Chi paga il prezzo del decoro urbano? | La lezione di Giovanni Semi | Lucy sulla cultura",
@@ -282,12 +314,12 @@
    "category": "filosofia",
    "kind": "queue",
    "lang": "it",
-   "summary": "Il desiderio di vivere in città belle ha un costo sociale occulto, perché l'estetizzazione dello spazio urbano è un dispositivo del capitalismo per produrre desideri e rimuovere il conflitto. Il sociologo Giovanni Semi legge questa trasformazione attraverso il concetto di regime estetico di Jacques Rancière, analizzando come le immagini, gli oggetti e i quartieri definiscano chi ha diritto di abitare e raccontare la città.\n\nIl primo livello di questa estetica è visivo e si manifesta nei rendering digitali, immagini pubblicitarie che parlano al futuro mostrando una luce fredda, un verde innaturale e schiere di giovani che non faticano mai. Sono rappresentazioni ideologiche che epurano lo spazio da sporcizia, rifiuti e persone sgradevoli, istruendo il nostro desiderio a prezzo di una totale finzione.\n\nIl secondo ambito riguarda gli oggetti e l'arredo urbano, apparentemente neutri ma carichi di funzioni escludenti. Le fioriere antiterrorismo e le panchine ostili, come quelle progettate per impedire di sdraiarsi, sono armi invisibili contro i senzatetto e le popolazioni marginali. La polvere viene nascosta sotto il tappeto del design, sebbene periodicamente la realtà dei marginali torni a galla.\n\nL'ultimo fronte è quello spaziale e periferico, segnato da una doppia dinamica di stigmatizzazione e fascinazione. Le periferie sono descritte dai media come luoghi di degrado e no-go zones, ma al tempo stesso saccheggiate dalla cultura pop, dalla trap e dalla moda per estrarre immaginario e valore, rivelando che la vera creatività vive fuori dal centro. Per uscire da questa logica coloniale, conclude Semi, serve una manutenzione dei rapporti sociali e un approccio multidisciplinare capace di accogliere prospettive multiple, riducendo l'arroganza umana.",
+   "summary": "Il desiderio di vivere in città belle ha un costo sociale occulto, perché l'estetizzazione urbana imposta dal capitalismo produce un regime visivo che cancella il lavoro, la bruttezza e i reietti. Il sociologo Giovanni Semi analizza come questo meccanismo si manifesti attraverso tre ambiti: le immagini digitali, gli oggetti quotidiani e lo spazio delle periferie.\n\nIl primo dispositivo ideologico è il rendering informatico, una computer generated image che parla al modo futuro e istruisce il desiderio. Nei progetti urbanistici patinati la luce è innaturale e fredda, il verde è eccessivo e il mondo è popolato solo da giovani perfetti in bicicletta, mentre non esiste traccia del lavoro umano, della sporcizia o dei rifiuti. È la polvere nascosta sotto il tappeto.\n\nIl secondo ambito riguarda gli arredi urbani, trasformati in strumenti di difesa sociale. Le fioriere monumentali delle vie del centro celano anime in calcestruzzo armato e vengono vendute come dissuasori antiterrorismo, mentre le panchine di design come la Camden Bench sono progettate con braccioli in acciaio per impedire agli homeless di sdraiarsi. Questa architettura ostile è una guerra dichiarata contro gli usi non decorosi dello spazio pubblico.\n\nIl terzo ambito analizzato è il gradiente che porta dal centro curato per il turismo alle periferie stigmatizzate. I media e i discorsi mainstream riducono i quartieri degradati a tipi ideali abitati da \"selvaggi\", salvo poi estrarre valore da quei medesimi luoghi per alimentare la moda streetwear o l'immaginario della musica trap. La periferia è vista con un misto di repulsione e fascinazione coloniale.\n\nPer uscire da questa logica non servono visioni salvifiche, ma una costante manutenzione materiale e sociale che garantisca reddito e futuro alle persone, unita a un approccio multidisciplinare e a un multiprospettivismo radicale. Riconoscere che gli spazi urbani sono abitati da una molteplicità di soggetti, umani e non, è l'unica via per immaginare forme di vita inedite.",
    "relevance": 4,
    "score": 4,
-   "seen_at": "2026-11-30T16:33:23.945328+00:00",
+   "seen_at": "2026-11-30T16:35:36.930336+00:00",
    "published_at": "2026-11-30T00:00:00+00:00",
-   "batch_at": "2026-11-30T16:31:56.057113+00:00"
+   "batch_at": "2026-11-30T16:34:02.300845+00:00"
   },
   {
    "title": "Marathon Training Used to Stress Me Out. This One Adjustment Changed Everything.",
