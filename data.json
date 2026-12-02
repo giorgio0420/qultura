@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-01T22:23:54.707578+00:00",
+ "generated_at": "2026-12-02T04:54:42.527018+00:00",
  "items": [
+  {
+   "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+   "subtitle": "Nanosatellites prove 5G space links can hold up.",
+   "original_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+   "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+   "source": "SpaceNews",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Tyvak International has successfully wrapped up the LIDE nanosatellite mission, delivering stable two-way 5G communications between ground terminals through a low Earth orbit satellite. Funded by the European Space Agency and the Italian Space Agency, the 12U CubeSat mission put international mobile standards to the test using a communications payload built by Picosats.\n\nTesting with ESA’s ESTEC laboratory confirmed solid connections even at low elevation angles, while software from Celeste Technologies established an end-to-end link compliant with 3GPP Release 17. The results validate non-terrestrial networks that extend connectivity through space.\n\nBuilding on these operations, ESA has selected Tyvak to lead a new mission named TIDE, scheduled to begin implementation in 2027. TIDE will test whether a low Earth orbit 5G link can operate efficiently using time-division duplexing to make more flexible use of the radio spectrum.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-02T04:55:20.191121+00:00",
+   "published_at": "2026-12-02T04:08:48+00:00",
+   "batch_at": "2026-12-02T04:54:42.527018+00:00"
+  },
   {
    "title": "Philadelphia Marathon Runner Dies After Suspected Rhabdomyolysis",
    "subtitle": "Anthony Ellis collapsed at the finish line after completing his first 26.2.",
@@ -18,6 +34,22 @@
    "batch_at": "2026-12-01T22:23:54.707578+00:00"
   },
   {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "subtitle": "Google DeepMind's open model lets workstations screen drugs virtually.",
+   "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Google DeepMind has introduced CellGemma, an open-source foundation model built to predict how human cells react to candidate treatments. Because a drug rarely does just one thing inside a cell, physical trial-and-error at the lab bench remains slow and expensive. CellGemma changes the odds by allowing biological scientists to run large-scale virtual screens quickly and privately on a single workstation GPU.\n\nBuilt on the Gemma architecture and trained on more than 564 million cell states, the model treats nearly 20,000 human genes as whole units rather than split tokens. It pairs each cell sentence with deep biological context and zeroes in on true treatment-specific shifts. This lets it capture nearly 50 percent more true biological signal than a simple statistical average while avoiding wasted capacity on unchanged background genes.\n\nIn collaboration with academic partners, researchers used CellGemma to run over a million virtual simulations across genome-wide and chemical screens. The goal was to find a way to increase expression of the GPNMB antigen on tumor cells to sensitize them to CAR T immunotherapy. Guided by the model's predictions, pretreating resistant thyroid cancer cells with prioritized drugs successfully boosted surface GPNMB levels and enabled human CAR T cells to eliminate the tumor cells.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-02T04:55:08.915983+00:00",
+   "published_at": "2026-12-01T17:01:46+00:00",
+   "batch_at": "2026-12-02T04:54:42.527018+00:00"
+  },
+  {
    "title": "5 Budget Running Watches That Deliver Accurate GPS, Long Battery Life, and Much More",
    "subtitle": "Stop paying car-payment prices for gadgets that tell you how to run.",
    "original_title": "5 Budget Running Watches That Deliver Accurate GPS, Long Battery Life, and Much More",
@@ -32,6 +64,22 @@
    "seen_at": "2026-12-01T22:25:22.775667+00:00",
    "published_at": "2026-12-01T16:59:53+00:00",
    "batch_at": "2026-12-01T22:23:54.707578+00:00"
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "subtitle": "Agentic science workbenches tackle literature bottlenecks and hallucinations.",
+   "original_title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Scientific literature represents humanity's cumulative record of knowledge, yet the sheer volume of millions of annual publications creates a massive bottleneck for researchers. Critical measurements remain buried in dense prose, messy figures, and secondary spreadsheets, turning the verification of references and primary claims into an exhausting manual chore.\n\nGoogle is rolling out new Scientific Literature customizations within its Antigravity agentic workbench to address this friction. The Dataset Curator extracts and combines quantitative and qualitative data across PDFs, figures, and supplementary materials, converting weeks of manual spreadsheet work into hours while linking every extracted point directly back to its source.\n\nComplementing data extraction, the Citation Checker audits papers by matching bibliographical entries against authoritative databases like CrossRef and OpenAlex. The tool runs a two-tier audit to test whether cited papers logically support their in-text claims, aiming to catch ungrounded attributions and bibliographic hallucinations before publication.\n\nTo feed these workflows without wasting tokens or hitting rate limits, the Paper Finder skill programmatic handles open-access PDF and supplement retrieval. Rather than replacing human judgment on nuanced scholarly claims, the underlying Gemini-powered models provide interactive viewers that let researchers jump straight to highlighted bounding boxes in source texts.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-02T04:55:14.311062+00:00",
+   "published_at": "2026-12-01T16:58:29+00:00",
+   "batch_at": "2026-12-02T04:54:42.527018+00:00"
   },
   {
    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
@@ -5211,23 +5259,6 @@
    "batch_at": "2026-11-18T11:06:14.340254+00:00"
   },
   {
-   "title": "La storia di Fabrizio Maiello e l'attualità della Serie A",
-   "subtitle": "Il racconto del tentato rapimento a Zola, la Serie A, la Nazionale e le analisi tattiche.",
-   "original_title": "ELASTICI, PUNTATA SPECIALE: LA NAZIONALE, LA SERIE A E... &quot;RAPIRÒ GIANFRANCO ZOLA&quot;!",
-   "link": "https://www.youtube.com/watch?v=Avm80aS8q_E",
-   "source": "Cronache di Spogliatoio",
-   "category": "calcio",
-   "kind": "queue",
-   "lang": "it",
-   "summary": "La puntata si apre con la straordinaria e drammatica testimonianza di Fabrizio Maiello, ex promessa del Monza la cui carriera si interruppe a diciassette anni a causa di un grave infortunio al ginocchio. Privato del suo sogno, Maiello sprofondò nella criminalità, diventando latitante e arrivando a ideare nel 1994 il fallito sequestro di Gianfranco Zola. La vicenda si interruppe quando Zola, fermatosi a un distributore, guardò negli occhi Maiello, disarmandolo con un gesto di gentilezza che cambiò radicalmente la sua vita. Durante i successivi ventiquattro anni trascorsi tra carceri e ospedali psichiatrici giudiziari, Maiello ha ritrovato una ragione di vita attraverso il pallone, stabilendo record di palleggi e salvando la vita a un compagno di internamento, Giovanni Marione, prima di incontrare la compagna Daniela. Parallelamente alle vicende umane, la trasmissione affronta l'attualità calcistica analizzando il rendimento della Nazionale italiana dopo i recenti impegni in Nations League. Vengono esaminati i dati relativi alla fragilità difensiva degli Azzurri, in particolare l'elevato numero di tiri concessi dall'area di rigore contro il Belgio, e la netta differenza di intensità e copertura del campo rispetto alla vittoria contro la Francia. L'analisi si sposta poi sulla Serie A, con un focus sul rendimento tattico del Frosinone e del Monza, valutando le posizioni medie dei giocatori e l'impatto dei singoli nei top 11 di stagione. Vengono inoltre analizzati i dati fisici e tattici di Kevin De Bruyne nel suo nuovo contesto a Napoli e in Nazionale, evidenziando come la sua efficacia dipenda fortemente dalla libertà di agire nella trequarti avversaria senza compiti di copertura difensiva. Infine, la scaletta tocca la rubrica statistica sulle origini geografiche dei calciatori della Nazionale e si conclude con l'intervento di Massimo Ambrosini, che anticipa i contenuti dell'intervista esclusiva realizzata con Antonio Conte.",
-   "bullets": [],
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-11-18T01:15:49.263278+00:00",
-   "published_at": "2026-11-18T01:12:15.302639+00:00",
-   "batch_at": "2026-11-18T01:15:05.358735+00:00"
-  },
-  {
    "title": "Il tempo perduto e l'innocenza: una riflessione filosofica su Zelda Ocarina of Time",
    "subtitle": "Cosa accade quando si rivisita l'infanzia con la consapevolezza dell'età adulta",
    "original_title": "Ho pianto davanti a \"Zelda Ocarina of Time\" (e NON è nostalgia)",
@@ -5351,98 +5382,6 @@
    "seen_at": "2026-11-22T16:36:48.152791+00:00",
    "published_at": "2026-11-17T21:18:11+00:00",
    "batch_at": "2026-11-22T16:34:42.918910+00:00"
-  },
-  {
-   "title": "Running Through Aging and Illness",
-   "subtitle": "How a lifelong runner adapted her training after a vestibular migraine diagnosis.",
-   "original_title": "After 50 Years of Running, I’m Facing My Toughest Challenge: Having to Let Go of the Runner I Used to Be",
-   "link": "https://www.runnersworld.com/runners-stories/a74405711/running-aging-acceptance/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "After over fifty years of running, a veteran runner was forced to fundamentally alter her approach to physical activity following a diagnosis of vestibular migraine. Rather than pushing through pain as she had done for decades, she learned to accept physical limitations, trade rigid performance goals for adaptive fitness, and find joy in simply moving outdoors.",
-   "bullets": [
-    "A neurological diagnosis of vestibular migraine abruptly ended decades of high-intensity training and forced a shift toward forced rest and bodily awareness.",
-    "The author learned that traditional endurance toughness, which often involves ignoring warning signs, is counterproductive when dealing with chronic vestibular issues and aging.",
-    "Training objectives shifted away from speed and mileage progression toward general physical longevity via spin classes, full-body lifting, and yoga.",
-    "Runs frequently transition into walks depending on daily physical feedback, such as lightheadedness or aural distortion.",
-    "Dropping performance metrics allowed for an increased appreciation of sensory details in the environment while moving outdoors."
-   ],
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-11-18T01:15:57.650047+00:00",
-   "published_at": "2026-11-17T21:14:52+00:00",
-   "batch_at": "2026-11-18T01:15:05.358735+00:00"
-  },
-  {
-   "title": "Juli Windsor Runs 3:42 Marathon and Targets Boston Qualifier",
-   "subtitle": "Physiological adaptations and gear challenges of a 3-foot-9 marathoner.",
-   "original_title": "‘One of a Million’: She’s 3-Foot-9, Just Ran a 3:42 Marathon, and Is Chasing a Boston Qualifier",
-   "link": "https://www.runnersworld.com/news/a74441234/juli-windsor-marathon-record/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Juli Windsor, a 39-year-old physician assistant with acromesomelic dysplasia (dwarfism), ran a 3:42:00 marathon in Indianapolis, setting a provisional American T40 para category record. Working with coach Esther Atkins, Windsor averages a cadence of 207 steps per minute and utilizes custom setups to navigate equipment limitations in adult-sized racing.",
-   "bullets": [
-    "Windsor ran a 3:42:00 at the Indianapolis Marathon, averaging an 8:28 mile pace and setting a provisional US record for the T40 para category.",
-    "Her cadence reaches 207 steps per minute to compensate for shorter stride lengths due to a height of 3-foot-9.",
-    "Equipment constraints include wearing children's or small-sized running shoes lacking advanced adult carbon-plate technology.",
-    "She recently adopted a 42mm Garmin watch to track metrics like cadence and stride length, aiding her training data feedback loop.",
-    "Her next goals include achieving an able-bodied Boston Marathon qualifying time of under 3:35:00 for the 40-44 age group and expanding T40 racing opportunities."
-   ],
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-11-18T01:16:03.258134+00:00",
-   "published_at": "2026-11-17T20:56:23+00:00",
-   "batch_at": "2026-11-18T01:15:05.358735+00:00"
-  },
-  {
-   "title": "The Best Stability Running Shoes for 2026",
-   "subtitle": "Analysis of modern stability running shoes, mechanical designs, and top picks.",
-   "original_title": "The 9 Best Stability Shoes for Every Type of Runner",
-   "link": "https://www.runnersworld.com/gear/a20865766/best-stability-running-shoes/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Modern stability running shoes have evolved away from rigid plastic posts to utilize reactive guide rails, balanced foams, and wider bases that manage overpronation without pinching the foot. This guide evaluates top models from Brooks, Mizuno, Hoka, Nike, and Asics, detailing their stack heights, foam densities, and specific biomechanical use cases.",
-   "bullets": [
-    "Brooks Adrenaline GTS 25 increases stack height to 37 mm (forefoot) and 27 mm (heel), lowering the drop to 10 mm while using DNA Loft v3 foam and reactive guide rails.",
-    "Mizuno Wave Inspire 22 pairs Enerzy NXT foam with a wave plate to deliver durable, heavy-duty guidance for easy runs.",
-    "Hoka Arahi 9 employs a dense H-Frame midsole system to achieve lightweight stability without traditional rigid constraints.",
-    "Nike Structure Plus combines ReactX and ZoomX foams with a dual-zone rubber outsole, providing high-cushion support tailored for long runs.",
-    "Asics Gel-Kayano 33 introduces malleable FluidSupport technology to adapt to runner mechanics while maintaining a high-cushion platform."
-   ],
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-11-18T01:16:08.899263+00:00",
-   "published_at": "2026-11-17T19:37:26+00:00",
-   "batch_at": "2026-11-18T01:15:05.358735+00:00"
-  },
-  {
-   "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-   "subtitle": "Overview of IEEE's 7000 series standards and AI ethics certification programs",
-   "original_title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-   "link": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-   "source": "IEEE Spectrum",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Over the past decade, the IEEE Standards Association has worked to operationalize AI ethics through its Ethically Aligned Design framework. This effort has produced the IEEE 7000 series of standards, covering topics like transparency, bias, and well-being, alongside certification programs for professionals and products.",
-   "bullets": [
-    "The IEEE Global Initiative for Ethical Considerations in Autonomous and Intelligent Systems launched in 2016 and published the Ethically Aligned Design report.",
-    "The framework relies on eight foundational principles, including human rights, well-being, data agency, transparency, and accountability.",
-    "The IEEE 7000 series consists of 29 projects, with 11 published, addressing ethical design, transparency (7001), privacy (7002), and algorithmic bias (7003).",
-    "IEEE CertifAIEd provides certification programs for both individuals assessing systems and products conforming to IEEE ontological specifications.",
-    "The new IEEE Artificial Intelligence Systems for Global Flourishing Collaborative Industry Collections group focuses on well-being and ecological sustainability."
-   ],
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-11-18T01:15:11.432568+00:00",
-   "published_at": "2026-11-17T19:00:03+00:00",
-   "batch_at": "2026-11-18T01:15:05.358735+00:00"
   },
   {
    "title": "Introducing GPT-6.2 Astra and Sol",
@@ -5590,29 +5529,6 @@
    "seen_at": "2026-11-19T00:46:00.291519+00:00",
    "published_at": "2026-09-22T15:42:36+00:00",
    "batch_at": "2026-11-19T00:43:55.656343+00:00"
-  },
-  {
-   "title": "Speranza, radici e ricerca nel nuovo album di 22simba",
-   "subtitle": "Il processo creativo e i temi centrali del nuovo album MIRIA di 22simba.",
-   "original_title": "Speranza, radici e ricerca: così 22simba ci racconta MIRIA",
-   "link": "https://www.bohmagazine.it/22simba-miria-intervista/",
-   "source": "Boh Magazine",
-   "category": "musica",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Il rapper 22simba presenta il suo album MIRIA, un progetto in tre atti strutturato attorno al confronto tra il benessere materiale e la semplicità delle origini. Il disco esplora temi come la speranza, il legame con Saronno e la complessità dei rapporti familiari.",
-   "bullets": [
-    "Il disco è diviso in tre atti: Arricchiti, Miria e Provinciali, che tracciano un percorso tra ambizione materiale, felicità semplice e radici a Saronno.",
-    "Il concept visivo e narrativo ruota attorno all'Albero della Vita, simbolo del legame con la provincia e della crescita personale.",
-    "Le collaborazioni, tra cui quella con Arisa, sono state selezionate miratamente per ogni traccia senza logiche di marketing o ricerca di hype.",
-    "L'album è stato interamente scritto in solista prima di inserire le strofe e i featuring mirati per il vinile.",
-    "L'artista descrive la speranza come la forza motrice che lo ha tirato fuori dai momenti difficili e l'elemento distintivo del suo percorso."
-   ],
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-11-18T01:16:40.717180+00:00",
-   "published_at": "2026-09-21T13:46:38+00:00",
-   "batch_at": "2026-11-18T01:15:05.358735+00:00"
   },
   {
    "title": "The real AI risk is inside the labs",
