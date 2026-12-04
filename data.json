@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:19:32.659213+00:00",
+ "generated_at": "2026-12-04T05:03:51.005047+00:00",
  "items": [
   {
    "title": "La Roma e la vertigine dei novanta punti",
@@ -16,6 +16,22 @@
    "seen_at": "2026-12-04T01:21:19.666816+00:00",
    "published_at": "2026-12-04T01:11:19.491756+00:00",
    "batch_at": "2026-12-04T01:19:32.659213+00:00"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "subtitle": "Alibaba's new 35B hybrid multimodal MoE hits the ground running.",
+   "original_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "link": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "The Alibaba Qwen Team has released Qwen4-35B-A3B, a natively multimodal Mixture-of-Experts model packing roughly 35 billion total parameters with about 3.8 billion active per token. Built on a hybrid design that alternates Gated DeltaNet layers with Qwen Sparse Attention, it manages a one-million token context window while supporting text, image, and video inputs natively.\n\nUnder the hood, the text decoder deploys a repeating four-layer pattern where an indexer groups tokens to let the attention mechanism selectively look back at up to 2,048 tokens across the massive context. It also features a hefty per-layer embedding table of 20.5 billion parameters in the second decoder layer, where each token reads just 16 rows to mix in nearby patterns via a short convolution.\n\nThe model arrives with day-zero support across transformers, llama.cpp, vLLM, and MLX, enabling local execution on Apple Silicon and multi-token prediction speculative decoding. Developers can also fine-tune it using TRL's asynchronous GRPO trainer on Hugging Face Jobs to handle specialized tasks like triaging security alerts and citing code evidence.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-04T05:04:49.599306+00:00",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "batch_at": "2026-12-04T05:03:51.005047+00:00"
   },
   {
    "title": "La Juve non incanta ma passa: Kolo stende il Sassuolo e prenota l'Olimpico",
