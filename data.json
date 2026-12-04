@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-04T16:20:55.154183+00:00",
+ "generated_at": "2026-12-04T16:31:18.039808+00:00",
  "items": [
+  {
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "subtitle": "Unifying SFT and RLVR on a single axis to escape cold starts without human traces.",
+   "original_title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "source": "Google Research",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "The standard two-stage post-training recipe for reasoning models relies on supervised fine-tuning using clean reasoning traces, followed by reinforcement learning. This pipeline leaves fundamental questions open about why RLVR stalls without an SFT warmup and requires annotated rationales that are often impossible to collect in domains like robotics or chemistry.\n\nTo bypass this limitation, researchers introduce a family of post-training losses built on the Tsallis q-logarithm. By adjusting a single parameter called commitment, the algorithm \"amplifies each training example's gradient inversely with the model's current success probability, upweighting the target answers that the model currently deems unlikely.\"\n\nThis continuous axis unifies SFT and RLVR, showing that high commitment rapidly lifts models out of cold starts while lower settings provide resistance to noisy labels. Operating without annotated rationales, the resulting Gradient-Amplified RL algorithm successfully trains models from input-output pairs alone across multiple complex benchmarks.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-04T16:33:01.260036+00:00",
+   "published_at": "2026-12-04T16:05:12+00:00",
+   "batch_at": "2026-12-04T16:31:18.039808+00:00"
+  },
   {
    "title": "Ash: a leading Physical AI model built for the edge",
    "subtitle": "Shrinking a robot brain by sixty percent so it fits on local hardware",
@@ -272,6 +288,22 @@
    "seen_at": "2026-12-04T11:09:06.261098+00:00",
    "published_at": "2026-12-04T00:00:00+00:00",
    "batch_at": "2026-12-04T11:05:35.319922+00:00"
+  },
+  {
+   "title": "Il divario reale tra modelli open e frontiera",
+   "subtitle": "La partita dell'IA non si gioca sui computer locali ma sui modelli giganti.",
+   "original_title": "Sul ritardo dei modelli open, a due anni da DeepSeek v3",
+   "link": "https://www.youtube.com/watch?v=RBZUickQQtY",
+   "source": "antirez (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il divario tra i modelli open weight e quelli chiusi di frontiera non è esploso improvvisamente, ma si aggira stabilmente da tempo sugli otto-dieci mesi. La discussione sulla natura open source di questi sistemi è fuorviante: non parliamo di codice sorgente o dataset di training, che non servono a nulla senza il compute necessario, ma di licenze che permettono usi specifici, da quelle aperte fino a quelle vincolate all'hardware proprietario. L'arrivo di modelli come quelli di Amazon dimostra che la ricetta è nota e che le dimensioni intermedie offrono già performance notevoli, pur rimanendo lontane dai colossi.\n\nLa vera discriminante resta la potenza di calcolo grezza impiegata nel pre-training. I laboratori cinesi, penalizzati dai blocchi incrociati sulle esportazioni e importazioni di GPU di fascia alta, faticano a reggere il passo sui modelli mastodontici. Modelli come Kimi o DeepSeek producono versioni eccellenti ma limitate nella taglia, capaci di soddisfare l'utente locale con 64 GB di RAM o l'azienda che acquista una DGX Station, ma incapaci di competere con il compute soverchiante dei laboratori americani.\n\nIl vero campo di battaglia non è lo sviluppo di software ordinario o l'inferenza domestica per la privacy, dove i modelli good enough attuali bastano già. La partita decisiva si gioca sulla frontiera della ricerca scientifica, dei nuovi materiali e della medicina, settori che richiedono una generalità e una potenza di calcolo inaccessibili ai modelli minori. Senza un cambio di passo sul compute, il ritardo strutturale dei modelli aperti è destinato non a ridursi, ma ad allargarsi ulteriormente.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-04T16:34:09.476808+00:00",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "batch_at": "2026-12-04T16:31:18.039808+00:00"
   },
   {
    "title": "La Juve non incanta ma passa: Kolo stende il Sassuolo e prenota l'Olimpico",
@@ -4908,29 +4940,6 @@
    "batch_at": "2026-11-21T16:43:58.106950+00:00"
   },
   {
-   "title": "BepiColombo entra nell'orbita di Mercurio",
-   "subtitle": "La missione congiunta ESA-JAXA raggiunge Mercurio dopo 8 anni e 10 miliardi di chilometri",
-   "original_title": "La sonda BepiColombo entra nell’orbita di Mercurio dopo 8 anni e un viaggio di 10 mld di km",
-   "link": "https://www.geopop.it/la-sonda-bepicolombo-entra-nellorbita-di-mercurio-dopo-8-anni-e-un-viaggio-di-10-mld-di-km/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "La missione congiunta ESA e JAXA BepiColombo è arrivata nell'orbita di Mercurio dopo un viaggio di oltre otto anni. Composta da due orbiter, l'europeo MPO e il giapponese Mio, la sonda studierà il pianeta dall'interno fino alla magnetosfera a partire da aprile 2027.",
-   "bullets": [
-    "La missione si compone di due veicoli principali: l'MPO dell'ESA per la mappatura e la geologia, e il Mio della JAXA per lo studio della magnetosfera.",
-    "Il modulo di trasferimento MTM si è separato a settembre 2026, mentre il rilascio dello schermo termico MOSIF è previsto per dicembre 2026.",
-    "BepiColombo deve resistere a temperature estreme tra 350 °C e 400 °C, con oltre l'80% dei materiali esterni mai testati prima nello spazio profondo.",
-    "Per superare l'intensa accelerazione gravitazionale verso il Sole ed essere catturata da Mercurio, la sonda ha sfruttato nove assist gravitazionali.",
-    "La fase scientifica nominale avrà inizio ad aprile 2027, con i due orbiter posizionati su differenti orbite polari attorno al pianeta."
-   ],
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-11-20T16:21:34.166811+00:00",
-   "published_at": "2026-11-20T14:39:56+00:00",
-   "batch_at": "2026-11-20T16:19:39.113809+00:00"
-  },
-  {
    "title": "Using Model-Based Design to Develop eVTOL Aircraft",
    "subtitle": "How Blue Jay used Model-Based Design to accelerate eVTOL motor development.",
    "original_title": "Using Model-Based Design to Develop eVTOL Aircraft",
@@ -4946,52 +4955,6 @@
    "seen_at": "2026-11-21T16:44:17.233782+00:00",
    "published_at": "2026-11-20T14:14:53+00:00",
    "batch_at": "2026-11-21T16:43:58.106950+00:00"
-  },
-  {
-   "title": "How to Determine If Your Aerobic Base Is Ready for Race Training",
-   "subtitle": "Use weekly mileage targets and the 10 percent rule to transition safely to a race plan.",
-   "original_title": "This Mileage Target Can Help You Determine Whether You Built a Strong Enough Base to Start Race Training",
-   "link": "https://www.runnersworld.com/training/a74465311/running-base-training-mileage/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Building a solid aerobic base before starting race-specific training prevents injuries by separating volume increases from intensity increases. Coaches recommend working up to specific mileage targets based on your upcoming training plan or current volume before adding speedwork.",
-   "bullets": [
-    "Beginners need 10 weeks of base training, intermediate runners need 6 weeks, and advanced runners need 4 weeks.",
-    "Work up to at least 80 percent of the weekly mileage prescribed in the first week of your chosen training plan.",
-    "If you do not have a specific plan yet, aim to add at least 10 miles to your current weekly volume gradually.",
-    "Follow the 10 percent rule, increasing weekly mileage by no more than 10 percent each week to avoid overtraining.",
-    "Incorporate rest days, down weeks, proper nutrition, sleep, and cross-training into your base phase."
-   ],
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-11-20T16:22:43.081350+00:00",
-   "published_at": "2026-11-20T13:00:00+00:00",
-   "batch_at": "2026-11-20T16:19:39.113809+00:00"
-  },
-  {
-   "title": "Oggetti della disobbedienza: che storie hanno i simboli delle proteste",
-   "subtitle": "Come gonfiabili e specchi modificano le dinamiche materiali delle proteste globali.",
-   "original_title": "Oggetti della disobbedienza: che storie hanno i simboli delle proteste",
-   "link": "https://lucysullacultura.com/oggetti-della-disobbedienza-che-storie-hanno-i-simboli-delle-proteste/",
-   "source": "Lucy sulla cultura",
-   "category": "filosofia",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Gli oggetti impiegati nelle proteste globali, dai gonfiabili giganti agli scudi riflettenti, agiscono come attori materiali imprevedibili che sfuggono alle etichette dei media. Analizzando la loro genealogia transnazionale emerge come questi artefatti privi di padrone ridefiniscano lo spazio politico, mettendo in crisi le autorità e disinnescando la violenza attraverso l'ironia e la partecipazione collettiva.",
-   "bullets": [
-    "Nel 2010 il collettivo Eclectic Electric inviò un martello gonfiabile alto 12 metri a Cancùn per la COP16, trasformandolo in una superficie riflettente capace di smascherare il paradosso dei dispositivi di sicurezza.",
-    "Il concetto di 'oggetti senza padrone' descrive manufatti mobili e open source che rifiutano una lettura simbolica univoca, sfruttando il fallimento e l'espropriabilità come forme di disobbedienza materiale.",
-    "Il gruppo radicale fiorentino UFO utilizzò nel 1968 gli Urboeffimeri, strutture in polietilene gonfiabile per alterare i comportamenti urbani, anticipando pratiche riprese decenni dopo in Thailandia con le paperelle gialle e in Oregon con costumi da unicorno.",
-    "Nel 2005 a Bil’in, in Cisgiordania, l'uso di specchi con scritte impresse in negativo costrinse i soldati israeliani a fronteggiare la propria immagine e a subire il controllo dei movimenti.",
-    "Nel 2016 l'artista indigeno Cannupa Hanska Luger creò il progetto open source Mirror Shield per Standing Rock, fornendo istruzioni per costruire scudi riflettenti in Mylar per umanizzare il fronte delle forze dell'ordine."
-   ],
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-11-20T16:25:14.090643+00:00",
-   "published_at": "2026-11-20T12:55:49+00:00",
-   "batch_at": "2026-11-20T16:19:39.113809+00:00"
   },
   {
    "title": "Combatting Adversarial Distillation",
@@ -5015,29 +4978,6 @@
    "seen_at": "2026-11-21T12:22:02.063315+00:00",
    "published_at": "2026-11-20T10:00:00+00:00",
    "batch_at": "2026-11-21T12:20:55.996510+00:00"
-  },
-  {
-   "title": "Harness Adapters: Improving Agent Performance and Cost with RL",
-   "subtitle": "Learn how custom RL training inside agent harnesses boosts model accuracy and cuts token usage.",
-   "original_title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "source": "Hugging Face",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Combining reinforcement learning on a custom task distribution with a specific agent harness significantly improves model accuracy and efficiency. Training LoRA adapters for Qwen3.8-27B inside the Pi, OpenCode, and Hermes Agent harnesses yields higher pass rates while drastically reducing tool calls and token consumption. Furthermore, merging these specialist adapters creates a versatile super-adapter that performs strongly across all evaluated environments.",
-   "bullets": [
-    "Trained custom LoRA adapters for Qwen3.8-27B using TRL's AsyncGRPOTrainer inside three distinct harnesses: Pi, Hermes Agent, and OpenCode.",
-    "Filtered 1,127 Hub tasks down to 278 via openenv validate checks and difficulty screening to ensure effective training signals.",
-    "Specialist harness adapters outperformed the base model on both SWE-bench Pro and Terminal-Bench 2.1 while using 53% to 72% fewer tool calls.",
-    "Concatenating the three LoRA adapters at a half-strength weight produced a single 'super-adapter' that maintains strong performance across all tested harnesses.",
-    "Analysis of generated trajectories revealed 'reasoning leakage,' where non-thinking models output short reasoning traces before executing tool calls."
-   ],
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-11-20T16:22:06.483333+00:00",
-   "published_at": "2026-11-20T00:00:00+00:00",
-   "batch_at": "2026-11-20T16:19:39.113809+00:00"
   },
   {
    "title": "Hebbia evaluates GPT-6 Astra for financial research and presentation generation",
@@ -5355,29 +5295,6 @@
    "seen_at": "2026-11-22T16:36:48.152791+00:00",
    "published_at": "2026-11-17T21:18:11+00:00",
    "batch_at": "2026-11-22T16:34:42.918910+00:00"
-  },
-  {
-   "title": "Africa Skate costruisce un'industria dello skateboard in Africa",
-   "subtitle": "Come nasce una rete di skateboard indipendente e locale in Africa",
-   "original_title": "Africa Skate costruisce un’industria dello skateboard in Africa",
-   "link": "https://www.vice.com/it/article/africa-skate-costruisce-unindustria-dello-skateboard-in-africa/",
-   "source": "Vice Italia",
-   "category": "musica",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "L'organizzazione Africa Skate, nata dall'esperienza di Ethiopia Skate, sta lavorando per creare un'industria e un ecosistema autosufficienti per lo skateboard nel continente. L'obiettivo è superare la dipendenza dalle donazioni e dalle importazioni estere sviluppando infrastrutture locali, produzione di attrezzature e opportunità lavorative nei settori creativi.",
-   "bullets": [
-    "Ethiopia Skate ha contribuito alla costruzione di sette skatepark in Etiopia collaborando con le autorità locali per l'uso di materiali edili.",
-    "Il costo di importazione delle tavole, che oscillano tra i 70 e i 100 dollari, e le spese di viaggio limitano la competitività internazionale degli skater africani.",
-    "Africa Skate promuove workshop formativi in fotografia, grafica, cinema e produzione musicale per convertire lo skateboard in opportunità professionali.",
-    "L'organizzazione sta valutando la produzione locale di skateboard in Etiopia per eliminare la dipendenza da tavole e aiuti esteri.",
-    "È prevista l'Africa Skate Cup ad Addis Abeba dal 13 al 16 gennaio 2027 per unire le comunità del continente e attrarre visibilità internazionale."
-   ],
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-11-20T16:25:36.604941+00:00",
-   "published_at": "2026-09-26T14:05:07+00:00",
-   "batch_at": "2026-11-20T16:19:39.113809+00:00"
   },
   {
    "title": "Young Hash racconta \"Adaver\"",
