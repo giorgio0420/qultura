@@ -1,37 +1,53 @@
 {
- "generated_at": "2026-12-05T16:31:32.277934+00:00",
+ "generated_at": "2026-12-05T16:31:48.019317+00:00",
  "items": [
   {
    "title": "I Love Running in Graveyards—But Is It Disrespectful?",
-   "subtitle": "Finding meditative, morbid miles among the mausoleums.",
+   "subtitle": "Finding meditative miles among the mausoleums and the dead",
    "original_title": "I Love Running in Graveyards—But Is It Disrespectful?",
    "link": "https://www.runnersworld.com/runners-stories/a74619891/running-in-cemeteries-etiquette/",
    "source": "Runner's World",
    "category": "running",
    "kind": "rss",
    "lang": "en",
-   "summary": "Running through cemeteries offers a restorative, transformative experience that beats any ordinary sidewalk jog, providing rare open green spaces and quiet in dense cities like New York and New Orleans. These historic burial sites function historically as the country’s first urban parks, places where nineteenth-century residents once picnicked, hunted, and raced carriages.\n\nWhile some grounds like Philadelphia's Laurel Hill and New Orleans' Metairie Cemetery embrace organized races to fund preservation efforts, others like Brooklyn’s Green-Wood strictly prohibit running out of respect for grieving families. Ultimately, these semi-public spaces require strict etiquette and adherence to private rules, leaving runners to navigate the tension between personal wellness and mourning.\n\n“It’s as much for the living as the dead,” as administrators note, and so long as athletes stay on paved paths and respect the private rules of ownership, logging miles among the tombs remains a way of paying respects to the perished with every living breath.",
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-12-05T16:33:30.912686+00:00",
+   "summary": "Graveyard runs offer a restorative, transformative experience that no sidewalk jog can match, turning morbid miles into a meditative ritual among mausoleums and palm trees. In concrete-heavy cities like New York, large burial grounds provide the winding paths, towering sycamores, and rare quiet that runners desperately crave.\n\nThis bucolic appeal dates back to the nineteenth century, when rural cemeteries served as the country's first urban green spaces before public parks existed. Today, historic sites lean into recreational programming and races to fund preservation efforts, proving that these grounds are \"as much for the living as the dead.\"\n\nYet etiquette remains a dividing line, as private cemeteries balance public access with their primary obligation to grieving families. While some institutions welcome runners who stay strictly on the paved roads, others ban the practice entirely, reminding athletes that they are sweating through semi-public spaces governed by the rules of the dead.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-12-05T16:34:14.975424+00:00",
    "published_at": "2026-12-05T15:52:14+00:00",
-   "batch_at": "2026-12-05T16:31:32.277934+00:00"
+   "batch_at": "2026-12-05T16:31:48.019317+00:00"
+  },
+  {
+   "title": "I conti dello scaldaletto",
+   "subtitle": "Due euro al mese per scaldare il letto, ma occhio a spegnerlo prima di dormire.",
+   "original_title": "Quanto consuma uno scaldaletto elettrico: possono bastare 2 euro al mese per usarlo ogni sera",
+   "link": "https://www.geopop.it/quanto-consuma-uno-scaldaletto-elettrico-possono-bastare-2-euro-al-mese-per-usarlo-ogni-sera/",
+   "source": "Geopop",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Entrare in un letto già caldo può costare pochi centesimi di elettricità. Uno scaldaletto da 120 W, tenuto acceso per due ore a piena potenza, consuma 0,24 kWh per una spesa di circa sette centesimi a sera e poco più di due euro al mese. Il vantaggio deriva interamente dalle dimensioni della superficie da riscaldare, che richiede meno energia rispetto a un'intera stanza.\n\nLa reale convenienza economica dipende da come viene utilizzato il dispositivo. Se permette di ridurre il ricorso al riscaldamento domestico contribuisce a contenere le spese, ma in caso contrario offre semplicemente un maggiore comfort a fronte di un piccolo consumo aggiuntivo.\n\nSul fronte della sicurezza, non tutti i modelli sono progettati per essere impiegati durante il sonno. È preferibile spegnere l'apparecchio e scollegarlo dalla rete elettrica prima di coricarsi, salvo diversa indicazione esplicita del produttore.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-05T16:32:39.663495+00:00",
+   "published_at": "2026-12-05T14:00:15+00:00",
+   "batch_at": "2026-12-05T16:31:48.019317+00:00"
   },
   {
    "title": "The Ups and Downs of Robot Sounds",
-   "subtitle": "Why nonverbal beeps and whirs beat speech in human-robot trust over time.",
+   "subtitle": "How giving industrial robots a cartoon voice makes us trust them more",
    "original_title": "The Ups and Downs of Robot Sounds",
    "link": "https://spectrum.ieee.org/robot-sounds",
    "source": "IEEE Spectrum",
    "category": "ai",
    "kind": "rss",
    "lang": "en",
-   "summary": "Robots do not need to talk to charm us. Experiments at Oregon State University's SHARE Lab reveal that modifying minimalist or industrial robots with higher-pitched and expressive sound profiles dramatically increases human perceptions of their energy, happiness, and social warmth. Even an industrial UR5e arm became unexpectedly adorable when researchers pushed its auditory feedback higher and higher, never finding a cap where the sound turned from endearing to annoying.\n\nThis WALL-E-ifictation improves not just lab impressions but commercial value. When researchers teamed up with sound designers to mask the screech of cheap servos and the grating sound of a TurtleBot rolling on concrete, the resulting character-like soundscapes boosted ratings of robot competence alongside financial ROI. Yet many roboticists still default to verbal speech, which creates a trap of inflated initial expectations.\n\nWhile a speaking robot scores high on trust and competence in first impressions, those views suffer over time as reality sets in. Nonverbal sound profiles prevent that disappointment by fostering well-calibrated impressions of robot abilities. As the author notes, \"All it takes is a little zboop to keep humans from getting disappointed with mediocre robots.\"",
+   "summary": "Robots do not need to talk to charm us. Research at Oregon State University shows that replacing the screech of cheap servos with functional, emotional audio—what the lab calls WALL-E-ification—improves human perceptions of robot competence, energy, and social warmth across service and industrial machines alike. We even discovered that with higher-pitched audio profiles, \"we somehow never found the cap on these accidental enhancements to robot cuteness.\"\n\nWhile verbal speech provides an immediate bump in trust during short interactions, it often sets unrealistically high expectations that lead to disappointment over time. Nonverbal audio, by contrast, helps calibrate human impressions of robot abilities more steadily. All it takes is a little \"zboop\" to keep humans from turning on mediocre hardware, proving that thoughtful sound design can even translate into a tangible gain in financial value.",
    "relevance": 4,
    "score": 12,
-   "seen_at": "2026-12-05T16:31:39.174624+00:00",
+   "seen_at": "2026-12-05T16:31:55.086793+00:00",
    "published_at": "2026-12-05T14:00:01+00:00",
-   "batch_at": "2026-12-05T16:31:32.277934+00:00"
+   "batch_at": "2026-12-05T16:31:48.019317+00:00"
   },
   {
    "title": "How to Train Your Running Weaknesses and Race Faster",
@@ -130,22 +146,6 @@
    "batch_at": "2026-12-05T13:08:13.151054+00:00"
   },
   {
-   "title": "Il ruggito d'apertura di Gukesh",
-   "subtitle": "A Ginevra il campione indiano sorprende tutti e costringe Sindarov a rischiare.",
-   "original_title": "Campionato del Mondo di Scacchi - Partita 9 | Salesforce FIDE WC Match 2026",
-   "link": "https://www.youtube.com/watch?v=5ZksH5nn5qQ",
-   "source": "Chess.com Italiano",
-   "category": "scacchi",
-   "kind": "yt",
-   "lang": "it",
-   "summary": "Alla nona partita del Campionato del Mondo di scacchi a Ginevra, sotto di due punti e con sei turni rimasti, Gukesh Maraju sceglie la mossa meno accademica possibile per scardinare la solidità di Javokhir Sindarov. Giocando una moderna con la spinta insolita dei pedoni a g6, d6 e a6 nelle prime fasi, il campione in carica abdica alla teoria classica e butta all'aria mesi di preparazione pur di uscire dai binari noti. Una scelta disperata quanto necessaria, mossa dalla frustrazione di non essere mai riuscito a scalfire il bianco nei turni precedenti.\n\nSindarov non si accontenta di una gestione piatta e risponde colpo su colpo con uno schieramento aggressivo fatto di e4, f3, h4 e torre h3, accettando la sfida sul terreno del caos tattico. La posizione diventa un intricato groviglio dove lo spazio al centro guadagnato dal bianco si scontra con i tentativi di contropiede del nero lungo la colonna c e l'ala di donna. Entrambi i contendenti navigano fuori dai database a tempo di record, senza l'ausilio dei trenta secondi di incremento, consumando i minuti preziosi di un orologio che pesa come un macigno.\n\nMentre la tensione sale a livelli altissimi e la precisione cede il passo al calcolo pratico, Gukesh imbastisce un'iniziativa concreta portando i pezzi nel cuore dello schieramento avversario. La partita restituisce l'immagine di un match vivo, dove il giovane sfidante uzbeko accusa la pressione di dover amministrare il vantaggio e il campione indiano dimostra di non voler cedere lo scettro senza una battaglia senza quartiere.",
-   "relevance": 5,
-   "score": 5,
-   "seen_at": "2026-12-05T16:33:14.955224+00:00",
-   "published_at": "2026-12-04T19:04:57+00:00",
-   "batch_at": "2026-12-05T16:31:32.277934+00:00"
-  },
-  {
    "title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
    "subtitle": "Build your base, stack your habits, and survive winter miles for spring glory.",
    "original_title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
@@ -240,22 +240,6 @@
    "seen_at": "2026-12-04T16:21:06.046308+00:00",
    "published_at": "2026-12-04T14:00:01+00:00",
    "batch_at": "2026-12-04T16:20:55.154183+00:00"
-  },
-  {
-   "title": "L'umanesimo spaziale italiano",
-   "subtitle": "Dai satelliti di Broglio alle nuove frontiere dell'esplorazione.",
-   "original_title": "“Spazio Italia – L’Umanesimo Spaziale”: presentato all’ASI il documentario sull’avventura spaziale italiana",
-   "link": "https://www.asi.it/2026/12/spazio-italia-lumanesimo-spaziale-presentato-allasi-il-documentario-sullavventura-spaziale-italiana/",
-   "source": "Agenzia Spaziale Italiana",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Presentato all'Agenzia Spaziale Italiana \"Spazio Italia – L'Umanesimo Spaziale\", il documentario prodotto da Angelika Vision e Luce Cinecittà che ripercorre novant minuti di eccellenza tecnologica e scientifica nazionale, dalle origini dell'astronautica fino alle sfide contemporanee.\n\nIl racconto affonda le radici nella figura di Luigi Broglio, padre dell'astronautica italiana e protagonista del programma San Marco che nel 1964 rese l'Italia il terzo paese al mondo a mettere in orbita un satellite proprio, passando per la base keniota di Malindi.\n\nArricchito dai contributi dell'Aeronautica Militare e dell'astronauta Luca Parmitano, il lavoro restituisce al grande pubblico una pagina fondamentale della storia industriale del Paese, testimoniando \"la vocazione italiana per lo spazio, la nostra capacità di superare i limiti ed esplorare nuovi orizzonti\".",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-05T16:32:48.382469+00:00",
-   "published_at": "2026-12-04T13:32:19+00:00",
-   "batch_at": "2026-12-05T16:31:32.277934+00:00"
   },
   {
    "title": "Pellegrini punta il rientro anticipato e chiama a raccolta la Roma",
@@ -530,20 +514,20 @@
    "batch_at": "2026-12-04T16:35:28.195172+00:00"
   },
   {
-   "title": "Three Months of Engineering in Two Days",
-   "subtitle": "How Sierra used Codex to overhaul access control in 48 hours.",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "subtitle": "How Sierra built an internal AI platform in days instead of months.",
    "original_title": "Sierra completes 3 months of work in 2 days with Codex",
    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "source": "OpenAI",
    "category": "ai",
    "kind": "rss",
    "lang": "en",
-   "summary": "Sierra built an internal AI platform called Pinecone to handle everything from meeting agendas to code reviews, driving company-wide adoption past ninety percent within three months of launch. Rather than spending months building an agent harness from scratch, the engineering team plugged directly into Codex's app server to run their cloud agents in just one week.\n\nAs the platform became essential to daily operations, the team faced the daunting task of implementing role-based access control across the entire system. Without assistance, engineer Allen Chen estimated the architectural overhaul would have consumed an entire quarter.\n\nInstead, using Codex to plan, generate over a hundred parallel pull requests, and agentically verify them using browser tools, Chen completed the eighty-permission overhaul in just two days, outputting fifty thousand lines of code.",
+   "summary": "Sierra built an internal AI platform named Pinecone to transform everyday employee work, from preparing for meetings to shipping code, achieving over ninety percent adoption across the company within three months of launch. Rather than spending months developing an agent harness from scratch, the engineering team used Codex and its app server to get an end-to-end cloud agent running in just one week.\n\nAs the platform grew essential to daily operations, engineer Allen Chen needed to implement role-based access control across eighty permissions. While manual refactoring would have taken at least a quarter, Codex allowed him to complete the massive overhaul in two days by generating over a hundred pull requests and fifty thousand lines of code in parallel.\n\nUsing the orchestrator to delegate work to sub-agents and verify changes through browser tools, the team managed planning, implementation, and rollout seamlessly. \"With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.\"",
    "relevance": 3,
    "score": 9,
-   "seen_at": "2026-12-05T16:32:30.755477+00:00",
+   "seen_at": "2026-12-05T16:32:51.210868+00:00",
    "published_at": "2026-12-04T00:00:00+00:00",
-   "batch_at": "2026-12-05T16:31:32.277934+00:00"
+   "batch_at": "2026-12-05T16:31:48.019317+00:00"
   },
   {
    "title": "La Juve non incanta ma passa: Kolo stende il Sassuolo e prenota l'Olimpico",
@@ -608,22 +592,6 @@
    "seen_at": "2026-12-04T01:20:28.408514+00:00",
    "published_at": "2026-12-03T18:19:00+00:00",
    "batch_at": "2026-12-04T01:19:32.659213+00:00"
-  },
-  {
-   "title": "Gukesh sbatte contro il muro di Sindarov nell'ottava partita",
-   "subtitle": "Un tentativo audace in apertura non basta a scalfire il solido leader del mondiale.",
-   "original_title": "Campionato del Mondo di Scacchi - Partita 8 | Salesforce FIDE WC Match 2026",
-   "link": "https://www.youtube.com/watch?v=8ZNHGElqE0U",
-   "source": "Chess.com Italiano",
-   "category": "scacchi",
-   "kind": "yt",
-   "lang": "it",
-   "summary": "Sotto di due punti nel punteggio e con i minuti contati nel girone di ritorno, Dumaraju Gukesh si trova nella condizione di dover rischiare tutto con i pezzi bianchi. Nell'ottava partita del campionato del mondo a Ginevra, il campione in carica prova a sorprendere Jawokhir Sindarov già dalla primissima fase, scegliendo una linea insolita e periferica con l'inglese simmetrica aperta da B3. Un'idea pensata per evitare le secche delle varianti più battute e costringere lo sfidante a pensare da solo fin dalle prime battute.\n\nSindarov però non si scompone, gestisce i quattro minuti di riflessione iniziale e risponde con la simmetrica B6, mantenendo il controllo della posizione e neutralizzando l'iniziativa avversaria con una precisione chirurgica. Gukesh tenta il tutto per tutto con una mossa coraggiosa come l'arrocco lungo, ma la reazione dello sfidante è fredda e calcolata, pronta a sterilizzare ogni velleità d'attacco e a traghettare la partita verso la semplificazione e il successivo cambio delle torri.\n\nLa patta finale suggellata per ripetizione lascia l'amaro in bocca al bianco, incapace di graffiare un avversario che continua a non concedere nulla. Col bianco è frustrante non avere vantaggio, ammetterà Gukesh in conferenza stampa, mentre Sindarov gestisce il vantaggio di più due con la maturità di un veterano, confermando che a questo livello ogni minimo errore di preparazione si paga carissimo.",
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-12-05T16:33:23.871487+00:00",
-   "published_at": "2026-12-03T17:15:15+00:00",
-   "batch_at": "2026-12-05T16:31:32.277934+00:00"
   },
   {
    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
