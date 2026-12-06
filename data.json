@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:06:28.572849+00:00",
+ "generated_at": "2026-12-06T16:32:09.941104+00:00",
  "items": [
   {
    "title": "The 5 Mobility Moves Every Runner Needs to Stay Strong Through Long Runs",
@@ -176,6 +176,22 @@
    "seen_at": "2026-12-06T11:07:11.149903+00:00",
    "published_at": "2026-12-06T00:00:00+00:00",
    "batch_at": "2026-12-06T11:05:01.338219+00:00"
+  },
+  {
+   "title": "Gamificare lo studio universitario con l'IA",
+   "subtitle": "Un giovane ingegnere del Politecnico costruisce un'app per esami e test d'ammissione.",
+   "original_title": "Vuoi Aprire Un Business Dopo L’Università? Guarda Questo Video",
+   "link": "https://www.youtube.com/watch?v=Ilqq01Qnqao",
+   "source": "Marco Montemagno (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il giovane fondatore di Sapiverse, un'app nata a giugno per preparare ai test di ammissione universitari e agli esami tramite quiz interattivi e intelligenza artificiale, si confronta con due esperti per capire come far crescere la sua startup. Partito da otto mila registrati, l'ideatore gestisce tutto da solo sfruttando la programmazione assistita dall'IA, ma ammette di non avere ancora una strada commerciale ben delineata.\n\nDurante il colloquio viene criticata la scelta di disperdere le energie su qualsiasi facoltà e su contenuti di cultura generale troppo ampi. Gli esperti consigliano invece di stringere il focus verticalmente sull'ingegneria in Italia, sfruttando la credibilità del fondatore ed eliminando le distrazioni iniziali. Si suggerisce di curare maggiormente la narrazione personale e la prima interazione visiva dell'utente, spesso penalizzata da pagine statiche che fanno perdere subito l'attenzione.\n\nPer quanto riguarda il modello di business, si discute se puntare su finanziamenti esterni con investitori a rischio o autofinanziarsi tramite abbonamenti. Viene evidenziato come gli investitori non scommettano sulla tecnologia, che oggi è una merce comune, ma sul fondatore e sulla sua storia. La strategia migliore resta quella di accompagnare lo studente di ingegneria dalla culla alla tomba, offrendo prima un aiuto urgente per il test d'ingresso e poi fidelizzandolo per l'intero percorso accademico.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-06T16:33:06.419046+00:00",
+   "published_at": "2026-12-06T00:00:00+00:00",
+   "batch_at": "2026-12-06T16:32:09.941104+00:00"
   },
   {
    "title": "I Love Running in Graveyards—But Is It Disrespectful?",
@@ -4807,53 +4823,6 @@
    "seen_at": "2026-11-22T16:37:05.292790+00:00",
    "published_at": "2026-11-22T15:50:25+00:00",
    "batch_at": "2026-11-22T16:35:43.226001+00:00"
-  },
-  {
-   "title": "Infortunio grave per Doué al Psg",
-   "subtitle": "Doué out per la rottura del crociato prima della Roma in Champions League.",
-   "original_title": "Dou&eacute; si rompe il crociato, cosa cambia per il Psg prima della Roma&nbsp;",
-   "link": "https://www.corrieredellosport.it/news/calcio/calcio-estero/ligue-1/2026/11/22-152762121/dou_si_rompe_il_crociato_cosa_cambia_per_il_psg/",
-   "source": "Corriere dello Sport",
-   "category": "calcio",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Il Paris Saint-Germain perde Désiré Doué a causa della rottura del legamento crociato anteriore del ginocchio destro, rimediata durante la partita di Ligue 1 contro il Nizza. L'attaccante francese dovrà sottoporsi a intervento chirurgico e salterà la prossima sfida di Champions League contro la Roma. Si tratta del secondo grave infortunio nel reparto offensivo per la squadra di Luis Enrique, che deve fare a meno anche di Kvaratskhelia.",
-   "bullets": [
-    "Désiré Doué ha riportato la rottura del legamento crociato anteriore del ginocchio destro durante la sfida di Ligue 1 contro il Nizza.",
-    "L'infortunio è avvenuto al 44' del primo tempo dopo una torsione del ginocchio nel tentativo di proteggere il pallone.",
-    "Il giocatore sarà sottoposto a intervento chirurgico entro la fine del mese.",
-    "Il Psg dovrà fare a meno di Doué e di Kvaratskhelia per la prossima partita di Champions League contro la Roma al Parco dei Principi.",
-    "Luis Enrique ha a disposizione alternative in attacco come Ferran Torres e Dembelé per ridisegnare il reparto offensivo."
-   ],
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-11-22T15:37:30.828346+00:00",
-   "published_at": "2026-11-22T14:41:26+00:00",
-   "batch_at": "2026-11-22T15:36:36.594468+00:00"
-  },
-  {
-   "title": "How Cold Weather Impacts Running Physiology and Performance",
-   "subtitle": "Learn how cold temperatures impair neuromuscular function and how to adjust your training.",
-   "original_title": "Research Says Cold Muscles Produce Less Power. Here’s How to Protect Your Performance on Frigid Runs.",
-   "link": "https://www.runnersworld.com/training/a74430548/cold-weather-running-performance/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Cold temperatures induce vasoconstriction and slow nerve conduction, reducing muscle power, elasticity, and overall endurance. To maintain performance and prevent injury during winter runs, runners should warm up indoors, layer breathable fabrics, and adjust their pace based on perceived exertion rather than target splits.",
-   "bullets": [
-    "Vasoconstriction redirects blood flow away from extremities toward the core, reducing peripheral oxygen delivery and impairing nerve conduction.",
-    "Cold muscles and tendons lose elasticity, behaving like a cold rubber band with a higher risk of strains and tears.",
-    "Perform a 5-minute indoor warmup of dynamic drills to raise core temperature and activate metabolism before heading out.",
-    "Wear 2 to 3 layers of moisture-wicking fabrics with a wind- and water-resistant outer shell.",
-    "Match effort to rate of perceived exertion (RPE) rather than trying to hit normal paces in freezing conditions.",
-    "Change out of sweaty clothes immediately post-run to prevent rapid core temperature drops."
-   ],
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-11-22T15:38:28.092543+00:00",
-   "published_at": "2026-11-22T13:00:00+00:00",
-   "batch_at": "2026-11-22T15:36:36.594468+00:00"
   },
   {
    "title": "Analisi strategica per una startup di filamenti 3D riciclati",
