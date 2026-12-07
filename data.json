@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-07T14:56:18.051053+00:00",
+ "generated_at": "2026-12-07T16:31:22.859428+00:00",
  "items": [
+  {
+   "title": "Il problema più difficile della fisica classica in cabina di pilotaggio",
+   "subtitle": "Prevedere le turbolenze in aereo tra fluidi caotici e intelligenza artificiale",
+   "original_title": "Perché è difficile prevedere le turbolenze in aereo e come l’AI potrebbe aiutare i piloti a evitarle",
+   "link": "https://www.geopop.it/perche-e-difficile-prevedere-le-turbolenze-in-aereo-e-come-lai-potrebbe-aiutare-i-piloti-a-evitarle/",
+   "source": "Geopop",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Le turbolenze restano una sfida aperta per i piloti e la scienza, che le studia dai tempi dei disegni sui vortici d'acqua realizzati da Leonardo da Vinci all'inizio del Cinquecento. Michael Murillo, docente di fisica teorica e computazionale, definisce la turbolenza come «il problema più difficile ancora irrisolto della fisica classica», un ostacolo complesso perché l'aria si muove in mulinelli che si suddividono su scale differenti, cambiando rapidamente per minime variazioni di temperatura o velocità.\n\nOggi la situazione sta cambiando grazie al traffico aereo e alla mole di informazioni generate dai velivoli. Un motore aeronautico produce circa venti terabyte di dati in un'ora di volo e, applicando un principio di crowdsourcing, ogni aereo contribuisce a descrivere le condizioni atmosferiche incontrate. A questo si aggiunge l'intelligenza artificiale, utile ad analizzare le equazioni di Navier-Stokes che descrivono il movimento dei fluidi.\n\nNonostante i modelli di apprendimento automatico e i sistemi avanzati, Larry Cornman avverte che non bisogna nutrire aspettative eccessivamente ottimistiche, ricordando che «non siamo affatto vicini a raggiungere una precisione predittiva dell’80, 90 o 100%» di fronte a un'atmosfera che resta un sistema caotico e in continuo mutamento.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-07T16:32:39.697841+00:00",
+   "published_at": "2026-12-07T15:00:47+00:00",
+   "batch_at": "2026-12-07T16:31:22.859428+00:00"
+  },
   {
    "title": "15 Fun Half Marathons to Run in 2026",
    "subtitle": "From midnight Area 51 runs to Gilded Age tours, fifteen 13.1-mile races that skip the ordinary.",
@@ -176,6 +192,22 @@
    "seen_at": "2026-12-07T11:08:37.843059+00:00",
    "published_at": "2026-12-07T00:00:00+00:00",
    "batch_at": "2026-12-07T11:06:23.496941+00:00"
+  },
+  {
+   "title": "Harness Adapters for All, Now!",
+   "subtitle": "Train small LoRAs to make open-weight models fit your favorite tool loop.",
+   "original_title": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "source": "Hugging Face",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Open-weight models often stumble through unfamiliar developer harnesses by trial and error. Training small sets of extra weights, or LoRAs, while keeping base weights frozen can radically improve domain performance and tool efficiency. When tested on Terminal-Bench 2.1, an Inkling 2 Mini Pi adapter solved 70.8% of tasks compared to 56.2% for the base model, finishing identical problems using 38% fewer output tokens and 22% fewer tool calls.\n\nDesigning a reliable training recipe requires careful task filtering to avoid zero-advantage groups where every attempt either passes or fails. Filtering out tasks that the model always solves or breaks dropped the share of dead gradient groups from over 50% down to roughly 20-30%. Training runs also demand close scrutiny of infrastructure traps, such as verifier timeouts, mismatched conda environments on PATH, and hidden per-call token caps that silently truncate reasoning mid-trace.\n\nMerging checkpoints across training steps can lock in gains without additional compute. Averaging LoRA weights from steps 100, 200, and 300 on a cyber security benchmark lifted Patch-Eval performance while cutting output tokens and tool calls by up to 11%. Developers can replicate these setups on small models like LFM3-1.7B for minimal cost by submitting detached jobs, verifying test environments, and publishing the resulting weights with the harness-adapter tag.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-07T16:33:05.771626+00:00",
+   "published_at": "2026-12-07T00:00:00+00:00",
+   "batch_at": "2026-12-07T16:31:22.859428+00:00"
   },
   {
    "title": "OTQs Galore! A Whopping 104 Runners Qualified for the Olympic Marathon Trials at CIM",
