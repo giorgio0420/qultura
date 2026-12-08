@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-08T15:18:43.456774+00:00",
+ "generated_at": "2026-12-08T16:31:36.052763+00:00",
  "items": [
+  {
+   "title": "Trionfo Roma in Youth League, il Napoli saluta la coppa",
+   "subtitle": "I giallorossi superano lo Sporting 2-0, mentre gli azzurri capitolano ancora contro il Bruges.",
+   "original_title": "Youth League: la Roma batte anche lo Sporting, Napoli eliminato",
+   "link": "https://www.corrieredellosport.it/news/calcio/champions-league/youth-league/2026/12/08-153145076/youth_league_la_roma_batte_anche_lo_sporting_napoli_eliminato/",
+   "source": "Corriere dello Sport",
+   "category": "calcio",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "La Roma Primavera di Mattia Scala chiude la League Phase con una prova di forza al Tre Fontane, liquidando lo Sporting Lisbona per due a zero grazie alle reti di Teixeira Falcetta e Paratici. Chiusa la pratica con tredici punti in classifica, i giallorossi attendono ora il sorteggio dell'undici dicembre per scoprire il proprio destino nei sedicesimi di finale, con l'obiettivo di rientrare tra le prime sei della classe per assicurarsi il fattore campo.\n\nPercorso ben diverso per il Napoli di Antonio Nocerino, che dice addio alla competizione continentale incassando la quinta sconfitta in sei gare. I giovani partenopei cedono a Cercola per due a zero sotto i colpi di Van Britsom e Da Silva, sancendo un epilogo amaro per la loro avventura europea.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-08T16:33:48.517486+00:00",
+   "published_at": "2026-12-08T15:35:13+00:00",
+   "batch_at": "2026-12-08T16:31:36.052763+00:00"
+  },
   {
    "title": "Chicago Marathon Applications Skyrocket to 350,000",
    "subtitle": "Getting a bib for the Windy City just became an extreme sport.",
@@ -160,6 +176,22 @@
    "seen_at": "2026-12-08T11:06:52.610179+00:00",
    "published_at": "2026-12-08T00:00:00+00:00",
    "batch_at": "2026-12-08T11:04:25.758093+00:00"
+  },
+  {
+   "title": "Ho lanciato una startup in sette giorni con gli agenti AI",
+   "subtitle": "Mettere online un prototipo fatto dall'AI richiede un consiglio dei saggi e molta manutenzione.",
+   "original_title": "Ho Lanciato Una Startup in 7 Giorni",
+   "link": "https://www.youtube.com/watch?v=aHCbmCao_1c",
+   "source": "Marco Montemagno (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il prototipo dello strumento di visibilità Geo per motori di intelligenza artificiale è pronto, ma pubblicarlo direttamente è fuori discussione. Gli agenti AI sono molto bravi a fare il lavoro, ma sono molto poco bravi a giudicare il proprio lavoro. Prima di fare qualsiasi mossa, serve un rigoroso fact check incrociato affidato ad altri modelli di frontiera.\n\nIl codice viene esportato da Hostinger, caricato su Google Drive e dato in pasto a un sistema di orchestrazione con Claude Fable 5.2, Astra OpenAI 6.2 e Gemini. Dopo ore di analisi approfondite, il sito viene trasferito su una VPS di Hostinger e integrato nel dominio di Spiegamelo Facile con un design ripulito dai soliti cliché dell'estetica artificiale.\n\nIl servizio viene prezzato a quarantanove euro al mese, una cifra ricorrente che apre inevitabilmente a una serie di problemi infrastrutturali e burocratici. L'audit incrociato individua falle nella sicurezza del server, la gestione dei token gratuiti, l'invio delle email, l'integrazione di Stripe e PayPal, oltre al necessario via libera dello studio legale.\n\nLo strumento non è un esercizio teorico ma un servizio reale pensato per risolvere un problema concreto, lo stesso che l'autore affronta per la propria media company. Nel giro di pochi giorni la prova end-to-end sarà attiva online per verificare se l'esperimento genererà o meno del fatturato reale.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-08T16:33:38.127989+00:00",
+   "published_at": "2026-12-08T00:00:00+00:00",
+   "batch_at": "2026-12-08T16:31:36.052763+00:00"
   },
   {
    "title": "How to Run Strong Through Cold and Flu Season",
