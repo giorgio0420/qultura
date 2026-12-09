@@ -562,6 +562,22 @@
    "batch_at": "2026-12-08T19:42:27.441954+00:00"
   },
   {
+   "title": "Il compleanno amaro e il rischio al limite",
+   "subtitle": "La russa che tradisce le attese e Gukesh che forza oltre il buonsenso",
+   "original_title": "Campionato del Mondo di Scacchi - Partita 12 | Salesforce FIDE WC Match 2026",
+   "link": "https://www.youtube.com/watch?v=rq7Smklpi7U",
+   "source": "Chess.com Italiano",
+   "category": "scacchi",
+   "kind": "yt",
+   "lang": "it",
+   "summary": "Il dodicesimo atto del match mondiale a Ginevra si apre nel segno della classica e granitica difesa russa, scelta da un Sindarov visibilmente teso per il crollo della vigilia e deciso a festeggiare i ventuno anni spegnendo ogni briciolo di incendio sulla scacchiera. Gukesh, rinvigorito dal punto riacciuffato in extremis, sceglie invece di non accontentarsi di una quiete noiosa e prova a sparigliare le carte con una spinta precoce e aggressiva. Il campione del mondo in carica, con il bianco, cerca con insistenza il varco per attaccare il re avversario, ma la sua manovra perde rapidamente di coerenza posizionale, lasciando sul terreno pezzi sospesi e una preoccupante mancanza di coordinazione.\n\nLa partita si infiamma quando Sindarov, con la lucidità fredda del grande stratega, individua la falla e piazza una mossa di donna tanto inattesa quanto devastante. L'uzbeco prende il totale controllo della colonna e comincia a stringere il cerchio attorno al re bianco, costretto a una marcia rocambolesca e pericolosa verso il centro della scacchiera. Gukesh, tradito dalla frenesia e forse dall'eccessiva euforia del giorno prima, smarrisce il filo logico della difesa e si ritrova a subire l'iniziativa implacabile dell'avversario con il tempo che scorre inesorabile sull'orologio.\n\nLa pressione psicologica e la precisione chirurgica del nero ribaltano completamente l'inerzia del confronto, riconsegnando a Sindarov le chiavi della partita proprio nel momento più delicato della competizione. Con un vantaggio di tempo abissale e la posizione del bianco ormai sull'orlo del baratro, il ventunenne uzbeco si ritrova a un passo dal regalarsi il punto decisivo per ipotecare la corona iridata, lasciando al giovane indiano l'amara consapevolezza di aver esagerato il rischio.",
+   "relevance": 5,
+   "score": 5,
+   "seen_at": "2026-12-09T16:38:17.455901+00:00",
+   "published_at": "2026-12-08T18:13:39+00:00",
+   "batch_at": "2026-12-09T16:31:33.183290+00:00"
+  },
+  {
    "title": "This 8-Week Base Plan Combines Run and Strength Workouts to Maintain Your Hard-Earned Fitness Through the Winter",
    "subtitle": "Bridge the off-season gap with heavy lifts and miles.",
    "original_title": "This 8-Week Base Plan Combines Run and Strength Workouts to Maintain Your Hard-Earned Fitness Through the Winter",
@@ -688,6 +704,22 @@
    "seen_at": "2026-12-09T01:30:46.511836+00:00",
    "published_at": "2026-12-08T14:20:38+00:00",
    "batch_at": "2026-12-09T01:30:19.192548+00:00"
+  },
+  {
+   "title": "Aircraft Analysis with the Aero.FixedWing Object",
+   "subtitle": "Modeling and analyzing fixed-wing aircraft dynamics in MATLAB",
+   "original_title": "Aircraft Analysis with the Aero.FixedWing Object",
+   "link": "https://www.youtube.com/watch?v=e-Ndzeivovk",
+   "source": "MATLAB",
+   "category": "ai",
+   "kind": "yt",
+   "lang": "en",
+   "summary": "The aero.fixedwing class object from the Aerospace Toolbox in MATLAB serves as a core structure holding all aircraft information through supporting subclasses. Basic geometric measurements and unit systems are handled directly by the object, while aerodynamic and control surfaces are managed by the surface subclass. The propulsion system is modeled through the thrust subclass, and the coefficient data—the heart of the analysis—integrates force and moment coefficients to model the aircraft's dynamics.\n\nThis setup allows engineers to assess static and dynamic stability, evaluate linear and non-linear dynamics for flight controller design, and estimate dynamic behavior over time. Constructing a conventional aircraft involves nesting control surfaces like elevators and rudders onto their respective aerodynamic surfaces, incorporating the thrust vector, and populating the coefficient table using methods such as digital datcom or first-principle analysis. By separating the configuration from the aircraft state, which tracks mass, inertia, and six DOF motion parameters, the coefficient data remains fixed while individual states change.\n\nBuilt-in methods enable comprehensive evaluation ranging from static stability derivatives and flying qualities to state-space linearization and real-time force calculations under specific environmental conditions. These capabilities provide a modular and extensible workflow for early design validation and optimization.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-09T16:32:06.926306+00:00",
+   "published_at": "2026-12-08T14:14:50+00:00",
+   "batch_at": "2026-12-09T16:31:33.183290+00:00"
   },
   {
    "title": "Gen Z tra chatbot e amici: chi sceglie cosa quando serve sostegno",
@@ -1632,6 +1664,22 @@
    "seen_at": "2026-12-05T13:09:55.388416+00:00",
    "published_at": "2026-12-04T21:02:27+00:00",
    "batch_at": "2026-12-05T13:08:13.151054+00:00"
+  },
+  {
+   "title": "La nona mossa che cambia tutto al Campionato del Mondo",
+   "subtitle": "Gukesh sceglie la Moderna contro Sindarov per riaprire il match",
+   "original_title": "Campionato del Mondo di Scacchi - Partita 9 | Salesforce FIDE WC Match 2026",
+   "link": "https://www.youtube.com/watch?v=5ZksH5nn5qQ",
+   "source": "Chess.com Italiano",
+   "category": "scacchi",
+   "kind": "yt",
+   "lang": "it",
+   "summary": "Sotto di due punti con sei partite ancora da giocare, il campione del mondo Gukesh si trova spalle al muro e decide di rischiare il tutto per tutto. Nel nono round della sfida di Ginevra contro l'uzbeko Javokir Sindarov, il diciannovenne indiano abbandona la teoria e le aperture tradizionali per presentarsi alla prima mossa con un inatteso G6, seguito da D6 e A6. Una scelta provocatoria e periferica rispetto agli standard dei match iridati, mossa dalla disperazione ma anche dalla lucidità: \"le ha provate un po' tutte\" col bianco senza riuscire a scalfire il solidissimo rivale, e dunque al nero serve un colpo di scena totale per forzare il caos.\n\nSindarov risponde con piglio deciso, evitando la via prudente di un A4 di blocco e imbastendo invece un attacco aggressivo sul lato di re con H4 e H5, sostenuto dalla spinta del centro. Ne nasce una partita estremamente spumeggiante, lontana anni luce dalle battaglie posizionali e soporifere viste in precedenza. La tensione sale alle stelle sulla scacchiera e sugli orologi, mentre la valutazione oggettiva oscilla costantemente sull'equilibrio. Con una serie di manovre precise, tra cui il coraggioso inserimento del cavallo e la spinta sulla colonna aperta, Gukesh riesce a complicare i piani del rivale, costringendolo a riflettere a lungo e dimostrando una tempra combattiva ben diversa dalla rassegnazione mostrata nei giorni precedenti.\n\nLa contesa si sposta così sul terreno scivoloso del calcolo puro e della gestione del tempo, dove la mancanza di incrementi prima della quarantesima mossa rende ogni decisione un vero e proprio salto nel vuoto. Gukesh si prende lunghi minuti per imbastire le sue minacce sulla casa C4, mentre Sindarov risponde colpo su colpo muovendo i pezzi con precisione chirurgica. La partita resta aperta a qualsiasi risultato, ma il semplice fatto di essere riuscito a strappare il match alla noia e a costringere l'avversario in un territorio inesplorato rappresenta già, per lo sfidante indiano, l'unico modo rimasto per provare a ribaltare la storia.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-12-09T16:38:48.674083+00:00",
+   "published_at": "2026-12-04T19:04:57+00:00",
+   "batch_at": "2026-12-09T16:31:33.183290+00:00"
   },
   {
    "title": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier",
