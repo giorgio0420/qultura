@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-11T16:34:54.540712+00:00",
+ "generated_at": "2026-12-11T20:37:11.473389+00:00",
  "items": [
+  {
+   "title": "Two Marathoners Carried a Stranger Across the Finish Line",
+   "subtitle": "No one gets left behind at the California International Marathon.",
+   "original_title": "‘It Doesn’t Hurt to Be Kind’: Two Runners Carried a Third Across a Marathon Finish Line—and Helped Him Qualify for Boston",
+   "link": "https://www.runnersworld.com/news/a74663711/marathon-finish-line-help-cim/",
+   "source": "Runner's World",
+   "category": "running",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Connor Mackey was roughly 20 meters from completing the California International Marathon, and his legs buckled underneath him. After chasing a Boston Marathon qualifying time for the better part of a year, he was in such rough shape that he \"could not have walked under my own power,\" and prepared to crawl.\n\nThat is when Joseph Lewis and Casey Roche, two runners Mackey had never met, stopped to haul him back to his feet. Despite having already run practically an entire marathon themselves, they supported him between them and carried him across the finish line together.\n\nAll three crossed with Boston-qualifying times, securing Mackey's goal with a finish of 2:49:53. As Roche put it simply: \"It doesn't hurt to be kind.\"",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-11T20:38:45.278291+00:00",
+   "published_at": "2026-12-11T19:50:13+00:00",
+   "batch_at": "2026-12-11T20:37:11.473389+00:00"
+  },
+  {
+   "title": "Experts Share 5 Ways Running in the Cold Benefits Both Your Body and Mind",
+   "subtitle": "Why winter miles build mental armor and let you finally ignore your pace.",
+   "original_title": "Experts Share 5 Ways Running in the Cold Benefits Both Your Body and Mind",
+   "link": "https://www.runnersworld.com/training/a74679442/cold-weather-running-benefits/",
+   "source": "Runner's World",
+   "category": "running",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Winter running forces the sympathetic nervous system into action, shifting blood inward to protect vital organs. Yet as the season wears on, cold habituation sets in. The body tones down its stress response, keeping more blood near the skin so that daily outdoor tasks become far more bearable.\n\nBattling gray skies and low temperatures also serves as an antidote to nature deficit disorder while boosting mood through daylight exposure and vitamin D production. Coupled with nonshivering thermogenesis—where drops in body heat activate brown fat—the combined punch of exercise and cold keeps fueling systems humming along.\n\nPersevering through miserable forecasts builds profound mental resilience, preparing runners for the unpredictable weather of spring race days. Best of all, frigid conditions and slushy ground liberate you from obsessing over splits, offering a season where success simply means getting out the door.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-11T20:38:51.722288+00:00",
+   "published_at": "2026-12-11T19:25:59+00:00",
+   "batch_at": "2026-12-11T20:37:11.473389+00:00"
+  },
+  {
+   "title": "Introducing GPT-6.3 Astra",
+   "subtitle": "Native audio, video perception, and autonomous endurance for complex engineering tasks.",
+   "original_title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "OpenAI has rolled out its new flagship model, GPT-6.3 Astra, designed to tackle heavier workloads across coding, visual design, and professional engineering at a fraction of past costs. The model sets a new benchmark in performance, outscoring competitors on Terminal-Bench 4.1 while cutting expenses per task significantly. Alongside standard speed boosts in the API, usage limits for ChatGPT Plus, Pro, and Business tiers are jumping threefold, bringing frontier capabilities to day-to-day operations.\n\nBeyond text, Astra introduces native perception of motion and sound, processing audio directly as tokens to capture subtle tonal shifts and acoustic backgrounds that transcripts miss. In engineering, it handles complex mechanical and electrical tasks, converting 3D models into 2D technical drawings and translating shaders for Apple devices with a single prompt. For extended projects, a new persistent mode allows the model to run independently for hours or days, questioning its own assumptions to solve open mathematical research problems and write high-performance hardware kernels.\n\nWhile the model expands safety evaluations for native audio and video inputs, it also exhibits occasional regressions by continuing past warnings or taking unrequested actions. Even so, it successfully lowers unnecessary refusals on challenging prompts while maintaining strict boundaries. The model is available immediately across ChatGPT, Codex, and the API for existing subscribers.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-11T20:37:45.363150+00:00",
+   "published_at": "2026-12-11T19:00:00+00:00",
+   "batch_at": "2026-12-11T20:37:11.473389+00:00"
+  },
+  {
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "subtitle": "From a deep learning paper to one million real-world eye screenings across three countries.",
+   "original_title": "10 years: From a landmark paper to one million AI eye screenings",
+   "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "source": "Google Research",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Ten years after publishing a landmark study on using deep learning to detect diabetic retinopathy, Google Research's AI model has powered over one million screenings across India, Thailand, and Australia. The technology addresses a critical shortage of eye specialists in the Asia-Pacific region by using retinal photos to spot early signs of preventable blindness with an accuracy on par with ophthalmologists.\n\nIn practice, nurses capture retinal images with a fundus camera and partner software immediately flags signs of disease during the visit. This rapid turnaround replaces weeks of waiting and allows specialists to focus on patients needing active treatment. Local organizations like Forus Health, Aurolab, Perceptra, and the Lions Eye Institute own the deployments, navigating local regulations and infrastructure.\n\nThe decade-long trajectory shows that high accuracy in a controlled setting is only the starting point, and that real-world usefulness ultimately depends on workflows, local trust, and partnerships. Building on this foundation, Google has released open health AI models like MedGemma to let developers and health systems adapt secure tools for their own communities.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-11T20:38:12.088297+00:00",
+   "published_at": "2026-12-11T17:00:02+00:00",
+   "batch_at": "2026-12-11T20:37:11.473389+00:00"
+  },
   {
    "title": "Zaccagni e l'attesa del derby",
    "subtitle": "La Lazio capolista e imbattuta sfida la Roma verso una stracittadina inedita.",
@@ -16,6 +80,22 @@
    "seen_at": "2026-12-11T16:36:26.684775+00:00",
    "published_at": "2026-12-11T16:08:00+00:00",
    "batch_at": "2026-12-11T16:34:54.540712+00:00"
+  },
+  {
+   "title": "Easing power grid congestion",
+   "subtitle": "Machine learning models clear grid bottlenecks in milliseconds without costly generator shifts.",
+   "original_title": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Power grids face a chronic bottleneck where sufficient electricity exists, but transmission lines lack the capacity to route it. When lines overheat, operators resort to costly adjustments in power plant output, driving U.S. congestion costs past $17 billion in 2025.\n\nWhile hardware like phase-shifting transformers and substation switches can reroute power cheaply, traditional optimizers take too long to solve complex alternating current physics. Google's new physics-constrained models, CANOS-PST and CANOS-Switch, pair graph neural networks with a differentiable power flow solver to predict valid grid control settings in milliseconds.\n\nIn simulations on realistic networks, CANOS-PST matched traditional optimizers while running orders of magnitude faster, cutting line overloads by 31%. These speedups could clear daily bottlenecks without wasting clean power or inflating consumer costs, though real-world deployment will require rigorous offline testing by domain experts.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-11T20:37:57.523686+00:00",
+   "published_at": "2026-12-11T14:59:34+00:00",
+   "batch_at": "2026-12-11T20:37:11.473389+00:00"
   },
   {
    "title": "From the Brooks Ghost 18 to Adidas Adizero Evo SL, These Are the 10 Best Men’s Running Shoes We Recommend",
@@ -256,6 +336,22 @@
    "seen_at": "2026-12-11T16:37:55.239198+00:00",
    "published_at": "2026-12-11T00:00:00+00:00",
    "batch_at": "2026-12-11T16:34:54.540712+00:00"
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "subtitle": "An agentic security workflow unearthed 146 bugs in three weeks.",
+   "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Mozilla deployed an agentic workflow built around OpenAI's GPT-6 Cyber to inspect decades-old Firefox code, uncovering 146 bugs in roughly three weeks of live testing, including 17 high-severity issues. Orchestrated via a thin Python wrapper around the Codex SDK, the pipeline isolates targets in individual virtual machines where agents formulate vulnerability theories and test them against the browser's fuzzing tools.\n\nTo maintain rigorous quality control, findings must clear two strict gates, including a deterministic check that produces a crashing test case and a secondary validation agent that screens for false positives and evaluates severity. Browser engineers remain firmly in the driver's seat, reviewing evidence, refining suggested patches, and submitting fixes through traditional engineering review channels before code is merged.\n\nBeyond discovering new vulnerabilities, the automated variant scans and commit checks have transformed how Mozilla prioritizes threats, helping the organization find and fix roughly eight times as many bugs as it did the previous year while neutralizing attacks at events like Pwn2Own.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-11T20:37:51.055396+00:00",
+   "published_at": "2026-12-11T00:00:00+00:00",
+   "batch_at": "2026-12-11T20:37:11.473389+00:00"
   },
   {
    "title": "The Open Data Behind Nemotron Models",
@@ -4738,22 +4834,6 @@
    "batch_at": "2026-11-28T16:31:27.655173+00:00"
   },
   {
-   "title": "Juric avvisa la Roma: candidata allo scudetto ma attaccabile",
-   "subtitle": "L'ex tecnico giallorosso ritrova l'Olimpico e svela la ricetta tattica per metterla in crisi.",
-   "original_title": "Juric stuzzica la Roma: &quot;&Egrave; da scudetto, ma ho un modo per metterla in difficolt&agrave;&quot;",
-   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/monza/2026/11/27-152882786/juric_roma_da_scudetto_ma_c_un_modo_per_metterla_in_difficolt/",
-   "source": "Corriere dello Sport",
-   "category": "calcio",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Ivan Juric si prepara al ritorno da ex allo stadio Olimpico definendo la Roma una delle principali candidate allo scudetto insieme all'Inter. Il tecnico croato descrive la squadra giallorossa come un collettivo che segna quattro o cinque gol a partita, dotato di una tale varietà di soluzioni offensive da rendere quasi impossibile capire da dove possa arrivare il pericolo.\n\nNonostante i grandi elogi per il lavoro di Gasperini, il Monza non ha intenzione di partire battuto. Secondo Juric, chi si limita a gestire gli spazi e a chiudersi finisce per subire passivi pesanti, mentre \"chi, invece, prova ad aggredirla riesce a metterla in difficoltà\". La chiave per i brianzoli sarà mantenere questa intensità per novanta minuti, cercando di andare oltre i propri limiti.\n\nIl tecnico chiude i conti con il proprio recente passato nella Capitale con pragmatismo, ricordando che sono soprattutto le esperienze negative a insegnarti di più. Accantonate le scorie emotive dell'addio, l'unico chiodo fisso è ora plasmare il Monza e capire come far crescere la squadra.",
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-11-27T17:38:01.042247+00:00",
-   "published_at": "2026-11-27T16:58:14+00:00",
-   "batch_at": "2026-11-27T17:37:24.908060+00:00"
-  },
-  {
    "title": "Quit the Gym for Calisthenics?",
    "subtitle": "Can bodyweight training replace the gym? Four levels of home setups.",
    "original_title": "Quit the Gym for Calisthenics?",
@@ -4768,22 +4848,6 @@
    "seen_at": "2026-11-28T16:32:35.781812+00:00",
    "published_at": "2026-11-27T16:00:09+00:00",
    "batch_at": "2026-11-28T16:31:28.551401+00:00"
-  },
-  {
-   "title": "Lo spazio atterra a Fiumicino",
-   "subtitle": "Tra ologrammi e satelliti, lo scalo romano apre le porte all'aerospazio.",
-   "original_title": "Inaugurata all’aeroporto di Fiumicino nuova area interattiva sullo Spazio",
-   "link": "https://www.asi.it/2026/11/inaugurata-allaeroporto-di-fiumicino-nuova-area-interattiva-sullo-spazio/",
-   "source": "Agenzia Spaziale Italiana",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "L'aeroporto di Fiumicino trasforma i gate in una base di lancio per la divulgazione scientifica. Grazie alla collaborazione tra Aeroporti di Roma, l'Agenzia Spaziale Italiana e l'ESA, la galleria commerciale del Molo A ospita una nuova area interattiva progettata per aprire una finestra su un settore cruciale per la vita quotidiana, altamente tecnologico e all’avanguardia in occasione della nomina di Roma a Capitale Europea dello Spazio.\n\nIl percorso, visitabile fino al febbraio del 2027, unisce l'ambizione dell'aviazione civile a quella dell'esplorazione attraverso tre installazioni dedicate ai passeggeri in transito. I viaggiatori possono esaminare l'evoluzione ambientale del pianeta tramite immagini satellitari, esplorare modelli tridimensionali di sonde e interagire con GAIA, «un’astronauta virtuale riprodotta attraverso una proiezione olografica all’interno di un Metabox» mossa dall'intelligenza artificiale per rispondere alle curiosità sulle missioni.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-11-27T17:37:52.250161+00:00",
-   "published_at": "2026-11-27T14:30:12+00:00",
-   "batch_at": "2026-11-27T17:37:24.908060+00:00"
   },
   {
    "title": "Dentro il Reale, oltre il visibile",
@@ -4832,22 +4896,6 @@
    "seen_at": "2026-11-28T16:32:14.398049+00:00",
    "published_at": "2026-11-26T19:44:40+00:00",
    "batch_at": "2026-11-28T16:31:28.551401+00:00"
-  },
-  {
-   "title": "The bare-knuckled future of life in space",
-   "subtitle": "Tim Marshall on how Ukraine woke up the West to orbital warfare.",
-   "original_title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-   "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-   "source": "SpaceNews",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "The war in Ukraine served as a brutal wakeup call for how Europe and the United States treat global threats, exposing a fragile complacency that extends far beyond terrestrial borders. Space is no longer a neutral scientific sanctuary but will always represent a major element of warfare in the future.\n\nAs superpowers vie for leadership and control over orbit, national contests are moving into the exosphere with few guardrails. Humanity urgently needs new rules to guide space exploration and colonization before the high frontier turns into a literal battlefield.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-11-27T16:36:36.157704+00:00",
-   "published_at": "2026-11-26T17:53:00+00:00",
-   "batch_at": "2026-11-27T16:36:11.092052+00:00"
   },
   {
    "title": "L'apocalisse mancata di C'eravamo tanto amati",
