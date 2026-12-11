@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:25:18.451086+00:00",
+ "generated_at": "2026-12-11T00:34:00.581439+00:00",
  "items": [
   {
    "title": "The Open Data Behind Nemotron Models",
@@ -144,6 +144,22 @@
    "seen_at": "2026-12-10T16:32:35.558342+00:00",
    "published_at": "2026-12-10T14:00:00+00:00",
    "batch_at": "2026-12-10T16:31:20.691967+00:00"
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "subtitle": "Predicting how cellular messaging networks flip molecular switches",
+   "original_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Uncovering how cells interpret and respond to changing conditions requires understanding how signaling enzymes, known as kinases, flip the molecular switches that coordinate cellular decisions. For more than 95 percent of known protein phosphate sites across species, scientists still do not know which kinase flips the switch, leaving a critical gap in our cellular wiring diagram.\n\nBuilt on AlphaFold 3, AlphaFold Kinome models the kinase, full-length target protein, and essential chemical cofactors together in three-dimensional space. By looking at these components as a single interacting unit, the model captures physical effects that traditional peptide screening misses, including distant docking interactions between the kinase and protein substrate, outperforming both wet-lab screens and sequence-based models.\n\nTraining exclusively on human and mouse data, the model generalizes across more than one billion years of evolution to predict signaling in organisms it has never seen before. Live-cell experiments in fission yeast confirmed that these predictions successfully identified previously unlinked targets involved in chromosome separation, helping researchers uncover new biology and map signaling pathways from scratch.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-11T00:34:21.670093+00:00",
+   "published_at": "2026-12-10T13:59:25+00:00",
+   "batch_at": "2026-12-11T00:34:00.581439+00:00"
   },
   {
    "title": "Il Napoli a giudizio a Roma per falso in bilancio",
