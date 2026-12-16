@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-16T03:06:00.076113+00:00",
+ "generated_at": "2026-12-16T15:13:13.415625+00:00",
  "items": [
+  {
+   "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+   "subtitle": "How a midwestern campus built a monopoly on moonwalkers.",
+   "original_title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+   "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+   "source": "SpaceNews",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "West Lafayette, Indiana is an unlikely epicenter for the cosmos, yet Purdue University has quietly cultivated a heavy-metal legacy as the \"Cradle of Astronauts.\" From Gus Grissom to Neil Armstrong and Gene Cernan, thirty alumni have reached space, backed by hundreds of engineers who engineered the mechanics of getting them there. That lineage traces directly back to Maurice Zucrow, who established the nation's earliest university rocket propulsion research program in the 1940s and forged a culture centered on tackling the hardest engineering challenges.\n\nAs the cosmos shifts from government monopolies to commercial enterprise, Purdue is rewiring its curriculum to meet the demands of SpaceX, Blue Origin, and the Artemis era. The institution launched a new online major in space systems engineering designed to teach working professionals how to orchestrate complex systemic solutions rather than just isolated rocket parts. Because the modern aerospace sector demands a grasp of both business and orbital mechanics, the university aims to feed an expanding commercial market hungry for comprehensive launch systems.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-16T15:17:45.026614+00:00",
+   "published_at": "2026-12-16T15:00:00+00:00",
+   "batch_at": "2026-12-16T15:13:13.415625+00:00"
+  },
   {
    "title": "How to Safely Increase Running Intensity So You Keep Progressing",
    "subtitle": "Stop running the same loop at the same speed; dial up your intensity instead.",
@@ -4594,22 +4610,6 @@
    "batch_at": "2026-12-02T16:43:10.941489+00:00"
   },
   {
-   "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-   "subtitle": "Nanosatellites prove 5G space links can hold up.",
-   "original_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-   "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-   "source": "SpaceNews",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Tyvak International has successfully wrapped up the LIDE nanosatellite mission, delivering stable two-way 5G communications between ground terminals through a low Earth orbit satellite. Funded by the European Space Agency and the Italian Space Agency, the 12U CubeSat mission put international mobile standards to the test using a communications payload built by Picosats.\n\nTesting with ESA’s ESTEC laboratory confirmed solid connections even at low elevation angles, while software from Celeste Technologies established an end-to-end link compliant with 3GPP Release 17. The results validate non-terrestrial networks that extend connectivity through space.\n\nBuilding on these operations, ESA has selected Tyvak to lead a new mission named TIDE, scheduled to begin implementation in 2027. TIDE will test whether a low Earth orbit 5G link can operate efficiently using time-division duplexing to make more flexible use of the radio spectrum.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-02T04:55:20.191121+00:00",
-   "published_at": "2026-12-02T04:08:48+00:00",
-   "batch_at": "2026-12-02T04:54:42.527018+00:00"
-  },
-  {
    "title": "Bringing dots to more people in ChatGPT",
    "subtitle": "OpenAI expands proactive AI assistants worldwide with new integrations and commerce tools.",
    "original_title": "Bringing dots to more people in ChatGPT",
@@ -4704,38 +4704,6 @@
    "seen_at": "2026-12-03T11:13:51.907043+00:00",
    "published_at": "2026-12-02T00:00:00+00:00",
    "batch_at": "2026-12-03T11:12:26.536012+00:00"
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "subtitle": "Google DeepMind's open model lets workstations screen drugs virtually.",
-   "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Google DeepMind has introduced CellGemma, an open-source foundation model built to predict how human cells react to candidate treatments. Because a drug rarely does just one thing inside a cell, physical trial-and-error at the lab bench remains slow and expensive. CellGemma changes the odds by allowing biological scientists to run large-scale virtual screens quickly and privately on a single workstation GPU.\n\nBuilt on the Gemma architecture and trained on more than 564 million cell states, the model treats nearly 20,000 human genes as whole units rather than split tokens. It pairs each cell sentence with deep biological context and zeroes in on true treatment-specific shifts. This lets it capture nearly 50 percent more true biological signal than a simple statistical average while avoiding wasted capacity on unchanged background genes.\n\nIn collaboration with academic partners, researchers used CellGemma to run over a million virtual simulations across genome-wide and chemical screens. The goal was to find a way to increase expression of the GPNMB antigen on tumor cells to sensitize them to CAR T immunotherapy. Guided by the model's predictions, pretreating resistant thyroid cancer cells with prioritized drugs successfully boosted surface GPNMB levels and enabled human CAR T cells to eliminate the tumor cells.",
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-12-02T04:55:08.915983+00:00",
-   "published_at": "2026-12-01T17:01:46+00:00",
-   "batch_at": "2026-12-02T04:54:42.527018+00:00"
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "subtitle": "Agentic science workbenches tackle literature bottlenecks and hallucinations.",
-   "original_title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Scientific literature represents humanity's cumulative record of knowledge, yet the sheer volume of millions of annual publications creates a massive bottleneck for researchers. Critical measurements remain buried in dense prose, messy figures, and secondary spreadsheets, turning the verification of references and primary claims into an exhausting manual chore.\n\nGoogle is rolling out new Scientific Literature customizations within its Antigravity agentic workbench to address this friction. The Dataset Curator extracts and combines quantitative and qualitative data across PDFs, figures, and supplementary materials, converting weeks of manual spreadsheet work into hours while linking every extracted point directly back to its source.\n\nComplementing data extraction, the Citation Checker audits papers by matching bibliographical entries against authoritative databases like CrossRef and OpenAlex. The tool runs a two-tier audit to test whether cited papers logically support their in-text claims, aiming to catch ungrounded attributions and bibliographic hallucinations before publication.\n\nTo feed these workflows without wasting tokens or hitting rate limits, the Paper Finder skill programmatic handles open-access PDF and supplement retrieval. Rather than replacing human judgment on nuanced scholarly claims, the underlying Gemini-powered models provide interactive viewers that let researchers jump straight to highlighted bounding boxes in source texts.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-02T04:55:14.311062+00:00",
-   "published_at": "2026-12-01T16:58:29+00:00",
-   "batch_at": "2026-12-02T04:54:42.527018+00:00"
   },
   {
    "title": "L'ipocrisia degli adulti sui social",
