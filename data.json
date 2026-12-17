@@ -258,6 +258,22 @@
    "batch_at": "2026-12-17T00:06:29.835037+00:00"
   },
   {
+   "title": "La rimonta impossibile di Caruana nel tempio dello Speed Chess",
+   "subtitle": "Fabiano Caruana e la sfida al vertice contro Sindarov",
+   "original_title": "L'italo-americano Fabiano Caruana sfida il neo-campione del mondo Sindarov 🔥| SCC XI",
+   "link": "https://www.youtube.com/watch?v=82obazb0Ujw",
+   "source": "Chess.com Italiano",
+   "category": "scacchi",
+   "kind": "yt",
+   "lang": "it",
+   "summary": "Il match dello Speed Chess Championship tra Fabiano Caruana e il neo-campione del mondo Nodirbek Sindarov si apre sotto i migliori auspici per l'italo-americano, favorito dalla stanchezza dei festeggiamenti in Uzbekistan ma anche da una maggiore abitudine alle cadenze fulminee. Le prime partite scorrono sul filo dell'equilibrio, con Caruana che mostra un repertorio solido e va spesso in vantaggio, pur sprecando qualche occasione di troppo in posizioni promettenti.\n\nLa contesa si accende quando il giovane uzbeko, smaltite le scorie del titolo mondiale, alza il ritmo e comincia a punire le imprecisioni del rivale. Con il passaggio alle cadenze di tre più uno e poi a quelle di un minuto, Sindarov ribalta il punteggio grazie a una formidabile tenuta difensiva e a una serie di colpi tattici taglienti, guadagnando un margine rassicurante.\n\nNel finale al fulmicotone del bullet, Caruana prova a raddrizzare la barca con una vigorosa rimonta fatta di vittorie pesanti e attacchi a tutto campo. Nonostante i colpi di coda e il forcing finale dell'italo-americano, la resistenza del campione del mondo regge l'urto e chiude i conti a proprio favore.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-12-17T16:37:21.800849+00:00",
+   "published_at": "2026-12-16T21:10:02+00:00",
+   "batch_at": "2026-12-17T16:33:25.719645+00:00"
+  },
+  {
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "subtitle": "Google unveils real-time audio and video models designed to share the conversational floor.",
    "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -576,6 +592,22 @@
    "seen_at": "2026-12-17T14:36:20.453555+00:00",
    "published_at": "2026-12-16T00:00:00+00:00",
    "batch_at": "2026-12-17T14:33:53.696974+00:00"
+  },
+  {
+   "title": "I cinque segni che hai un grande erotismo naturale",
+   "subtitle": "Oltre i robot e il possesso: l'erotismo oggi è curiosità e fragilità",
+   "original_title": "5 segni che hai un grande erotismo naturale",
+   "link": "https://www.youtube.com/watch?v=l9KrT09P8dw",
+   "source": "Michele Mezzanotte (YouTube)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "L'erotismo non è una tecnica ma ciò che muove l'anima oltre le corazze, un superamento dei confini che nasce nello spazio interpersonale. Citando Donald Meltzer, la chiave contemporanea è limpida: \"sei erotico quando vuoi scoprire l'altro ma non vuoi possederlo\". In un'epoca di relazioni mordi e fuggi e di robotica razionalità, la vera trasgressione è tornare a desiderare.\n\nIl primo segno è saper creare intimità senza annullare l'identità altrui, dando valore al mondo interiore in un tempo in cui si ha fottutamente paura degli incontri. Seguono la capacità di meravigliarsi come bambini davanti alla bellezza e l'onestà di mostrare la fragilità, che costituisce il nucleo più autentico del sé ben oltre le maschere narcisistiche.\n\nGli ultimi due segni completano il quadro di una potente forza naturale: saper desiderare in una società super razionale che ci vuole freddi e lucidi, e infine volersi aprire all'altro senza ridurlo a un trofeo. Come quando si esplora una città e ci si fa modificare dal viaggio, l'altro non è un oggetto da riportarsi a casa.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-12-17T16:35:57.360247+00:00",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "batch_at": "2026-12-17T16:33:25.719645+00:00"
   },
   {
    "title": "How to Safely Increase Running Intensity So You Keep Progressing",
@@ -960,6 +992,22 @@
    "seen_at": "2026-12-17T11:10:02.961860+00:00",
    "published_at": "2026-12-15T00:00:00+00:00",
    "batch_at": "2026-12-17T11:08:50.623529+00:00"
+  },
+  {
+   "title": "Macchina zero, Astra 6.3 e il nuovo DS4.1",
+   "subtitle": "Tra codice scritto a mano, intelligenza artificiale e telescopi smart.",
+   "original_title": "Macchina zero, Astra 6.3 e il nuovo DS4.1",
+   "link": "https://www.youtube.com/watch?v=5kA2ez9Zwjo",
+   "source": "antirez (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Costruito in Go e basato unicamente su Redis senza dipendenze, \"Macchina Zero\" è nato come alternativa a Hacker News pensata per la community italiana. Il sito adotta meccaniche di gamification basate sullo \"street cred\", un credito che si accumula visitando la piattaforma e che premia i comportamenti onesti degli utenti. Nonostante i timori iniziali sulla gestione del carico, la generazione delle pagine per thread complessi richiede appena un millisecondo, confermando la bontà del modello Astra 6.3 utilizzato durante lo sviluppo.\n\nL'esperienza con gli agenti di coding ha cambiato radicalmente il flusso di lavoro, spostando l'interazione dal terminale alle applicazioni desktop e permettendo di supervisionare i progressi anche in mobilità. Questa evoluzione si riflette nei progetti paralleli, come la riscrittura da zero dell'applicazione per il telescopio smart Dwarf Mini, arricchita con funzioni di riconoscimento celeste tramite camera grandangolare e algoritmi di stacking ottimizzati per la riduzione del rumore e l'analisi della luminosità delle stelle binarie.\n\nSul fronte dei modelli di frontiera, l'uscita di DeepSeek 4.1 Flash mostra come un maggiore reinforcement learning aumenti la perplexity del modello di base, rendendolo meno incline alla previsione media e più focalizzato sulle scelte mirate. Questa evoluzione garantisce una resa eccezionale anche nelle versioni quantizzate a 2-bit. La pluralità di soggetti capaci di addestrare e condividere intelligenza artificiale avanzata resta l'unico vero argine contro le derive monopolistiche e le ingiustizie sistemiche globali.",
+   "relevance": 5,
+   "score": 15,
+   "seen_at": "2026-12-17T16:35:35.808686+00:00",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "batch_at": "2026-12-17T16:33:25.719645+00:00"
   },
   {
    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -4626,38 +4674,6 @@
    "batch_at": "2026-12-04T01:19:32.659213+00:00"
   },
   {
-   "title": "La finta Parigi costruita per ingannare i bombardieri tedeschi",
-   "subtitle": "Quando l'ingegneria elettrica e la scenografia teatrale provarono a ingannare il nemico dal cielo.",
-   "original_title": "La Francia costruì una finta Parigi per ingannare i tedeschi nella I guerra mondiale: com’era fatta",
-   "link": "https://www.geopop.it/la-francia-costrui-una-finta-parigi-per-ingannare-i-tedeschi-nella-i-guerra-mondiale-comera-fatta/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Tra il 1917 e il 1918 le autorità militari francesi misero a punto un piano per proteggere la capitale dai bombardamenti aerei tedeschi costruendo una seconda Parigi disabitata e destinata a fungere da esca, sfruttando la luce artificiale come strumento di depistaggio in assenza di radar o sistemi di navigazione satellitare.\n\nA studiare gli effetti luminosi fu l'ingegnere elettrotecnico Fernand Jacopozzi, che progettò installazioni basate su elementi modulari leggeri, capriate di legno e tele dipinte e traslucide, creando una finta Gare de l'Est, stabilimenti industriali e persino treni in movimento simulati accendendo progressivamente lampadine lungo un tracciato di due chilometri.\n\nL'armistizio dell'11 novembre 1918 rese superfluo il completamento dell'opera, lasciando irrisolta la prova sul campo di questo insolito incontro tra architettura effimera, elettrotecnica e percezione visiva.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-03T16:31:58.630422+00:00",
-   "published_at": "2026-12-03T16:00:22+00:00",
-   "batch_at": "2026-12-03T16:31:03.053485+00:00"
-  },
-  {
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "subtitle": "An open vision-language model masters 3D space, depth, and robotics without losing its general wits.",
-   "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "A vision-language model can describe a photograph in rich detail while remaining entirely blind to the physical world's geometry. It might identify a kettle instantly yet fail to compute how far away it sits, whether a point is visible from another angle, or how a robotic arm should grip it. These limitations hobble applications in robotics and augmented reality that demand not just semantic recognition, but spatial location.\n\nMolmo 3 bridges this gap by unifying scene geometry, 3D grounding, and spatial reasoning into a single open-weight family of 4B and 8B models. Instead of generating coordinates as text, it builds on an attention-based pointing architecture that uses special tokens to target locations efficiently. It extends this approach to native segmentation, outlining entire regions without a separate model, and estimates depth, surface orientation, and cross-view point correspondence with remarkable accuracy.\n\nTo feed this architecture, the creators built eleven new datasets using human annotation, synthetic generation, and geometric verification to clean up noisy 3D sources. This heavy data lifting pays off on benchmarks where Molmo 3 outperforms closed models like Gemini 4 Argon and GPT-6 Astra on point-to-depth and surface-normal prediction. As a robotic policy backbone, it matches rival models on standard manipulation while pulling ahead on spatially punishing tasks like RoboTwin 2.0 Hard.\n\nCrucially, these geometric leaps come without sacrificing general visual competence, preserving Molmo 2's performance across standard image and video tasks. By releasing the model weights, training code, eleven new datasets, and eleven evaluation benchmarks together, the project gives researchers transparent tools to inspect, adapt, and build upon embodied spatial reasoning.",
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-12-03T16:32:34.614585+00:00",
-   "published_at": "2026-12-03T15:55:32+00:00",
-   "batch_at": "2026-12-03T16:31:03.053485+00:00"
-  },
-  {
    "title": "How to Use the Off-Season to Stay Fit and Prep for Your Next Race",
    "subtitle": "Stop running yourself into the ground and embrace the de-train",
    "original_title": "How to Use the Off-Season to Stay Fit and Prep for Your Next Race",
@@ -4690,22 +4706,6 @@
    "batch_at": "2026-12-03T16:31:03.053485+00:00"
   },
   {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "subtitle": "An open-source AI reviewer for cross-service security gaps.",
-   "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "As AI accelerates code production, systems grow more difficult to patrol for security flaws that span multiple services and repositories. A feature can easily pass functional tests while leaving critical authorization gaps, such as a reimbursement workflow where a modified request bypasses secondary approval.\n\nTo tackle this, Intuit and OpenAI developed NightFalcon, an AI-powered system that maps application connections into a code graph. Agents investigate potential vulnerabilities and undergo adversarial review, where separate agents challenge the evidence before generating reports complete with reproduction steps and suggested fixes.\n\nIntuit reports that 87 percent of NightFalcon findings were confirmed vulnerabilities that got fixed. By automating the hunt for authorization issues, excessive permissions, and missing authentication, the tool gives security engineers more room to focus on design flaws and systemic root causes.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-03T16:32:15.336984+00:00",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "batch_at": "2026-12-03T16:31:03.053485+00:00"
-  },
-  {
    "title": "How we measure alignment",
    "subtitle": "Static tests, production grit, and the paranoid art of AI auditing.",
    "original_title": "How we measure alignment",
@@ -4735,22 +4735,6 @@
    "score": 12,
    "seen_at": "2026-12-03T16:36:18.145690+00:00",
    "published_at": "2026-12-03T11:54:23+00:00",
-   "batch_at": "2026-12-03T16:31:03.053485+00:00"
-  },
-  {
-   "title": "Sei nuovi occhi nello spazio per IRIDE",
-   "subtitle": "La costellazione HEO sale a 14 satelliti operativi.",
-   "original_title": "IRIDE: OPERATIVI ALTRI 6 SATELLITI DELLA  COSTELLAZIONE HEO",
-   "link": "https://www.asi.it/2026/12/iride-operativi-altri-6-satelliti-della-costellazione-heo/",
-   "source": "Agenzia Spaziale Italiana",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "La costellazione italiana di Osservazione della Terra IRIDE compie un nuovo passo avanti con l'entrata in operatività di sei nuovi satelliti della costellazione HEO, sviluppata dall'ESA in collaborazione con l'ASI e realizzata da Argotec. Dopo il superamento della fase di verifica in orbita, il contingente attivo raggiunge quota quattordici unità, avvicinandosi all'obiettivo finale di venticinque.\n\nL'aumento della flotta consentirà di acquisire un volume superiore di immagini e con una frequenza maggiore, potenziando il monitoraggio dei cambiamenti territoriali e la rilevazione tempestiva delle criticità. Le informazioni raccolte alimenteranno i servizi dedicati alla Pubblica Amministrazione, spaziando dalla gestione delle risorse idriche alla tutela delle coste e delle emergenze.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-03T16:33:07.711734+00:00",
-   "published_at": "2026-12-03T11:17:14+00:00",
    "batch_at": "2026-12-03T16:31:03.053485+00:00"
   },
   {
