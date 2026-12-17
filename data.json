@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:01:32.078537+00:00",
+ "generated_at": "2026-12-17T11:05:03.663366+00:00",
  "items": [
   {
    "title": "Perché scopriamo i data breach quando è già troppo tardi",
@@ -66,6 +66,38 @@
    "batch_at": "2026-12-17T10:51:44.247423+00:00"
   },
   {
+   "title": "Fit influencer derubata anche della dignità",
+   "subtitle": "Quando la rapina in palestra diventa solo un content da un milione di visualizzazioni",
+   "original_title": "Fit influencer derubata anche della dignità",
+   "link": "https://www.youtube.com/watch?v=6BymC5Q3mjo",
+   "source": "BarbaSophia (Matteo Saudino)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Un'imprenditrice del fitness è stata aggredita brutalmente in palestra da un gruppo di ladri, ma ha trasformato lo shock in uno strumento di marketing. Si è presentata davanti alla telecamera quasi sorridente per raccontare l'accaduto, vantandosi compiaciuta del milione di visualizzazioni ottenuto dal video.\n\nQuesto cinismo rivela la miseria umana di un mondo che ha ridotto tutto a business, mercificando la salute, il lavoro e persino la violenza. \"L'acqua va all'acqua\", e in certi contesti digitali l'anima emerge per quello che è, trasformando il terrore di un'aggressione nella promozione cinica del proprio brand personale.\n\nLa società dello spettacolo ci sta trasformando in \"cose tra le cose\", ma tra le pieghe della noia e della crisi resiste il desiderio di umanità. L'unica via d'uscita abbozzata dai giovani stessi è radicale: uno sciopero dei social per smettere di farsi prendere in giro.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-17T11:07:20.972035+00:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
+  },
+  {
+   "title": "Sabotaggi in Serbia, intelligenza artificiale al G20 e bonus a geometria variabile",
+   "subtitle": "Esplosivi per Kiev, veti incrociati sull'IA e bonus mamma per pochi.",
+   "original_title": "Un SABOTAGGIO dietro l’esplosione della fabbrica in SERBIA che supportava KIEV? | The Essential",
+   "link": "https://www.youtube.com/watch?v=jm2JFWzZOMg",
+   "source": "Will Media",
+   "category": "mondo",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Un'esplosione massiva avvenuta il 12 dicembre in una fabbrica serba, costata la vita a 14 persone, riaccende i sospetti di un sabotaggio russo. Dalle indagini del Times emerge che l'impianto di Barice, uno dei soli due in Europa a produrre esplosivi ad alto potenziale come la pentolite, si apprestava a spedire sedici tonnellate di materiale all'Ucraina tramite la Repubblica Ceca. L'incidente aggrava drammaticamente la già critica scarsità di rifornimenti per proiettili di artiglieria, droni e mine nel continente, costringendo i paesi occidentali a dipendere sempre più da mercati extraeuropei come India e Vietnam.\n\nAl G20 in Florida, il dossier sull'intelligenza artificiale si è scontrato con il rifiuto della Casa Bianca di imporre regole e limiti allo sviluppo tecnologico. Donald Trump preferisce parlare di \"superintelligenza\" per non avvantaggiare la Cina, mentre i leader occidentali denunciano i rischi per la sicurezza pubblica e quattro stati americani trascinano in tribunale i giganti della Silicon Valley. Nel frattempo, la Commissione Europea ha siglato un accordo commerciale strategico con l'India che include la cooperazione nel settore della difesa.\n\nIn Italia il governo ha varato il nuovo bonus mamma, estendendolo senza limiti di ISEE alle donne con almeno tre figli. La misura riguarda una platea molto ristretta, circa 500.000 madri con tre figli e 670.000 considerando chi ne ha quattro o più, pari a circa un decimo del totale a fronte di oltre tre milioni di donne con un solo figlio escluse. Con un costo annuo di quasi 39 milioni di euro, l'ennesimo bonus a geometria variabile si conferma una spesa ingente che non incide sulla natalità né offre la stabilità strutturale garantita dai modelli scandinavi.",
+   "relevance": 4,
+   "score": 8,
+   "seen_at": "2026-12-17T11:07:57.858069+00:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
+  },
+  {
    "title": "Tracollo europeo per la Roma femminile",
    "subtitle": "Un severo 6-1 contro il Real Madrid chiude la fase a gironi.",
    "original_title": "Troppo Real Madrid per la Roma femminile: Piovani ko in Champions League",
@@ -96,6 +128,22 @@
    "seen_at": "2026-12-17T00:06:54.908553+00:00",
    "published_at": "2026-12-16T21:50:44+00:00",
    "batch_at": "2026-12-17T00:06:29.835037+00:00"
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "subtitle": "Google releases real-time audio and video models designed to share the conversational floor.",
+   "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Google is introducing Gemini Live 1 and Gemini Live Duplex 1, two models pushing the frontier of natural, real-time audio and video conversation. Moving beyond rigid turn-taking changes how humans work with AI, allowing users to \"think out loud, show what you're looking at, and riff on ideas in real time instead of waiting your turn to speak.\"\n\nGemini Live Duplex 1 acts as a real-time collaborator that shares the conversational floor, allowing users to drop in quick acknowledgements or pause mid-sentence without halting the model's train of thought. Under the hood, it weaves incoming audio, live video, and its own speech into a single continuous stream running in parallel, keeping watch even while it speaks.\n\nAlongside the duplex model, Google released Gemini Live 1 for production-grade voice agents at global scale across more than 70 languages. The model delivers warmer, more natural voices and smoother narration while executing multi-step tool calls, avoiding repetitive filler phrases like \"Let me look that up for you.\"",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-17T11:06:04.178108+00:00",
+   "published_at": "2026-12-16T20:03:38+00:00",
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
   },
   {
    "title": "The 6 Best Winter Running Jackets That Keep You Insulated on Your Run",
@@ -290,20 +338,52 @@
    "batch_at": "2026-12-16T18:17:16.445667+00:00"
   },
   {
-   "title": "Israele è ancora una democrazia? Guardate come ha perso Netanyahu",
-   "subtitle": "La democrazia non garantisce scelte giuste, ma che quelle sbagliate si rimuovano senza sparare.",
+   "title": "Il passaggio del turno e le ossa rotte in Champions",
+   "subtitle": "Roma avanti in Europa nonostante la tempesta di infortuni e i passivi pesanti.",
+   "original_title": "INTERVISTE CORELLI & PIOVANI | Post Match | Roma-Real Madrid | Uefa Women's Champions League",
+   "link": "https://www.youtube.com/watch?v=WTfPu5YfNvs",
+   "source": "AS Roma (YouTube)",
+   "category": "calcio",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "La Roma femminile centra l'obiettivo stagionale del passaggio del turno in Champions League, nonostante la pesante sconfitta contro il Real Madrid e le difficoltà fisiche accumulate nell'ultimo periodo. Il bilancio della fase europea, secondo le voci dal campo, si regge sul sacrificio e sulla consapevolezza della crescita rispetto alla passata stagione, pur a fronte di passivi severi come i sei gol subiti sia dal Barcellona che dalle merengues.\n\nIl tecnico e la squadra evidenziano l'emergenza legata agli infortuni, che ha privato la formazione di pedine fondamentali proprio nel momento cruciale del calendario. Abbiamo avuto quei quattro infortuni dove su quattro giocatrici che stavano giocando sempre titolari purtroppo oggi tre non c'erano, spiega la panchina, auspicando ora un recupero generale della rosa e un eventuale rinforzo dal mercato per affrontare il prossimo futuro europeo contro avversarie del calibro di Manchester City e dello stesso Real Madrid.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-17T11:07:02.129030+00:00",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
+  },
+  {
+   "title": "Israele e la democrazia secondo il voto e la forza",
+   "subtitle": "La democrazia israeliana ha retto o si è sfaldata? La risposta passa per i numeri e la polvere.",
    "original_title": "Israele è ancora una DEMOCRAZIA? Guardate come ha perso Netanyahu",
    "link": "https://www.youtube.com/watch?v=HDQtqMmex3o",
    "source": "Rick DuFer (YouTube)",
    "category": "filosofia",
    "kind": "queue",
    "lang": "it",
-   "summary": "La democrazia israeliana ha tenuto o è diventata una tirannia? La risposta arriva analizzando la nascita del trentottesimo governo guidato da Gadi Eisenkot, un esecutivo di minoranza nato dopo elezioni con un'affluenza record al settantasette virgola nove percento. La sera del voto alla Knesset, la maggioranza di cinquantotto voti si è retta sull'appoggio esterno di un partito arabo islamista e sui voti degli ultraortodossi, mentre il blocco di Benjamin Netanyahu ha rispettato le procedure e consegnato le chiavi del potere. Secondo il politologo Adam Przeworski, la democrazia è un sistema in cui chi perde accetta di andarsene e istituzionalizza l'incertezza, un miracolo in cui \"forze politiche in conflitto obbediscono ai risultati del voto\".\n\nNonostante il coro razzista partito dall'opposizione contro la maggioranza non ebraica, le istituzioni hanno funzionato secondo le regole, passando per la consultazione del presidente e il voto di fiducia. Netanyahu è diventato capo dell'opposizione, promettendo di far cadere il governo e pianificando il rientro attraverso il parlamento e la scadenza del bilancio legata alla leva degli ultraortodossi. Tuttavia, la definizione minima di Przeworski mostra i suoi limiti in Cisgiordania e a Gaza, dove milioni di palestinesi non votano e la legittimità manca. Richiamando Guglielmo Ferrero e i suoi \"geni invisibili delle città\", il potere senza regole condivise genera paura e violenza reciproca, dai coloni estremisti all'Autorità Palestinese.\n\nIl nuovo governo interverrà revocando la delega ai territori affidata a Smotrich e restituendo i poteri all'esercito, pur continuando a sostenere gli insediamenti e a gestire la sicurezza senza offrire una soluzione politica allo Stato palestinese. Ciononostante, il voto, il parlamento e i tribunali indipendenti che hanno ridimensionato le accuse a Netanyahu dimostrano la sanità delle istituzioni israeliane. La democrazia non garantisce decisioni giuste, ma assicura che \"le decisioni sbagliate si possano togliere di mezzo senza sparare usando le regole\", ed è questa tenuta istituzionale che permette a Israele di restare una democrazia funzionante tra le macerie della guerra.",
+   "summary": "La democrazia ha tenuto in Israele con la nascita del governo Eisenkot? La risposta non si trova nelle illusioni consolatorie, ma nella definizione spoglia di Adam Przeworski: «La democrazia è un sistema in cui i partiti perdono le elezioni». Non importa che produca leggi giuste o felicità, l'unico vero miracolo democratico è che chi ha le armi e il potere obbedisca ai risultati e se ne vada, o accetti di cedere il passo attraverso le regole condivise.\n\nLa serata del voto alla Knesset ha mostrato esattamente questo meccanismo sgradevole ma funzionante: un'affluenza record, la caduta del blocco di Netanyahu e un esecutivo di minoranza nato da trattative notturne, esenzioni per gli ultraortodossi e persino dai voti determinanti di partiti arabi. La destra di Netanyahu ha protestato gridando all'assenza di una «maggioranza ebraica», ma le procedure istituzionali sono state rispettate e il potere è passato di mano, dimostrando la sanità di un sistema che permette a chi perde di rientrare dalla porta e non dalla finestra.\n\nIl limite di questa democrazia dei numeri emerge tuttavia fuori dai confini parlamentari, dove la teoria di Przeworski si scontra con la lezione di Guglielmo Ferrero e dei suoi «geni invisibili delle città». Quando manca una legittimità condivisa, il potere torna ad avere paura e diventa violento: accade nella Cisgiordania dilaniata dai tentativi di attentato e dall'aumento sregolato della violenza dei coloni, e accade di fronte a un'Autorità Palestinese che non vota dal 2006. Il nuovo governo sposta l'asse dalla logica dell'annessione alla gestione della sicurezza, ma non risolve il conflitto radicale.\n\nA Gaza la sostanza non cambia: la linea di Eisenkot subordina la ricostruzione al completo disarmo di Hamas, e la trattativa con chi usa gli scudi umani resta impraticabile. Israele resta dunque una democrazia funzionante perché garantisce che le decisioni sbagliate possano essere rimosse senza sparare, usando le aule e i tribunali, ma il futuro del paese dipenderà interamente da quale delle due visioni prevarrà: quella di chi esclude certi voti in base all'etnia o quella di chi accetta di governare anche per chi non lo ha votato.",
    "relevance": 4,
    "score": 4,
-   "seen_at": "2026-12-17T11:03:45.488191+00:00",
+   "seen_at": "2026-12-17T11:07:14.680373+00:00",
    "published_at": "2026-12-16T00:00:00+00:00",
-   "batch_at": "2026-12-17T11:01:32.078537+00:00"
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
+  },
+  {
+   "title": "La giustizia artificiale e il giudice senza stanchezza",
+   "subtitle": "Quando ChatGPT scrive le sentenze e inventa le leggi.",
+   "original_title": "Giustizia artificiale?",
+   "link": "https://www.youtube.com/watch?v=FtBktuv3d-s",
+   "source": "BarbaSophia (Matteo Saudino)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Una magistrata torinese è stata sanzionata dal CSM per aver utilizzato ChatGPT nella stesura di ben ventisette sentenze tra il giugno e il dicembre del 2024. Il trucco è stato scoperto perché nei testi comparivano riferimenti normativi errati e persino leggi inesistenti. Di fronte al provvedimento disciplinare, la difesa ha sostenuto che lo strumento servisse soltanto a correggere la forma e la sintassi.\n\nLa questione solleva un dilemma inevitabile in un mondo da cui non si torna indietro, dove medici, psicologi e insegnanti delegano già parte del proprio lavoro agli algoritmi. Senza le umane debolezze, i malumori o la stanchezza, un giudice artificiale che elabora dati e testimonianze potrebbe teoricamente emettere verdetti perfettamente oggettivi ed equi.\n\nIl problema si estende ben oltre i tribunali, toccando la programmazione militare dove già si discute di affidare centinaia di variabili belliche a un generale algoritmico sempre lucido. Ma finché i sistemi si baseranno sull'umano, continueranno a ereditare la possibilità dell'errore, come dimostrano le norme inventate di sana pianta nei documenti torinesi.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-17T11:07:26.772779+00:00",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
   },
   {
    "title": "How to Safely Increase Running Intensity So You Keep Progressing",
@@ -656,6 +736,22 @@
    "seen_at": "2026-12-15T11:07:52.288240+00:00",
    "published_at": "2026-12-15T00:00:00+00:00",
    "batch_at": "2026-12-15T11:03:54.603114+00:00"
+  },
+  {
+   "title": "Il mercato del lavoro è fermo. Ecco cosa puoi fare",
+   "subtitle": "Con nove mila curriculum al minuto, cercare lavoro è come entrare a Harvard.",
+   "original_title": "Il Mercato Del Lavoro È Completamente Fermo (Ecco Cosa Puoi Fare)",
+   "link": "https://www.youtube.com/watch?v=i5_omu_iQOI",
+   "source": "Marco Montemagno (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il mercato del lavoro moderno è completamente bloccato e le probabilità di ottenere un colloquio sono simili a quelle di fare tre sei lanciando tre dadi. Le candidature si scontrano con i sistemi ATS, i filtri automatici delle aziende, generando una battaglia tra intelligenze artificiali dove transitano novemila curriculum al minuto. A ciò si aggiunge il paradosso descritto dal CEO di LinkedIn: nessuno lascia il proprio posto per paura e le aziende assumono meno perché l'intelligenza artificiale permette di fare più lavoro senza espandere l'organico. Nel frattempo, i colloqui diventano paradossali, come dimostra l'esempio del candidato che supera sei selezioni con l'intelligenza artificiale per poi essere scartato dall'unico umano incontrato al settimo colloquio.\n\nIl consiglio di puntare sui lavori manuali per salvarsi dalla rivoluzione digitale è definito poco sensato, poiché la robotica avanzata e i robot umanoidi in arrivo presto faranno nel mondo fisico esattamente quello che gli algoritmi fanno sullo schermo. Di fronte a questo scenario, rifiutando l'ipotesi salvifica in cui i robot provvedono a tutto mentre gli umani giocano a scacchi, occorre un manuale di autodifesa diviso in passaggi concreti. Il primo passo consiste nell'analizzare onestamente il proprio carattere per capire se si possiede lo stomaco per mettersi in proprio o se si è più portati per il posto fisso. Il secondo passo valorizza i legami deboli, ovvero i conoscenti occasionali e le reti di contatti che aprono porte che i siti di annunci o i canali ufficiali non mostrano mai.\n\nIl terzo punto riguarda il concetto di risultati in anticipo: anziché presentarsi con promesse infondate, bisogna osservare i problemi reali di un'azienda, come un errore in un sistema di prenotazione online, e proporre soluzioni concrete basate su doti di osservazione sottovalutate. Il quarto punto invita a cercare le aziende che non utilizzano i filtri automatici dell'intelligenza artificiale, aggirando le code di centinaia di candidati. Infine, l'intelligenza artificiale va usata come strumento di ricerca per mappare i contatti utili e migliorare le proprie probabilità, senza considerarla una bacchetta magica.",
+   "relevance": 4,
+   "score": 8,
+   "seen_at": "2026-12-17T11:06:50.121921+00:00",
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "batch_at": "2026-12-17T11:05:03.663366+00:00"
   },
   {
    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -4448,22 +4544,6 @@
    "seen_at": "2026-12-03T16:33:07.711734+00:00",
    "published_at": "2026-12-03T11:17:14+00:00",
    "batch_at": "2026-12-03T16:31:03.053485+00:00"
-  },
-  {
-   "title": "Ogni desiderio si paga con l'anima",
-   "subtitle": "Cosa c'è davvero dietro i nostri acquisti compulsivi?",
-   "original_title": "Ogni desiderio si paga con l'ANIMA (Eraclito aveva ragione)",
-   "link": "https://www.youtube.com/watch?v=RULsJVaJoY4",
-   "source": "Rick DuFer (YouTube)",
-   "category": "filosofia",
-   "kind": "queue",
-   "lang": "it",
-   "summary": "Il consumismo contemporaneo ci vende bisogni preconfezionati facendoli passare per intimi, ma il brivido dell'acquisto si spegne in pochi secondi, lasciandoci solo una buccia vuota. Aprendo l'armadio di una persona cara scomparsa si nota chiaramente la differenza tra il superfluo ancora con il cartellino e l'usura silenziosa di un cacciavite o di una penna stilografica usata per quarant'anni.\n\nLa filosofia antica, da Eraclito a Seneca, ci avverte che il desiderio impulsivo è una compravendita in cui non si paga con moneta sonante, ma con la propria anima e con le ore di vita spese al lavoro. Invece di inseguire ciò che fa il gregge, il vero desiderio assomiglia a una rotta e ci spinge verso l'interno, alla scoperta di un logos profondo che non si esaurisce in un pacco postale.\n\nI desideri non nascono dal nulla ma ci vengono insegnati, come sosteneva Aristotele paragonando il piacere all'apprendimento di una lingua. Il discrimine fondamentale sta tra il piacere che ci consuma lasciandoci sparpagliati come dopo una cena a base di patatine e quello che corona la nostra attività, dandoci una competenza e allargandoci l'anima nel tempo.\n\nIl test decisivo di fronte a qualsiasi oggetto del desiderio consiste nel chiederci se lo vorremmo anche senza pubblico e che cosa ci lascerà in mano una volta soddisfatto: un oggetto in più o una capacità in più. Alla fine, quando qualcun altro aprirà i nostri cassetti, troverà soltanto due tracce possibili, i cartellini intatti di ciò che abbiamo posseduto o l'usura di ciò che siamo diventati.",
-   "relevance": 5,
-   "score": 5,
-   "seen_at": "2026-12-03T11:02:13.833727+00:00",
-   "published_at": "2026-12-03T00:00:00+00:00",
-   "batch_at": "2026-12-03T11:01:21.854166+00:00"
   },
   {
    "title": "Il Natale a rate e la miseria del presente",
