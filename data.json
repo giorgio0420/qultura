@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:01:22.887275+00:00",
+ "generated_at": "2026-12-18T11:04:26.713034+00:00",
  "items": [
   {
    "title": "Salmo e la furia del live",
@@ -80,22 +80,6 @@
    "seen_at": "2026-12-18T01:28:57.154723+00:00",
    "published_at": "2026-12-18T01:25:26.211022+00:00",
    "batch_at": "2026-12-18T01:27:45.714067+00:00"
-  },
-  {
-   "title": "Il linciaggio digitale di Kimi Antonelli",
-   "subtitle": "Quando l'opinione diventa una divisa e il disaccordo un tradimento esistenziale.",
-   "original_title": "Kimi Antonelli: da campione del mondo a nemico pubblico in 48 ore",
-   "link": "https://www.youtube.com/watch?v=eQ2HQvYB2H0",
-   "source": "Rick DuFer (YouTube)",
-   "category": "filosofia",
-   "kind": "queue",
-   "lang": "it",
-   "summary": "Un campione del mondo di Formula 1 di vent'anni, Kimi Antonelli, si ritrova travolto da una gogna mediatica e bollato come fascista per aver registrato un video di auguri in cui pronunciava una frase da poster motivazionale, «non mollate mai e credeteci sempre», proiettato alla festa di Atreiu. Nel giro di quarantotto ore, una pagina di tifosi brasiliani chiude i battenti ripudiandolo, i social si riempiono di insulti e persino i comici ironizzano sul suo conto. Un anno prima, lo stesso identico linciaggio era arrivato dai tifosi di Verstappen dopo un sorpasso subito in Qatar, costringendolo a cancellare la foto del profilo per oltre mille messaggi di odio e minacce di morte. Il ragazzo è lo stesso, le tifoserie cambiano, ma la meccanica della folla rimane la stessa.\n\nIl contenuto delle parole di Antonelli svanisce completamente di fronte al palco che le ospita, dimostrando come oggi non importi cosa si dica, ma dove lo si dica e a chi si stringa la mano. L'opinione ha smesso di descrivere il mondo per trasformarsi in una divisa, in una sciarpa da stadio che si indossa o si toglie senza discussioni. Di conseguenza, cambiarla non è più un esercizio della ragione ma una diserzione, e il disaccordo è diventato un fatto esistenziale che minaccia l'identità della tribù. Questa polarizzazione si alimenta tramite la massa aizzata descritta da Elias Canetti, un gruppo che si forma rapidamente attorno a un bersaglio facile dove nessuno si sente in colpa perché colpiscono tutti insieme.\n\nAttraverso la lente dello stigma di Erving Goffman, si comprende che il vero bersaglio di questi attacchi non è tanto il colpevole, che sopravviverà forte del suo talento e dei suoi contratti, quanto gli spettatori, terrorizzati dal contagio sociale. Lo stigma funziona come un meccanismo mafioso autoinflitto che produce esattamente ciò che denuncia, spingendo paradossalmente chi subisce l'isolamento ingiusto a rifugiarsi tra le braccia di chi lo accoglie senza giudizio. Richiamando la settima lettera di Seneca sui giochi nell'arena, la trappola contemporanea consiste nel rispondere alla polarizzazione polarizzandosi al contrario, odiando chi odia e chiudendosi nella tribù dei perseguitati. L'unica via d'uscita sovversiva rimane quella di tornare ad ascoltare il contenuto reale delle parole prima di giudicare il perimetro in cui vengono pronunciate.",
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-12-18T11:02:56.804061+00:00",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "batch_at": "2026-12-18T11:01:22.887275+00:00"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -448,6 +432,38 @@
    "seen_at": "2026-12-18T10:28:42.851999+00:00",
    "published_at": "2026-12-17T00:00:00+00:00",
    "batch_at": "2026-12-18T10:25:36.218815+00:00"
+  },
+  {
+   "title": "Gli esperti di ciclo for",
+   "subtitle": "La rabbia dei programmatori di serie B contro l'IA e il mito del codice a cottimo",
+   "original_title": "Gli esperti di ciclo for",
+   "link": "https://www.youtube.com/watch?v=00GvLiS7WcI",
+   "source": "antirez (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "La reazione più violenta all'arrivo dell'intelligenza artificiale non arriva dagli editori o dai lavoratori poveri, ma da una specifica categoria di programmatori definiti esperti di ciclo for. Si tratta di una fetta dell'informatica cresciuta negli anni d'oro in cui i giganti tech monopolizzavano il web e pagavano stipendi faraonici anche a junior capaci solo di scrivere \"tre righe di javascript\". Per anni questa manovalanza da colletti blu ha prodotto codice farraginoso, imparando tecnologie in modo compulsivo e superficiale solo per saltare da un'azienda all'altra e alzare la RAL. Oggi strepitano gridando al \"più grande furto nella storia\" non per amore della cultura, ma perché l'IA ha finalmente toccato le loro tasche.\n\nQuesta classe di sviluppatori, a dispetto dell'ambito tecnico, mostra una profonda illetteratura scientifica e informatica. Hanno beneficiato di un'anomalia storica in cui l'industria premiava una pletora di lavoratori mediocri anziché team ristretti e competenti, contribuendo per primi al marciume e all'immobilismo dei prodotti digitali odierni. Quando sostengono che l'addestramento dell'IA sia un furto, assumono un punto di vista ipocrita e privo di oggettività, dimenticandosi di come la loro stessa professione sia stata la più automatizzabile e lontana dalla vera ingegneria del software.\n\nNessuno gode della perdita del lavoro altrui, e chi si trova in difficoltà merita tutele e percorsi di reinserimento. Il problema sorge quando queste figure pretendono di spacciarsi per geni incompresi derubati della propria arte, anziché riconoscere di aver vinto una lotteria temporanea. Chi vuole sopravvivere alla fine di questo modello deve smetterla con il vittimismo di parte, accettare la realtà tecnologica e, semplicemente, aumentare la propria cultura informatica.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-18T11:05:39.351869+00:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "batch_at": "2026-12-18T11:04:26.713034+00:00"
+  },
+  {
+   "title": "Il cromosoma X e gli effetti nascosti dei farmaci",
+   "subtitle": "Non è questione di ormoni: la genetica spiega la risposta ai medicinali",
+   "original_title": "Il cromosoma X potrebbe cambiare gli effetti di alcuni farmaci | L'editoriale di Telmo Pievani",
+   "link": "https://www.youtube.com/watch?v=WUu7x1uMoGg",
+   "source": "Lucy sulla Cultura (YouTube)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il sesso femminile possiede due cromosomi X, una simmetria quasi perfetta dove uno dei due viene casualmente silenziato per evitare una produzione eccessiva di proteine. Tuttavia, \"il 20% dei geni che stanno su quell'X spento, disattivato, in realtà sfuggono alla sordina e si attivano comunque\". I maschi, invece, sono spaiati: possiedono un cromosoma X e un Y, quest'ultimo atrofizzato nel corso dell'evoluzione e ridotto a soli 27 geni che codificano proteine, a fronte dei circa mille del cromosoma X.\n\nPer lungo tempo si è attribuito agli ormoni il motivo per cui le donne sono più sensibili agli effetti collaterali di farmaci molto diffusi come le statine, che causano loro maggiori dolori muscolari. Una recente ricerca della UCLA pubblicata su Nature dimostra invece che la causa risiede proprio in quei geni disobbedienti del cromosoma X inattivato che sfuggono al silenziamento, producendo minori quantità di acidi grassi. Questa stessa espressione genica anomala spiega anche la maggiore incidenza nelle donne di tumori, malattie cardiovascolari, neurodegenerazione e disturbi autoimmuni, dove il sistema immunitario \"si volge contro il nostro stesso corpo\".\n\nAnalizzando i cromosomi X e Y, gli evoluzionisti hanno inoltre scoperto che le ibridazioni tra Homo sapiens e Neanderthal furono asimmetriche. Non essendovi traccia del cromosoma X neandertaliano nei Sapiens, gli accoppiamenti avvenivano quasi sempre tra madri Sapiens e padri Neanderthal, forse a causa di una maggiore mobilità femminile di cui tuttavia ignoriamo le ragioni profonde.",
+   "relevance": 5,
+   "score": 5,
+   "seen_at": "2026-12-18T11:07:22.134214+00:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "batch_at": "2026-12-18T11:04:26.713034+00:00"
   },
   {
    "title": "Tracollo europeo per la Roma femminile",
