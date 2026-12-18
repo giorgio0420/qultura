@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-18T11:08:18.453593+00:00",
+ "generated_at": "2026-12-18T14:18:33.608871+00:00",
  "items": [
+  {
+   "title": "The Standout Running Tech of 2026",
+   "subtitle": "Garmin, Bose and a folding treadmill that actually means business.",
+   "original_title": "The Standout Running Tech of 2026",
+   "link": "https://www.runnersworld.com/gear/a74721071/best-running-tech-2026/",
+   "source": "Runner's World",
+   "category": "running",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Garmin, Apple, and Coros flooded the market with fresh hardware this year, leaning heavily into solar charging rings, thinner health wearables, and recovery tech. Amid the deluge, the Garmin Forerunner 170 Music emerges as the sweet spot for runners, offering an astonishingly accurate GPS, a bright screen, and a battery that runs for a week without fuss.\n\nBose dominates the open-ear headphone space with the Ultra Open 2nd Gen, delivering rich bass and crisp voice quality while sitting so comfortably on the ear that they double as cute daily accessories. Meanwhile, the Coros Pace-killer challenges high-end pricing by packing multi-band GPS and offline mapping into a subscription-free base model that undercuts Garmin by half.\n\nFor recovery, Normatec air compression boots offer an intense, glorious heat-and-massage combo that feels like \"paying someone for a hot stone massage but no one has to actually touch me in a disrobed state.\" On the hardware front, the Kingsmith folding treadmill bucks the trend of weak motors with a surprisingly robust 4.5 CHP engine that packs down to suitcase size.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-18T14:19:39.232348+00:00",
+   "published_at": "2026-12-18T13:28:48+00:00",
+   "batch_at": "2026-12-18T14:18:33.608871+00:00"
+  },
   {
    "title": "Salmo e la furia del live",
    "subtitle": "Un doppio album dal vivo restituisce la dimensione fisica e spuria del rap di Salmo.",
@@ -144,6 +160,22 @@
    "seen_at": "2026-12-18T11:12:33.223925+00:00",
    "published_at": "2026-12-18T00:00:00+00:00",
    "batch_at": "2026-12-18T11:08:18.453593+00:00"
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "subtitle": "Training a single LoRA adapter across three reasoning levels without losing the plot",
+   "original_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Training a single Qwen4-35B-A3B harness adapter across low, high, and xhigh reasoning levels reveals a persistent conflict between brevity and accuracy. Using reinforcement learning inside an agent harness with TRL’s AsyncGRPOTrainer on software engineering tasks, the baseline recipe evaluates the same task simultaneously at all three efforts, averaging their GRPO losses. But as training proceeds, standard group normalization creates unintended feedback loops. When every rollout in a group passes, the constant correctness reward cancels out, turning small efficiency differences into massive advantages and causing high-effort outputs to collapse toward low-effort lengths.\n\nModifications designed to protect accuracy—such as filtering out always-solved tasks, adding token floors, or switching to mean-centered advantages without standard deviation division—successfully preserve solve rates on benchmarks like Terminal-Bench 2.1 and SWE-bench Pro. Yet they also blunt the length penalty, yielding a modest 5 to 7 percent reduction in output tokens. Conversely, the unmodified baseline recipe pushes length down aggressively, slashing output tokens by 19 percent while maintaining competitive solve rates.\n\nEvaluating the checkpoints against end-to-end evaluations rather than relying solely on training curves dictates the final selection. Step 140 strikes the optimal balance, using fewer output tokens and fewer tool calls than the base model across every reasoning level without taking a statistically significant hit to accuracy.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-18T14:19:07.422717+00:00",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "batch_at": "2026-12-18T14:18:33.608871+00:00"
   },
   {
    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -4610,38 +4642,6 @@
    "batch_at": "2026-12-04T16:20:55.154183+00:00"
   },
   {
-   "title": "Il rap senza filtri di Sace",
-   "subtitle": "Oltre i meme e le logiche di mercato, il rap come urgenza e resistenza.",
-   "original_title": "SACE : «voglio dare ad ogni brano lo spazio, il tempo e l’attenzione che merita.»",
-   "link": "https://www.ilrappuso.com/sace-gigaflow/",
-   "source": "Il Rappuso",
-   "category": "musica",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "A distanza di un mese da «RAPAPAMPAM», il rapper di Aprilia Sace torna con il singolo «GIGAFLOW», prodotto da MDM. I brani compongono una fase di sperimentazione e consolidamento che rifiuta le imposizioni del mercato discografico, rivendicando la centralità della scrittura e un legame saldo con la cultura hip hop.\n\nLa scena contemporanea viene descritta come dominata da personaggi «più meme che rapper», schiavi di una costante ricerca di visibilità che sposta il baricentro dalla credibilità artistica. Conservare la fame dopo oltre un decennio richiede perseveranza e strafottenza, per evitare che i meccanismi del settore spenga il fascino della musica.\n\nLa scelta di pubblicare singoli cadenzati nasce dalla necessità di «dare ad ogni brano lo spazio, il tempo e l’attenzione che merita», svincolandosi dai progetti strutturati per ristabilire un dialogo diretto e senza filtri con il pubblico, facendosi portavoce di una generazione che attraversa un momento particolarmente complesso.",
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-12-04T11:08:23.402766+00:00",
-   "published_at": "2026-12-04T07:32:10+00:00",
-   "batch_at": "2026-12-04T11:05:35.319922+00:00"
-  },
-  {
-   "title": "Ho più paura di una troia che del terrorismo",
-   "subtitle": "La gelosia contemporanea è un'agenzia d'intelligence senza supervisione parlamentare.",
-   "original_title": "Ho Più Paura Di Una Troia Che Del Terrorismo",
-   "link": "https://thedarksalad.it/articoli/ho-piu-paura-di-una-troia-che-del-terrorismo/",
-   "source": "The Dark Salad",
-   "category": "mondo",
-   "kind": "sitemap",
-   "lang": "it",
-   "summary": "Il terrorismo ha il grande vantaggio di essere statisticamente improbabile, ed è per questo che lo presidiamo con telecamere, servizi segreti e porte blindate. Per la vera emergenza quotidiana, ovvero un messaggio non risposto, disponiamo soltanto di un gin tonic. Le paure umane ignorano i numeri: ci spaventa l'aereo ma guardiamo Instagram attraversando la strada, e perdiamo ogni capacità cognitiva davanti a una notifica. A quel punto si attiva una piccola agenzia d'intelligence senza supervisione parlamentare, capace di analizzare il riflesso di un bicchiere o la provenienza geografica di un like con il rigore del Consiglio di Sicurezza delle Nazioni Unite.\n\nInnamorarsi significa concedere a un altro essere umano un potere che non passeremmo mai allo Stato. Trovo di una certa eleganza criminale che una delle decisioni più importanti della tua vita possa maturare nella testa di un'altra persona mentre tu sei in ufficio ad aggiornare un foglio Excel, senza avere alcuna giurisdizione dentro quel cranio. Abbiamo costruito una civiltà ossessionata dalla riduzione dell'incertezza, che assicura tutto e prevede ogni guasto, per poi affidare la propria stabilità emotiva a un mammifero che potrebbe cambiare idea dopo due Moscow Mule a una festa di compleanno.\n\nDa qui nasce la recita, la deterrenza sentimentale, la Mutual Assured Destruction con aperitivo. Ci presentiamo come invulnerabili, compriamo cose per farci vedere e usiamo la psicologia divulgativa come un arsenale per diagnosticare clinici narcisismi a chiunque smetta di comportarsi secondo la nostra sceneggiatura. Il capitalismo ringrazia, trovando nel ferito sentimentale un cliente perfetto disposto a investire sul culturismo o sul PIL della vendetta.\n\nSotto tutta questa ferraglia resiste una paura antichissima e poco dignitosa: essere sostituibili. Secoli di filosofia occidentale e carriere intere possono essere liquidati da un punto di fine frase in un \"Buonanotte.\". Il terrorismo almeno ha una faccia e un indirizzo, mentre la persona che ami presenta un problema di sicurezza irrisolvibile. Non sta complottando contro di te: potrebbe semplicemente scoprire di volere qualcun altro. E tu non puoi farci assolutamente niente.",
-   "relevance": 5,
-   "score": 15,
-   "seen_at": "2026-12-04T11:09:06.261098+00:00",
-   "published_at": "2026-12-04T00:00:00+00:00",
-   "batch_at": "2026-12-04T11:05:35.319922+00:00"
-  },
-  {
    "title": "Il divario reale tra i modelli open e la frontiera dell'IA",
    "subtitle": "Due anni dopo DeepSeek, il vero problema dei modelli open non è la licenza, ma il compute.",
    "original_title": "Sul ritardo dei modelli open, a due anni da DeepSeek v3",
@@ -4720,6 +4720,22 @@
    "seen_at": "2026-12-05T16:32:51.210868+00:00",
    "published_at": "2026-12-04T00:00:00+00:00",
    "batch_at": "2026-12-05T16:31:48.019317+00:00"
+  },
+  {
+   "title": "La gelosia è un piccolo Stato di polizia in mutande",
+   "subtitle": "Abbiamo metal detector per le bombe e nessun riparo per un messaggio senza risposta.",
+   "original_title": "Ho Più Paura Di Una Troia Che Del Terrorismo",
+   "link": "https://thedarksalad.it/articoli/ho-piu-paura-di-una-troia-che-del-terrorismo/",
+   "source": "The Dark Salad",
+   "category": "mondo",
+   "kind": "sitemap",
+   "lang": "it",
+   "summary": "Il terrorismo ha l’enorme vantaggio di essere statisticamente improbabile, eppure per combatterlo abbiamo edificato una fortezza di servizi segreti, telecamere e porte blindate. Per la seconda evenienza, quella molto più probabile di ricevere un messaggio con scritto «Possiamo parlare?», disponiamo unicamente di un gin tonic. Le nostre paure umane se ne infischiano delle statistiche: tremano davanti a una notifica, zoomano sul riflesso di un bicchiere nei pixel di una storia Instagram e trasformano gli amici alcolizzati in un Consiglio di Sicurezza delle Nazioni Unite. Come nota l’autore, «la gelosia è una piccola agenzia d’intelligence senza supervisione parlamentare».\n\nInnamorarsi significa consegnare a un altro essere umano un potere sproporzionato, accettando che una delle decisioni più cruciali della propria vita maturi nella testa di qualcuno mentre si sta aggiornando un foglio Excel. Abbiamo sviluppato tecnologie raffinatissime per azzerare l’incertezza economica e domestica, ma affidiamo la nostra stabilità emotiva a un mammifero che potrebbe cambiare idea dopo due Moscow Mule. Da qui nasce la recita: rispondiamo dopo, pubblichiamo foto calcolate, pratichiamo una Mutual Assured Destruction con aperitivo. Il romanticismo ha scoperto la deterrenza e la vendetta sentimentale possiede un PIL.\n\nSotto tutta questa ferraglia scenografica resiste la paura più antica, assai poco dignitosa e tremendamente democratica di essere sostituibili. La libertà individuale è un principio magnifico fino a quando qualcuno che amiamo la esercita contro i nostri interessi, trasformandoci in piccoli dittatori domestici ossessionati dal sapere cosa l'altro pensi. Il terrorismo offre almeno un nemico con un indirizzo e una faccia, mentre l'amore presenta una vulnerabilità zero-day che nessuno potrà mai patchare: l'altra persona può andarsene, e non sarebbe nemmeno un crimine.",
+   "relevance": 5,
+   "score": 15,
+   "seen_at": "2026-12-18T14:21:52.408716+00:00",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "batch_at": "2026-12-18T14:18:33.608871+00:00"
   },
   {
    "title": "Occasione sprecata per Gukesh",
