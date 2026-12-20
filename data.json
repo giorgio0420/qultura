@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-20T09:59:12.997344+00:00",
+ "generated_at": "2026-12-20T11:01:30.379971+00:00",
  "items": [
+  {
+   "title": "False PEC e malware nascosti: la trappola dei solleciti",
+   "subtitle": "Un file HTML in un archivio ZIP apre la porta a MintsLoader.",
+   "original_title": "Falsi solleciti di pagamento via PEC sono allegati html che nascondono malware: come difendersi",
+   "link": "https://www.geopop.it/falsi-solleciti-di-pagamento-via-pec-sono-allegati-html-che-nascondono-malware-come-difendersi/",
+   "source": "Geopop",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Un falso sollecito di pagamento ricevuto tramite Posta Elettronica Certificata sfrutta l'autorevolezza del canale istituzionale per indurre i destinatari ad abbassare la guardia. La campagna, rilevata dal CERT-AgID, impiega centinaia di caselle PEC compromesse e decine di IP sorgente per recapitare richieste di saldo basate su fatture inesistenti, facendo leva sul timore di un contenzioso legale.\n\nIl meccanismo d'inganno aggira la semplice verifica del mittente, poiché utilizza account realmente esistenti ma violati. All'interno dei messaggi si trova un archivio ZIP contenente un file HTML che simula una schermata di download; cliccando sul finto pulsante si scarica uno script JavaScript in grado di richiamare strumenti di sistema come PowerShell per avviare il malware MintsLoader.\n\nLa difesa richiede di verificare l'effettiva esistenza del debito tramite i canali abituali e di prestare la massima attenzione alle estensioni dei file, diffidando dei formati insoliti. In caso di esecuzione accidentale, bisogna isolare immediatamente la macchina dalla rete, evitare l'accesso a servizi sensibili e modificare le credenziali da un dispositivo sicuro.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-20T11:01:52.942420+00:00",
+   "published_at": "2026-12-20T10:00:41+00:00",
+   "batch_at": "2026-12-20T11:01:30.379971+00:00"
+  },
+  {
+   "title": "Bill Murray nel rap italiano",
+   "subtitle": "King Stewee ed Esa evocano l'attore per invocare l'indipendenza artistica.",
+   "original_title": "King Stewee, Esa e Bill Murray. Cosa c’entra uno degli attori più eccentrici del cinema americano con il rap italiano?",
+   "link": "https://www.ilrappuso.com/king-stewee-esa-e-bill-murray-cosa-centra-uno-degli-attori-piu-eccentrici-del-cinema-americano-con-il-rap-italiano/",
+   "source": "Il Rappuso",
+   "category": "musica",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "King Stewee torna con il singolo \"Bill Murray\", realizzato insieme a Esa e prodotto da G Romano, sfruttando l'iconografia del celebre attore americano per interrogarsi sulle derive di un'industria musicale sempre più schiava della reperibilità totale. \"La figura di Bill Murray offre un interessante spunto di riflessione\" in un mercato dominato dalla necessità di mostrarsi costantemente accessibili.\n\nL'attore, noto per sottrarsi alle tradizionali dinamiche hollywoodiane rifiutando agenti e intermediari, diventa qui il manifesto vivente \"dell'indipendenza artistica, dell'identità e della libertà di non adattarsi necessariamente alle aspettative altrui\". Un asse romano-storico che unisce le rime di Stewee alle radici di Esa su tappeti sonori tra funk e blues old school.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-20T11:03:59.254396+00:00",
+   "published_at": "2026-12-20T08:53:41+00:00",
+   "batch_at": "2026-12-20T11:01:30.379971+00:00"
+  },
   {
    "title": "All'Olimpico la Juve morde e la Roma sparisce",
    "subtitle": "Spalletti ritrova la sua leonessa, Gasperini affonda tra le tossine del derby.",
@@ -16,6 +48,22 @@
    "seen_at": "2026-12-20T10:00:58.742968+00:00",
    "published_at": "2026-12-20T08:36:06+00:00",
    "batch_at": "2026-12-20T09:59:12.997344+00:00"
+  },
+  {
+   "title": "Il nodo irrisolto della Roma",
+   "subtitle": "La squadra di Gasperini sbatte contro Spalletti e sprofonda nei big match.",
+   "original_title": "Roma, il nodo big match",
+   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/20-153427051/roma_il_nodo_big_match/",
+   "source": "Corriere dello Sport",
+   "category": "calcio",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "La Roma non sa più vincere gli scontri diretti e il limite strutturale della squadra di Gasperini è ormai un caso da manuale. Imbrigliata dalla Juventus di Spalletti, che ha accettato il duello \"uomo contro uomo, ha aggredito la Roma a tutto campo, le ha impedito di ragionare\", la formazione giallorossa è scivolata a nove punti di distacco dalla vetta. Una sconfitta senza attenuanti che certifica l'incapacità cronica di svoltare nei momenti che contano.\n\nIl crollo coincide con la preoccupante involuzione di Paulo Dybala. L'argentino ha sbagliato un gol clamoroso e non segna dal diciotto gennaio, scivolando pericolosamente verso lo status di \"equivoco tattico\". La consueta flessione invernale delle squadre di Gasperini rischia così di compromettere una stagione che prometteva ben altro.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-20T11:03:03.489276+00:00",
+   "published_at": "2026-12-20T08:28:39+00:00",
+   "batch_at": "2026-12-20T11:01:30.379971+00:00"
   },
   {
    "title": "Come i satelliti misurano il consumo di suolo in Italia dallo spazio",
@@ -176,6 +224,22 @@
    "seen_at": "2026-12-19T09:58:50.024435+00:00",
    "published_at": "2026-12-19T07:34:15+00:00",
    "batch_at": "2026-12-19T09:55:53.409899+00:00"
+  },
+  {
+   "title": "L'onestà del tentativo",
+   "subtitle": "Un canale nocivo o una voce fuori dal coro?",
+   "original_title": "Questo canale è nocivo per l’informatica italiana?",
+   "link": "https://www.youtube.com/watch?v=F_w3NOryiDg",
+   "source": "antirez (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Sulle pagine del canale Macchina Zero, un utente ha sollevato un tema cruciale: Salvatore Sanfilippo, con la sua divulgazione, ha un effetto complessivamente positivo o negativo sull'informatica italiana? Tra i meriti indiscussi figurano l'aver anticipato di due anni la portata reale dei modelli linguistici, letti non come semplici sputatori di token ma come l'alba di una nuova intelligenza. Il rischio collaterale, tuttavia, sarebbe la creazione di un'aura di mitizzazione tale da intimidire i programmatori, frenandoli dall'esportarsi per il timore di non essere all'altezza.\n\nLa distinzione fondamentale operata non divide i programmatori in bravi o scarsi, ma separa chi possiede \"l'onestà del tentativo\" da chi insegue acriticamente le mode tecnologiche. L'approccio onesto consiste nello studiare le fondamenta: algoritmi, strutture dati, protocolli di rete, sicurezza, tecniche di attacco e motori di rendering, applicandosi con impegno a prescindere dalle risorse o dai risultati. Chi invece fa del marketing la propria professione salta continuamente da un framework all'altro, dal serverless al Web3, collezionando buzzword senza mai comprendere veramente i sistemi sottostanti.\n\nIl metodo di questo canale va nella direzione opposta al culto dell'immagine, scegliendo la massima esposizione attraverso dirette non preparate e implementazioni estemporanee. Le critiche si estendono talvolta anche a incursioni fuori dal seminato tecnico, come le opinioni sulla geopolitica cinese o sulla finanza personale. Sulle modalità di investimento passivo, per esempio, si contesta l'illusione generalizzata secondo cui l'andamento storico recente dell'S&P 500 rappresenti una norma eterna, dimenticando che un orizzonte temporale a vent'anni richiede di reggere periodi di profonda crisi senza cedere al panico.\n\nIn definitiva, pur ammettendo la possibilità di dire sciocchezze o di sbagliare previsioni, la forza del percorso intrapreso risiede nel rifiuto del conformismo accademico. Mettersi davanti alle cose da un punto di vista critico, andando contro l'establishment e reinventando la ruota, apre argini e nuove prospettive per chiunque scelga di fare informatica con autentica passione.",
+   "relevance": 5,
+   "score": 15,
+   "seen_at": "2026-12-20T11:02:57.044379+00:00",
+   "published_at": "2026-12-19T00:00:00+00:00",
+   "batch_at": "2026-12-20T11:01:30.379971+00:00"
   },
   {
    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
