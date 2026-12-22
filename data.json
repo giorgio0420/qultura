@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-22T15:16:04.149940+00:00",
+ "generated_at": "2026-12-22T16:36:17.500488+00:00",
  "items": [
+  {
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "subtitle": "Bypassing vector embeddings for privacy-first topic trees",
+   "original_title": "Embedding-free topic discovery in Google Shopping",
+   "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "source": "Google Research",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Google Shopping has deployed a new framework called the Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine to map shopper intent across millions of queries. Traditional analytics systems relied on frequency thresholds that discarded long, unique search strings and failed to group semantic concepts. Rather than projecting text into geometric points via dense vector embeddings, this approach operates entirely within the discrete text domain using large language models coupled with formal differential privacy guarantees.\n\nThe algorithm bypasses continuous vector space through recursive discrete operations built on three atomic primitives: abstraction, synthesis, and assignment. By applying these recursively, the system builds an interpretable, top-down topic tree without ever computing a vector distance. Differential privacy is integrated directly into the discrete synthesis stage by aggregating extracted semantic keywords into a frequency histogram, applying private partition selection, and generating a provably safe taxonomy schema that consumes zero additional privacy budget during subsequent query classification.\n\nDeploying the framework across hundreds of retail categories required pairing the semantic depth of LLM-synthesized taxonomies with lightweight distilled classifiers to handle the full query volume at low latency. An automated LLM auditor scans all generated taxonomy nodes to ensure they comply with brand safety and legal policies before merchants ever see the aggregated intent distributions.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-22T16:37:25.344386+00:00",
+   "published_at": "2026-12-22T15:57:40+00:00",
+   "batch_at": "2026-12-22T16:36:17.500488+00:00"
+  },
   {
    "title": "iPhone infetti via web: il caso Lavazza e i pericoli nascosti nei siti",
    "subtitle": "Basta una visita per infettare l'iPhone se il sistema non è aggiornato.",
@@ -16,6 +32,22 @@
    "seen_at": "2026-12-22T15:16:41.100795+00:00",
    "published_at": "2026-12-22T15:00:53+00:00",
    "batch_at": "2026-12-22T15:16:04.149940+00:00"
+  },
+  {
+   "title": "Agentic AI for NTN Design",
+   "subtitle": "Generative AI responds, but agentic systems plan, code, and test autonomously.",
+   "original_title": "Agentic AI for NTN Design",
+   "link": "https://www.youtube.com/watch?v=AeUz_EHAVAA",
+   "source": "MATLAB",
+   "category": "ai",
+   "kind": "yt",
+   "lang": "en",
+   "summary": "While traditional generative models operate on a simple call-and-response loop, agentic AI introduces systems that autonomously pursue multi-step goals through reasoning, tool use, and self-correction. Unlike single-turn prompts, an agent can run for hours, writing and testing code, remembering past mistakes, and executing tasks without human intervention.\n\nThis autonomous workflow maps directly onto complex engineering challenges, such as designing a 5G-compliant non-terrestrial network link with transmit and receive beamforming. By constraining the agent's context and employing test-driven development, engineers can guide the system to handle satellite dynamics, visibility windows, and path loss calculations from scratch.\n\nUsing a free MATLAB Agentic Toolkit on GitHub, the AI decomposes the scenario into detailed implementation and test plans before generating simulations. The resulting pipeline maps everything from satellite trajectories to aggregate throughput, even producing unprompted diagnostic visualizations like amplifier characteristics and constellation diagrams.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-22T16:36:34.534364+00:00",
+   "published_at": "2026-12-22T14:14:48+00:00",
+   "batch_at": "2026-12-22T16:36:17.500488+00:00"
   },
   {
    "title": "Bringing real-time security oversight to AI agents",
@@ -146,6 +178,22 @@
    "batch_at": "2026-12-22T11:13:32.343837+00:00"
   },
   {
+   "title": "Il trionfo della precisione e il crollo dei giganti",
+   "subtitle": "Sarin domina Nakamura e Sindarov sorprende Alireza",
+   "original_title": "Due match imperdibili: Nakamura vs Nihal & Firouzja vs Sindarov🔥| SCC XI",
+   "link": "https://www.youtube.com/watch?v=cKPFHZFq7BE",
+   "source": "Chess.com Italiano",
+   "category": "scacchi",
+   "kind": "yt",
+   "lang": "it",
+   "summary": "La quiete e l'irruenza si scontrano nei quarti di finale dello Speed Chess Championship, dove i pronostici della vigilia vengono letteralmente ribaltati. Da un lado, Nihal Sarin mette in scena una lezione magistrale di resistenza e precisione contro un Hikaru Nakamura visibilmente in difficoltà, incapace di trovare il bandolo della matassa di fronte a un avversario che non molla un singolo centimetro. L'indiano, con una freddezza glaciale e un gioco dinamico, si impone con un netto e inaspettato vantaggio fin dalle prime fasi, riducendo una leggenda del rapido e del blitz a un'agonia di errori e disperazione.\n\nLa giornata riserva altre clamorose sorprese con l'esordio del match tra Alireza Firouzja e l'attuale campione del mondo Nodirbek Sindarov. Quest'ultimo, fresco della preparazione per il match iridato, sfoggia una freschezza tattica e una preparazione teorica impressionante che spiazza il fuoriclasse francese. Nonostante un inizio in salita e un vantaggio iniziale buttato al vento, Sindarov riesce a ribaltare la prima partita grazie a un finale rocambolesco di cavalli e pedoni passati, dimostrando di possedere non solo una concretezza ferrea ma anche le armi giuste per dominare sui palcoscenici più rapidi.\n\nTra colpi di scena, mouse slip e difese disperate, lo spettacolo scacchistico online si conferma spietato con chi perde il filo dell'adrenalina. Mentre i grandi favoriti annaspano sotto i colpi di una nuova generazione affamata e cinica, il torneo perde pezzi da novanta storici come Nakamura, aprendo la strada a semifinali e finali che promettono scintille sia a Londra che sulle piattaforme digitali.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-12-22T16:39:27.370203+00:00",
+   "published_at": "2026-12-21T22:13:43+00:00",
+   "batch_at": "2026-12-22T16:36:17.500488+00:00"
+  },
+  {
    "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
    "subtitle": "Global engineering fair bypasses borders with 27-hour runtime",
    "original_title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
@@ -256,6 +304,22 @@
    "seen_at": "2026-12-21T16:39:40.629516+00:00",
    "published_at": "2026-12-21T14:42:01+00:00",
    "batch_at": "2026-12-21T16:35:13.246553+00:00"
+  },
+  {
+   "title": "Configure MATLAB Projects with matlab.toml",
+   "subtitle": "Say goodbye to custom setup scripts and hello to text-based configuration.",
+   "original_title": "Configure MATLAB Projects with matlab.toml",
+   "link": "https://www.youtube.com/watch?v=oigJZIlGGwc",
+   "source": "MATLAB",
+   "category": "ai",
+   "kind": "yt",
+   "lang": "en",
+   "summary": "MATLAB and Simulink projects have traditionally relied on custom setup scripts to manage paths and dependencies across multiple folders, resulting in inconsistent project environments.\n\nStarting in R2026b, a single human-readable matlab.toml file can specify path folders, test locations, package dependencies, and reference projects.\n\nBecause the configuration is stored as plain text, engineers can easily review, compare, and merge settings using source control to seamlessly reproduce environments for teammates and CI workflows.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-22T16:36:39.740922+00:00",
+   "published_at": "2026-12-21T14:14:57+00:00",
+   "batch_at": "2026-12-22T16:36:17.500488+00:00"
   },
   {
    "title": "Companies Race to Make Their Cochlear Implants Invisible",
@@ -4594,54 +4658,6 @@
    "batch_at": "2026-12-08T19:42:27.441954+00:00"
   },
   {
-   "title": "Trionfo Roma in Youth League, il Napoli saluta la coppa",
-   "subtitle": "I giallorossi superano lo Sporting 2-0, mentre gli azzurri capitolano ancora contro il Bruges.",
-   "original_title": "Youth League: la Roma batte anche lo Sporting, Napoli eliminato",
-   "link": "https://www.corrieredellosport.it/news/calcio/champions-league/youth-league/2026/12/08-153145076/youth_league_la_roma_batte_anche_lo_sporting_napoli_eliminato/",
-   "source": "Corriere dello Sport",
-   "category": "calcio",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "La Roma Primavera di Mattia Scala chiude la League Phase con una prova di forza al Tre Fontane, liquidando lo Sporting Lisbona per due a zero grazie alle reti di Teixeira Falcetta e Paratici. Chiusa la pratica con tredici punti in classifica, i giallorossi attendono ora il sorteggio dell'undici dicembre per scoprire il proprio destino nei sedicesimi di finale, con l'obiettivo di rientrare tra le prime sei della classe per assicurarsi il fattore campo.\n\nPercorso ben diverso per il Napoli di Antonio Nocerino, che dice addio alla competizione continentale incassando la quinta sconfitta in sei gare. I giovani partenopei cedono a Cercola per due a zero sotto i colpi di Van Britsom e Da Silva, sancendo un epilogo amaro per la loro avventura europea.",
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-12-08T16:33:48.517486+00:00",
-   "published_at": "2026-12-08T15:35:13+00:00",
-   "batch_at": "2026-12-08T16:31:36.052763+00:00"
-  },
-  {
-   "title": "Chicago Marathon Applications Skyrocket to 350,000",
-   "subtitle": "Getting a bib for the Windy City just became an extreme sport.",
-   "original_title": "2027 Chicago Marathon Applications Skyrocket to a Record-Breaking 350,000",
-   "link": "https://www.runnersworld.com/news/a74639686/chicago-marathon-applications-record-2027/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "More than 350,000 runners applied for the 2027 Chicago Marathon, obliterating the previous year's record of 200,000 and turning an already cutthroat lottery into a severe bottleneck. The madness is part of a broader endurance stampede, joining New York's one-percent lottery acceptance rates and London's staggering 1.3 million applicants.\n\nBeyond the starting line scramble, participants in the recent race managed to raise $59.4 million for 242 charities, shattering the previous fundraising mark by roughly $12 million. For those who struck out in the drawing, the remaining paths to the October 10 starting blocks require getting creative, including raising at least $2,500 through the official charity program.",
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-12-08T15:20:39.364648+00:00",
-   "published_at": "2026-12-08T15:00:18+00:00",
-   "batch_at": "2026-12-08T15:18:43.456774+00:00"
-  },
-  {
-   "title": "How to Estimate Your VO2 Max—Right at Home",
-   "subtitle": "Skip the lab and test your aerobic engine with math, sweat, and a stopwatch.",
-   "original_title": "How to Estimate Your VO2 Max—Right at Home",
-   "link": "https://www.runnersworld.com/training/a74639609/how-to-estimate-vo2-max-yourself/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "While laboratory VO2 max testing involving a treadmill, a mask, and a metabolic cart remains the gold standard for measuring cardiovascular fitness, it is often neither cheap nor accessible. Yet this biometric, hailed by the American Heart Association as a vital sign and \"the strongest predictor of cardiovascular and all-cause mortality,\" does not strictly require clinical hardware to estimate. Instead of fixating on a single lab-certified number, runners can gauge the size of their aerobic engine using accessible field protocols.\n\nThe simplest option is the 1960s-era Cooper Test, which requires covering as much distance as possible in twelve minutes on a track or measured route. Alternatively, the Rockport Walk Test uses a brisk one-mile walk combined with body weight, age, and final heart rate, while a third method relies entirely on the ratio between your maximum and resting heart rates.\n\nWhile these DIY calculations and watch algorithms provide a practical way to monitor training progression and establish zones, they demand a grain of salt due to inconsistent pacing and equipment. Ultimately, the trend matters far more than any singular metric. If a workout feels easier and faster after a few weeks of consistent training, you already have information just as valuable as a lab report.",
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-12-08T15:20:51.659570+00:00",
-   "published_at": "2026-12-08T14:23:08+00:00",
-   "batch_at": "2026-12-08T15:18:43.456774+00:00"
-  },
-  {
    "title": "Nano Banana 3",
    "subtitle": "Granular control meets image generation.",
    "original_title": "Nano Banana 3 brings precise creative control to your images",
@@ -4672,54 +4688,6 @@
    "seen_at": "2026-12-09T16:32:06.926306+00:00",
    "published_at": "2026-12-08T14:14:50+00:00",
    "batch_at": "2026-12-09T16:31:33.183290+00:00"
-  },
-  {
-   "title": "Gen Z tra chatbot e amici: chi sceglie cosa quando serve sostegno",
-   "subtitle": "Tra IA e telefonate, la generazione più connessa ridisegna i confini dell'ascolto.",
-   "original_title": "Come stanno cambiando le amicizie in Italia: il 64% della Gen Z parla con l’AI e chiama gli amici",
-   "link": "https://www.geopop.it/come-stanno-cambiando-le-amicizie-in-italia-il-64-della-gen-z-parla-con-lai-e-il-69-vede-gli-amici/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Il sessantaquattro percento della Gen Z usa un chatbot almeno una volta a settimana per compagnia o sostegno, ma nello stesso tempo il settanta percento continua a chiamare un amico nelle giornate difficili. Le due abitudini convivono nello stesso spazio settimanale e aprono una questione su come si scelga a chi raccontare cosa. I dati Istat mostrano che la frequentazione fisica degli amici è in calo dal 1993, ma la comunicazione non si è fermata: si continua a scrivere, spesso con piccoli scambi che l'antropologo Bronisław Malinowski chiamava comunione fàtica.\n\nA differenza di un'amica, che può tardare a rispondere o ricordare i fatti a modo suo, un chatbot offre conversazioni immediatamente tarate sui bisogni e capaci di ridurre la solitudine percepita nell'immediato. Questa disponibilità totale rischia però di cambiare le nostre attese verso i rapporti umani, rendendo forse più pesante il silenzio altrui o modificando il senso dell'attesa.\n\nLe chat con l'intelligenza artificiale possono fare da palestra per mettere in ordine le idee prima di una telefonata, oppure prendere il posto del confronto reale. Resta da capire se questi passaggi entreranno nella storia che due amici costruiscono insieme, considerando che affidarsi a un assistente virtuale significa anche dipendere dalle decisioni di chi gestisce il servizio.",
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-12-08T15:19:22.783215+00:00",
-   "published_at": "2026-12-08T14:00:25+00:00",
-   "batch_at": "2026-12-08T15:18:43.456774+00:00"
-  },
-  {
-   "title": "Rodrigo Mora blindato dalla Roma e lontano dalle sirene del Psg",
-   "subtitle": "Il talento portoghese si gode Gasperini e dribbla le voci di mercato",
-   "original_title": "Rodrigo Mora si tiene stretta la Roma: &quot;Sono molto contento. L'interesse del Psg...&quot;",
-   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/08-153141661/rodrigo_mora_si_tiene_stretta_la_roma_sono_molto_contento_l_interesse_del_psg_/",
-   "source": "Corriere dello Sport",
-   "category": "calcio",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Il talento classe 2007 Rodrigo Mora spegne sul nascere le voci di mercato che lo vorrebbero nel mirino del Paris Saint-Germain. Il gioiello portoghese, impegnato a crescere sotto la guida di Gian Piero Gasperini, liquida i corteggiamenti con ironia: \"Ci scherzo con i miei amici, sembra che ci sia ogni giorno una voce su di me al Psg, ma non ci faccio caso\".\n\nSereno e concentrato sulla sua nuova avventura nella capitale, l'attaccante ribadisce la propria soddisfazione: \"Sono molto contento di questa nuova tappa alla Roma e voglio semplicemente continuare a giocare a calcio\". Il diciannovenne ha anche ripercorso l'addio estivo al Porto, ammettendo che \"sarebbe piaciuto magari andarmene in un modo diverso\", pur lasciando aperta una porta per il futuro: \"chissà, un giorno tornerò\".",
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-12-08T15:20:06.252091+00:00",
-   "published_at": "2026-12-08T12:21:52+00:00",
-   "batch_at": "2026-12-08T15:18:43.456774+00:00"
-  },
-  {
-   "title": "Ho lanciato una startup in sette giorni con gli agenti AI",
-   "subtitle": "Mettere online un prototipo fatto dall'AI richiede un consiglio dei saggi e molta manutenzione.",
-   "original_title": "Ho Lanciato Una Startup in 7 Giorni",
-   "link": "https://www.youtube.com/watch?v=aHCbmCao_1c",
-   "source": "Marco Montemagno (YouTube)",
-   "category": "ai",
-   "kind": "queue",
-   "lang": "it",
-   "summary": "Il prototipo dello strumento di visibilità Geo per motori di intelligenza artificiale è pronto, ma pubblicarlo direttamente è fuori discussione. Gli agenti AI sono molto bravi a fare il lavoro, ma sono molto poco bravi a giudicare il proprio lavoro. Prima di fare qualsiasi mossa, serve un rigoroso fact check incrociato affidato ad altri modelli di frontiera.\n\nIl codice viene esportato da Hostinger, caricato su Google Drive e dato in pasto a un sistema di orchestrazione con Claude Fable 5.2, Astra OpenAI 6.2 e Gemini. Dopo ore di analisi approfondite, il sito viene trasferito su una VPS di Hostinger e integrato nel dominio di Spiegamelo Facile con un design ripulito dai soliti cliché dell'estetica artificiale.\n\nIl servizio viene prezzato a quarantanove euro al mese, una cifra ricorrente che apre inevitabilmente a una serie di problemi infrastrutturali e burocratici. L'audit incrociato individua falle nella sicurezza del server, la gestione dei token gratuiti, l'invio delle email, l'integrazione di Stripe e PayPal, oltre al necessario via libera dello studio legale.\n\nLo strumento non è un esercizio teorico ma un servizio reale pensato per risolvere un problema concreto, lo stesso che l'autore affronta per la propria media company. Nel giro di pochi giorni la prova end-to-end sarà attiva online per verificare se l'esperimento genererà o meno del fatturato reale.",
-   "relevance": 3,
-   "score": 6,
-   "seen_at": "2026-12-08T16:33:38.127989+00:00",
-   "published_at": "2026-12-08T00:00:00+00:00",
-   "batch_at": "2026-12-08T16:31:36.052763+00:00"
   },
   {
    "title": "Un piccolo server DNS scritto a forza di token: il test empirico tra modelli open e di frontiera",
@@ -4754,22 +4722,6 @@
    "batch_at": "2026-12-09T11:04:06.708850+00:00"
   },
   {
-   "title": "La prudenza di Sindarov e il rammarico di Gukesh",
-   "subtitle": "Nell'undicesima partita del Mondiale, la tensione frena lo spettacolo.",
-   "original_title": "Campionato del Mondo di Scacchi - Partita 11 | Salesforce FIDE WC Match 2026",
-   "link": "https://www.youtube.com/watch?v=vGIHpDjmTZI",
-   "source": "Chess.com Italiano",
-   "category": "scacchi",
-   "kind": "yt",
-   "lang": "it",
-   "summary": "L'undicesima partita del Campionato del Mondo di scacchi a Ginevra si apre con una scelta inattesa: Javokhir Sindarov ripropone il cavallo F3 e G3 della quinta partita, ma Gukesh sceglie la solidità della difesa slava con D5 e C6. Nonostante il vantaggio in classifica e la possibilità di gestire, il Grande Maestro uzbeko non sceglie la via più semplice, muovendosi in un impianto flessibile che sorprende inizialmente il team di Gukesh. Il giovane sfidante indiano, costretto a vincere per riaprire il match, mostra tuttavia una buona preparazione iniziale e muove rapidamente, cercando di mantenere la posizione viva e complessa.\n\nLa contesa si accende quando Gukesh spinge con G5, un'iniziativa aggressiva che punta direttamente alla sicurezza del re bianco e che costringe Sindarov a riflettere a lungo. La replica dell'uzbeko è pragmatica quanto originale: chiude il gioco con H3 e sposta il cavallo in E1, innescando una fase strategica complessa basata sulla gestione delle case scure. Gukesh guadagna iniziatva e sembra poter ottenere il controllo della posizione, ma spreca l'occasione decisiva rinunciando a una spinta in C5 che avrebbe potuto creare reali difficoltà all'avversario. Il tempo scorre inesorabile e le imprecisioni si accumulano.\n\nNel finale la tensione psicologica prevale sulla precisione tattica. Sindarov si dimostra ancora una volta maestro nel gestire il vantaggio e nel disinnescare ogni velleità offensiva dell'avversario senza correre rischi superflui. Gukesh, pur generoso nei tentativi di non arrendersi al passivo di due punti, finisce per accontentarsi di una struttura simmetrica che spegne ogni speranza di ribaltare il risultato. La partita scivola inevitabilmente verso la patta, avvicinando l'uzbeko al titolo mondiale con sole tre sfide ancora da disputare.",
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-12-08T16:34:44.397650+00:00",
-   "published_at": "2026-12-07T20:20:07+00:00",
-   "batch_at": "2026-12-08T16:31:14.579215+00:00"
-  },
-  {
    "title": "Sentirsi vivi, sembrando morti",
    "subtitle": "La timidezza patologica, un passato di provincia e il fascino da impostore",
    "original_title": "Sentirsi vivi, sembrando morti",
@@ -4800,22 +4752,6 @@
    "seen_at": "2026-12-22T11:16:24.564366+00:00",
    "published_at": "2026-12-07T00:00:00+00:00",
    "batch_at": "2026-12-22T11:13:32.343837+00:00"
-  },
-  {
-   "title": "La decima mossa che accende il mondiale",
-   "subtitle": "Gukesh sceglie l'attacco contro la difesa russa, mentre Sonis racconta i suoi 2600.",
-   "original_title": "🚨Sindarov in vantaggio di 2 punti sul campione del mondo! | Salesforce FIDE WC Match 2026",
-   "link": "https://www.youtube.com/watch?v=tzPhieUMUXo",
-   "source": "Chess.com Italiano",
-   "category": "scacchi",
-   "kind": "yt",
-   "lang": "it",
-   "summary": "Nella decima partita del match mondiale di Ginevra, Gukesh sceglie il bianco e decide di non accontentarsi di gestire i due punti di svantaggio accumulati contro Javokhir Sindarov. Di fronte alla solida difesa russa del rivale uzbeko, il campione del mondo in carica rompe gli schemi teorici già alla undicesima mossa con una novità inusuale, la donna in E2, un'idea che costringe subito Sindarov a riflettere a lungo e a cercare risposte pratiche sotto pressione.\n\nLa partita si accende presto su binari taglienti, con arrocchi eterogenei e una tensione crescente sui fianchi che costringe entrambi i contendenti a spendere tempo prezioso. Sindarov sceglie di cedere la qualità pur di bloccare il pericoloso alfiere bianco e neutralizzare l'iniziativa, ma Gukesh mantiene il controllo della posizione con mosse precise, offrendo finalmente agli appassionati una prestazione aggressiva e propositiva con il pezzo bianco che finora era mancata nel corso del torneo.\n\nLa diretta ospita anche il grande maestro Francesco Sonis, fresco vincitore dell'US Masters a Saint Louis con una performance oltre i 2700 Elo. Sonis analizza le dinamiche del match e racconta la sua vita negli Stati Uniti tra studio universitario e tornei d'élite, confermando come la determinazione e la gestione della pressione psicologica siano cruciali sia per i giovani talenti in rampa di lancio verso i 2600 sia per chi si gioca la corona mondiale.",
-   "relevance": 4,
-   "score": 4,
-   "seen_at": "2026-12-08T16:35:40.497399+00:00",
-   "published_at": "2026-12-06T19:21:18+00:00",
-   "batch_at": "2026-12-08T16:31:14.579215+00:00"
   },
   {
    "title": "La nona mossa che cambia tutto al Campionato del Mondo",
@@ -4978,20 +4914,20 @@
    "batch_at": "2026-12-08T19:42:27.441954+00:00"
   },
   {
-   "title": "Il design del silenzio contro il rumore dell'epoca",
-   "subtitle": "L'installazione Origin di Zaha Hadid e Audi alla Design Week",
+   "title": "Il design del silenzio contro il rumore dell'accelerazione",
+   "subtitle": "La fatica di vivere sommersi dagli stimoli e la scelta radicale del vuoto",
    "original_title": "In una società dominata dal rumore e dalla velocità, serve tornare all’essenziale",
    "link": "https://thevision.com/innovazione/audi-milan-design-week-2026/",
    "source": "The Vision",
    "category": "mondo",
    "kind": "rss",
    "lang": "it",
-   "summary": "Viviamo immersi in un flusso ininterrotto di stimoli digitali e pubblicitari che ha superato la nostra capacità di filtrarli, generando un sovraccarico sensoriale che intacca la nostra stessa attenzione. La velocità non descrive più soltanto come vanno le cose, ma è diventata la struttura stessa del presente, lasciandoci addosso la sensazione cronica di essere sempre in ritardo. In questo scenario saturo di rumore, Audi ha risposto alla frenesia della Milan Design Week portando nel cortile dell'ex Seminario Arcivescovile l'installazione Origin, progettata da Zaha Hadid Architects. Una struttura scultorea dalle superfici metalliche opache che dialoga con la memoria architettonica del luogo e muta lentamente con il variare della luce.\n\nL'opera incarna la nuova filosofia del marchio basata sul concetto di essenziale, inteso come un rigoroso esercizio di sottrazione matematica che elimina tutto il superfluo. Come ha sottolineato Massimo Frascella, \"in un mondo che diventa ogni giorno più frenetico e complesso, il design deve aiutare le persone a filtrare la confusione, a trovare chiarezza e a riconnettersi con ciò che è essenziale\". Questa priorità progettuale rifiuta l'effetto immediato per puntare a una qualità duratura, un principio applicato su scale diverse anche alla monoposto di Formula 1 R26 e alla nuova RS 5 ibrida plug-in.\n\nIntorno a questa architettura della quiete si è sviluppato un ciclo di incontri pubblici che ha interrogato il futuro della velocità e della tecnica con voci provenienti da mondi diversi. Dal confronto è emerso con chiarezza che la tecnologia non può sostituire l'esperienza umana, come ha sintetizzato Stefano Domenicali ricordando che la velocità tecnologica non può soppiantare l'uomo. Gli ingegneri usano la tecnologia per calcoli sempre più grandi, precisi e veloci, ma la gente vuole sentire l'emozionalità. Uno spazio pensato per rallentare chi lo attraversa diventa così la forma di design più urgente per sottrarci alla tirannia dell'accelerazione.",
+   "summary": "Viviamo in un tempo in cui il flusso degli stimoli non si interrompe mai e la quantità di informazioni disponibili ha superato la nostra capacità di filtrarle. Il risultato è un sovraccarico sensoriale costante che genera una stanchezza profonda, localizzata non nei muscoli ma nel punto esatto in cui si origina l'attenzione. La velocità non è più una qualità del presente ma la sua struttura, una condizione ambientale che ci lascia sempre la sgradevole sensazione di essere in ritardo su qualcosa che si è già spostato.\n\nIn questo scenario saturo di rumore, Audi ha portato alla Milano Design Week l'installazione Origin, firmata da Zaha Hadid Architects. Una struttura scultorea pensata come un'esperienza temporale, un invito a stare fermi abbastanza a lungo per accorgersi di come tutto cambia anche quando non si fa niente. Come ha spiegato il Chief Creative Officer Massimo Frascella, \"in un mondo che diventa ogni giorno più frenetico e complesso, il design deve aiutare le persone a filtrare la confusione, a trovare chiarezza e a riconnettersi con ciò che è essenziale\".\n\nLa ricerca dell'essenziale assomiglia a una sottrazione matematica più che a un'ispirazione estetica, un esercizio di rigore che richiede di eliminare il superfluo per resistere alla tentazione di riempire ogni spazio vuoto. Accanto all'architettura, la stessa filosofia si ritrova nella monoposto R26 di Formula 1 e nella nuova Audi RS 5, prima ibrida plug-in della storia del brand. Nel dibattito generato dagli incontri della rassegna, Stefano Domenicali ha ribadito che la tecnologia serve a calcolare ma non può soppiantare l'uomo, perché la gente vuole sentire l'emozionalità.\n\nRestituire valore allo spazio e al tempo significa costruire sistemi che funzionano dentro l'accelerazione senza esserne travolti. Di fronte alla richiesta costante di essere vigili e performanti, la risposta più necessaria diventa allora quella di sottrarre, offrendo un punto fermo capace di rendere leggibile la complessità invece di aggiungersi ad essa.",
    "relevance": 4,
    "score": 12,
-   "seen_at": "2026-12-08T15:22:10.990300+00:00",
+   "seen_at": "2026-12-22T16:40:20.540623+00:00",
    "published_at": "2026-04-22T16:31:33+00:00",
-   "batch_at": "2026-12-08T15:18:43.456774+00:00"
+   "batch_at": "2026-12-22T16:36:17.500488+00:00"
   },
   {
    "title": "In \"Sirât\", per schivare la morte, bisogna attraversare la vita a occhi chiusi",
