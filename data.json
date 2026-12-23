@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-23T16:33:24.824087+00:00",
+ "generated_at": "2026-12-23T16:36:13.424695+00:00",
  "items": [
   {
    "title": "Transforming raw NMR spectra into precise molecular structures",
-   "subtitle": "Decoding crowded NMR spectra into precise 3D molecules with multi-agent AI.",
+   "subtitle": "Decoding noisy spectra into exact 3D molecules with multi-agent AI",
    "original_title": "Transforming raw NMR spectra into precise molecular structures",
    "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
    "source": "Google Research",
    "category": "ai",
    "kind": "rss",
    "lang": "en",
-   "summary": "Working backward from experimental NMR data to an exact molecular structure is a grueling puzzle where a single formula can map to millions of possibilities. Overlapping peaks and close isomers routinely force chemists to burn valuable instrument time on complex 2D experiments just to tell look-alikes apart.\n\nGoogle Research introduces a scientist-guided AI system that combines rule-based chemistry, 3D machine learning, and an adversarial multi-agent harness. Specialized agent teams test candidate layouts through physics-informed simulators, while independent reviewers stress-test the geometry and chemical viability before final judges weigh in.\n\nOn a brutal 20-problem benchmark, the multi-agent system correctly solved 95% of the molecular structures on its first try and hit 100% within its top three guesses, nearly doubling the single-agent baseline and outperforming frontier models.",
+   "summary": "Working backward from experimental Nuclear Magnetic Resonance data to a molecule's exact structure is a notoriously punishing puzzle. A single molecular formula can map to millions of possible configurations, and overlapping spectral peaks routinely turn analysis into a crowded maze. Direct prediction models that output a structure in a single unverified shot struggle heavily here, as the tiny differences between close isomers are easily masked by prediction errors and signal noise.\n\nTo cut through this friction, a new scientist-guided system combines rule-based chemistry, 3D machine learning, and a multi-agent harness to decode raw spectra without looking up external databases. Automated programming tools continuously check that every proposed molecule follows fundamental geometry, while specialized teams of AI agents run iterative simulation loops using physics principles, cheminformatics, and neural models to score candidate layouts against experimental data.\n\nAn adversarial review team constantly stress-tests these shapes, flagging mismatches and making targeted fixes before chemical-reasoning judges run strict final checks for symmetry and signal overlaps. On a tough 20-problem chemistry benchmark, this agentic pipeline correctly solved 95 percent of the molecular structures on its first try, nearly doubling single-agent baselines and outperforming frontier models while leaving an auditable evidence trail for chemists.",
    "relevance": 4,
    "score": 12,
-   "seen_at": "2026-12-23T16:34:12.453459+00:00",
+   "seen_at": "2026-12-23T16:32:01.813764+00:00",
    "published_at": "2026-12-23T15:21:10+00:00",
-   "batch_at": "2026-12-23T16:33:24.824087+00:00"
+   "batch_at": "2026-12-23T16:31:13.314924+00:00"
   },
   {
    "title": "Nostalgia di quando ci si sposava a cazzo di cane",
@@ -80,6 +80,22 @@
    "seen_at": "2026-12-23T15:08:57.290623+00:00",
    "published_at": "2026-12-23T14:00:00+00:00",
    "batch_at": "2026-12-23T15:07:40.164061+00:00"
+  },
+  {
+   "title": "L'errore da non fare quando sei in vantaggio",
+   "subtitle": "Quando hai un vantaggio materiale, non cercare la rissa: semplifica.",
+   "original_title": "L'errore da non fare quando sei in vantaggio",
+   "link": "https://www.youtube.com/watch?v=GfYGSoKRXC0",
+   "source": "MontyMagnus Scacchi",
+   "category": "scacchi",
+   "kind": "yt",
+   "lang": "it",
+   "summary": "Il mondo degli scacchi corre veloce, segnato dal trionfo del diciannovenne uzbeko Sindarov ai mondiali e dall'addio di Magnus Carlsen ai circuiti tradizionali, tra cadute di stile e nuove scuole che tornano a pensare con la propria testa. Ma mentre i grandi maestri ridisegnano i confini del gioco, sulla scacchiera amatoriale si consumano drammi antichi. Come quando si ha un pedone di vantaggio nell'apertura e, invece di difendere con logica e pazienza, si finisce per complicare la posizione con mosse istintive che invitano il caos.\n\nIl difensore dinamico tende a trasformare tutto con la forza, aprendo linee e sacrificando pezzi anche quando servirebbe l'esatto opposto: spegnere il brio dell'avversario. Di fronte a una minaccia o a uno scacco fastidioso, il riflesso condizionato spinge a muovere il cavallo o l'alfiere senza calcolare le conseguenze sulla diagonale, dimenticando che \"la difesa è un dinamismo al contrario\". Quando il vantaggio è di materiale, la regola aurea impone la calma: bisogna tagliare i rami secchi, cambiare i pezzi pericolosi e manovrare per vie interne anziché invocare la violenza.\n\nL'arte della semplificazione trova il suo manifesto nella storica e indimenticabile partita giocata nel 1929 dal peruviano Esteban Canal, maestro della teoria degli avamposti intesi non come semplice casa per i pezzi, ma come pedoni avanzati da affiancare e sostenere. Con una progressione estetica e inesorabile, Canal ha ridotto il gioco avversario a un cumulo di macerie tattiche culminate in un colpo da ko devastante. Perché alla fine, come dimostrano le lezioni sotto l'albero, la vera classe non sta nel calcolare più veloce, ma nel riconoscere la natura della posizione e piegarla ai propri principi.",
+   "relevance": 4,
+   "score": 4,
+   "seen_at": "2026-12-23T16:33:09.776544+00:00",
+   "published_at": "2026-12-23T13:30:29+00:00",
+   "batch_at": "2026-12-23T16:31:35.026140+00:00"
   },
   {
    "title": "Running the Same Splits in Winter Could Cost You",
@@ -258,20 +274,20 @@
    "batch_at": "2026-12-23T11:09:54.754032+00:00"
   },
   {
-   "title": "Il desiderio di scomparire",
-   "subtitle": "Perché vogliamo cancellarci da tutto e tutti?",
+   "title": "Perché vogliamo sparire da tutto e tutti",
+   "subtitle": "Un viaggio nei nostri desideri di fuga, tra pesi da Atlante e mondi che fanno schifo",
    "original_title": "Voglio sparire e allontanarmi da tutto e tutti",
    "link": "https://www.youtube.com/watch?v=GxSAWeuMy3w",
    "source": "Michele Mezzanotte (YouTube)",
    "category": "filosofia",
    "kind": "queue",
    "lang": "it",
-   "summary": "Il desiderio di scomparire da tutto e da tutti, accarezzato in diverse forme e intensità, non è soltanto una fantasia di morte, ma il segnale di un accumulo di pesi insopportabile. Come Atlante, portiamo sulle spalle il peso del mondo e la maschera sociale che ci siamo imposti, finendo per essere stanchi di essere qualcuno e desiderando di buttare via tutto per ricominciare altrove.\n\nQuesto impulso nasce anche dalla povertà delle relazioni che ci circondano, un impoverimento profondo in cui ci chiediamo drammaticamente \"chi ha bisogno di me?\" e se valga la pena vivere per i legami che abbiamo. A volte diventiamo semplicemente insopportabili a noi stessi a causa dei fallimenti accumulati e non elaborati, desiderando di far sparire errori, delusioni e possibilità mancate.\n\nInfine, la voglia di annullarsi funziona come una difesa protettiva contro un mondo invadente e soffocante, simile alla figura archetipica della grande madre terribile. Quando il contesto economico, sociale e relazionale ci spreme fino all'osso, il desiderio di fuga svela la necessità di una profonda trasformazione interiore per tornare, infine, a desiderare la vita.",
+   "summary": "Il desiderio di sparire non è soltanto un sinonimo di Thanatos o la fantasia di resettare tutto tornando bambini, ma la risposta a un accumulo di fatiche. Come Atlante, portiamo il peso del mondo e la nostra maschera sociale ci schiaccia, privandoci della gioia di vivere perché siamo stanchi di recitare la parte di chi risolve i problemi di tutti.\n\nA volte sogniamo di volatilizzarci per un test relazionale inconscio, per capire «chi dà valore alla mia relazione con l'altro» in un'epoca di legami mordi e fuggi. Altre volte diventiamo insopportabili a noi stessi per via di errori e fallimenti non elaborati, desiderando di cancellare in un sol colpo tutte le delusioni e le possibilità mancate.\n\nIl bisogno di annullamento funge infine da protezione contro un contesto soffocante e rumoroso, simile all'archetipo della grande madre terribile. Quando il mondo intorno ci spreme fino all'osso economicamente ed emotivamente, desiderare di fuggire è l'unica reazione sana, il segnale inequivocabile della necessità di una profonda trasformazione interiore.",
    "relevance": 3,
    "score": 3,
-   "seen_at": "2026-12-23T16:34:43.602220+00:00",
+   "seen_at": "2026-12-23T16:32:43.416363+00:00",
    "published_at": "2026-12-23T00:00:00+00:00",
-   "batch_at": "2026-12-23T16:33:24.824087+00:00"
+   "batch_at": "2026-12-23T16:31:35.026140+00:00"
   },
   {
    "title": "Without a Race Goal, Does Zone 2 Running Really Matter?",
@@ -675,19 +691,19 @@
   },
   {
    "title": "La tosse dei cento giorni",
-   "subtitle": "Perché la pertosse sta tornando e come difendersi",
+   "subtitle": "Perché la pertosse sta tornando a colpire duro?",
    "original_title": "La “tosse con urlo” può durare mesi. Ecco perché la pertosse è detta anche “tosse dei cento giorni”",
    "link": "https://www.youtube.com/watch?v=lP3dSjSYj2c",
    "source": "Geopop (YouTube)",
    "category": "mondo",
    "kind": "queue",
    "lang": "it",
-   "summary": "La pertosse è un'infezione altamente contagiosa causata dal batterio Bordetella pertussis, che attacca le vie aeree e si trasmette tramite le goccioline di saliva di colpi di tosse e starnuti. Se nei bambini piccoli non vaccinati la malattia attraversa tre fasi distinte, da quella catarrale simile a un raffreddore fino al parossismo della 'tosse con urlo' seguita da vomito, negli adolescenti e negli adulti i sintomi possono essere lievi e ingannevoli, trasformando i pazienti inconsapevoli in vettori di contagio.\n\nOltre ai danni meccanici provocati dalla violenza degli attacchi, come fratture costali o rottura di capillari, il rischio maggiore riguarda le complicanze respiratorie, nutrizionali e neurologiche che colpiscono i lattanti nelle prime settimane di vita. La terapia di supporto e gli antibiotici nelle fasi precoci servono soprattutto a proteggere i contatti più vulnerabili, ma lo strumento centrale resta la vaccinazione.\n\nIntrodotto in Italia con l'obbligo fino ai sedici anni tramite il siero esavalente, il vaccino richiede richiami periodici poiché l'immunità scema nel tempo. Nonostante la protezione garantita anche ai neonati tramite la somministrazione in gravidanza, i dati registrano un boom vertiginoso in Europa, schizzata da 0,7 casi ogni centomila abitanti nel 2022 a ben 54,9 nel 2024, un'impennata spinta da una migliore diagnostica e dai vuoti immunitari accumulati durante la pandemia.",
+   "summary": "La pertosse non è un semplice raffreddore che si trascina, ma un'infezione batterica altamente contagiosa causata dalla Bordetella pertussis, capace di colpire le vie aeree e di trasformarsi nella cosiddetta \"tosse dei cento giorni\". Nei bambini non vaccinati sotto i cinque anni la malattia attraversa tre fasi distinte: si comincia con i sintomi blandi della fase catarrale, dove il contagio corre veloce fino a colpire il novanta percento dei contatti familiari, per poi precipitare nella fase parossistica. È qui che arrivano i lunghi e violenti attacchi di tosse notturna, interrotti da quel tipico urlo ispiratorio con cui il malato cerca disperatamente aria.\n\nLa forza meccanica degli accessi e le complicanze respiratorie o neurologiche rendono il batterio particolarmente pericoloso per i lattanti, mentre negli adulti e negli adolescenti i sintomi si fanno più sfumati, trasformando i contagiati in vettori inconsapevoli. La terapia d'urto punta su un'adeguata nutrizione per evitare i pericolosi cali di peso dovuti al vomito e sugli antibiotici somministrati nelle fasi precoci per frenare la trasmissione. Per arginare i danni l'arma fondamentale resta la profilassi, divisa tra i vecchi vaccini a cellula intera e quelli acellulari, che in Italia sono obbligatori fino ai sedici anni attraverso il ciclo primario e i richiami successivi.\n\nIl calo naturale dell'immunità nel tempo e i vuoti lasciati dalla pandemia hanno spinto i dati epidemiologici verso l'alto, passando dai 0,7 casi ogni centomila abitanti del 2022 ai 54,9 registrati nel 2024. Per proteggere i neonati più vulnerabili prima ancora del loro primo vaccino, l'Organizzazione Mondiale della Sanità raccomanda oggi una dose di richiamo anche alle donne durante il secondo o terzo trimestre di gravidanza.",
    "relevance": 3,
    "score": 6,
-   "seen_at": "2026-12-23T16:33:59.948188+00:00",
+   "seen_at": "2026-12-23T16:31:37.296698+00:00",
    "published_at": "2026-12-22T00:00:00+00:00",
-   "batch_at": "2026-12-23T16:33:24.824087+00:00"
+   "batch_at": "2026-12-23T16:31:13.314924+00:00"
   },
   {
    "title": "Il trionfo della precisione e il crollo dei giganti",
