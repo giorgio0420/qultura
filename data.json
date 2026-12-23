@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-23T15:07:40.164061+00:00",
+ "generated_at": "2026-12-23T16:31:13.314924+00:00",
  "items": [
+  {
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "subtitle": "Decoding noisy spectra into exact 3D molecules with multi-agent AI",
+   "original_title": "Transforming raw NMR spectra into precise molecular structures",
+   "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "source": "Google Research",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Working backward from experimental Nuclear Magnetic Resonance data to a molecule's exact structure is a notoriously punishing puzzle. A single molecular formula can map to millions of possible configurations, and overlapping spectral peaks routinely turn analysis into a crowded maze. Direct prediction models that output a structure in a single unverified shot struggle heavily here, as the tiny differences between close isomers are easily masked by prediction errors and signal noise.\n\nTo cut through this friction, a new scientist-guided system combines rule-based chemistry, 3D machine learning, and a multi-agent harness to decode raw spectra without looking up external databases. Automated programming tools continuously check that every proposed molecule follows fundamental geometry, while specialized teams of AI agents run iterative simulation loops using physics principles, cheminformatics, and neural models to score candidate layouts against experimental data.\n\nAn adversarial review team constantly stress-tests these shapes, flagging mismatches and making targeted fixes before chemical-reasoning judges run strict final checks for symmetry and signal overlaps. On a tough 20-problem chemistry benchmark, this agentic pipeline correctly solved 95 percent of the molecular structures on its first try, nearly doubling single-agent baselines and outperforming frontier models while leaving an auditable evidence trail for chemists.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-23T16:32:01.813764+00:00",
+   "published_at": "2026-12-23T15:21:10+00:00",
+   "batch_at": "2026-12-23T16:31:13.314924+00:00"
+  },
   {
    "title": "Nostalgia di quando ci si sposava a cazzo di cane",
    "subtitle": "Un tempo ci si sposava per uno sguardo o per sfinimento. Oggi è un contratto a termine.",
@@ -640,6 +656,22 @@
    "seen_at": "2026-12-23T11:18:03.682243+00:00",
    "published_at": "2026-12-22T00:00:00+00:00",
    "batch_at": "2026-12-23T11:17:22.719177+00:00"
+  },
+  {
+   "title": "La tosse dei cento giorni",
+   "subtitle": "Perché la pertosse sta tornando a colpire duro?",
+   "original_title": "La “tosse con urlo” può durare mesi. Ecco perché la pertosse è detta anche “tosse dei cento giorni”",
+   "link": "https://www.youtube.com/watch?v=lP3dSjSYj2c",
+   "source": "Geopop (YouTube)",
+   "category": "mondo",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "La pertosse non è un semplice raffreddore che si trascina, ma un'infezione batterica altamente contagiosa causata dalla Bordetella pertussis, capace di colpire le vie aeree e di trasformarsi nella cosiddetta \"tosse dei cento giorni\". Nei bambini non vaccinati sotto i cinque anni la malattia attraversa tre fasi distinte: si comincia con i sintomi blandi della fase catarrale, dove il contagio corre veloce fino a colpire il novanta percento dei contatti familiari, per poi precipitare nella fase parossistica. È qui che arrivano i lunghi e violenti attacchi di tosse notturna, interrotti da quel tipico urlo ispiratorio con cui il malato cerca disperatamente aria.\n\nLa forza meccanica degli accessi e le complicanze respiratorie o neurologiche rendono il batterio particolarmente pericoloso per i lattanti, mentre negli adulti e negli adolescenti i sintomi si fanno più sfumati, trasformando i contagiati in vettori inconsapevoli. La terapia d'urto punta su un'adeguata nutrizione per evitare i pericolosi cali di peso dovuti al vomito e sugli antibiotici somministrati nelle fasi precoci per frenare la trasmissione. Per arginare i danni l'arma fondamentale resta la profilassi, divisa tra i vecchi vaccini a cellula intera e quelli acellulari, che in Italia sono obbligatori fino ai sedici anni attraverso il ciclo primario e i richiami successivi.\n\nIl calo naturale dell'immunità nel tempo e i vuoti lasciati dalla pandemia hanno spinto i dati epidemiologici verso l'alto, passando dai 0,7 casi ogni centomila abitanti del 2022 ai 54,9 registrati nel 2024. Per proteggere i neonati più vulnerabili prima ancora del loro primo vaccino, l'Organizzazione Mondiale della Sanità raccomanda oggi una dose di richiamo anche alle donne durante il secondo o terzo trimestre di gravidanza.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-23T16:31:37.296698+00:00",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "batch_at": "2026-12-23T16:31:13.314924+00:00"
   },
   {
    "title": "Il trionfo della precisione e il crollo dei giganti",
