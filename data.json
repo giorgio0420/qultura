@@ -482,6 +482,22 @@
    "batch_at": "2026-12-24T11:01:41.012577+00:00"
   },
   {
+   "title": "AI alle soglie del 2027",
+   "subtitle": "La frontiera dell'intelligenza artificiale si blinda nel vendor lock-in.",
+   "original_title": "AI alle soglie del 2027",
+   "link": "https://www.youtube.com/watch?v=xACLja3FpVI",
+   "source": "antirez (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Le intelligenze artificiali di frontiera non vengono più rilasciate al pubblico con un semplice ritardo di rollout, ma trovano un nuovo assetto di chiusura e difesa. I modelli avanzati servono per fare avanzare la ricerca stessa e per primeggiare nel futuro, spingendo le aziende a barricarsi in ecosistemi blindati che sfruttano la ricerca pubblica e i dati liberamente donati per poi catturarne i frutti in un mercato tutt'altro che libero, riservato a pochi eletti e grandi colossi industriali disposti a pagare cifre enormi per avere un vantaggio competitivo.\n\nAl pubblico e alle aziende vengono concesse versioni commerciali piene di blocchi paranoici, dove un utente rischia il blocco per biohazard persino chiedendo una banalità sulla skincare. Nel frattempo, giganti come Nvidia muovono le pedine sostenendo attori europei come Mistral per fare pressione sui concorrenti americani, mentre l'unica vera speranza per la democratizzazione della tecnologia sembra affidata al divario colmato dai modelli di frontiera cinesi e dai loro ecosistemi indipendenti dai controlli occidentali.\n\nIl cortocircuito si estende alla ricerca scientifica, dove i laboratori privati rivendicano scoperte straordinarie ma negano l'accesso ai modelli di base. Se da un lato è inaccettabile che i ricercatori esterni siano esclusi e resi non competitivi, dall'altro la scoperta autonoma di nuove classi di antibiotici da parte di un'azienda di AI mostra paradossi virtuosi in un settore farmaceutico che storicamente non investe più in questo filone perché poco proficuo.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-24T16:33:29.746145+00:00",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "batch_at": "2026-12-24T16:32:49.410824+00:00"
+  },
+  {
    "title": "Without a Race Goal, Does Zone 2 Running Really Matter?",
    "subtitle": "How to keep stacking aerobic miles when there is no finish line on the calendar.",
    "original_title": "Without a Race Goal, Does Zone 2 Running Really Matter?",
@@ -4431,38 +4447,6 @@
    "score": 9,
    "seen_at": "2026-12-10T16:32:54.160387+00:00",
    "published_at": "2026-12-10T15:36:06+00:00",
-   "batch_at": "2026-12-10T16:31:20.691967+00:00"
-  },
-  {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "subtitle": "Pretraining a 72.6B MoE model on Google Cloud TPUs",
-   "original_title": "Training the next Olmo with Google Cloud TPUs",
-   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "source": "Hugging Face",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "The Allen Institute for Artificial Intelligence has teamed up with Google Cloud to pretrain the next iteration of Olmo, shifting the open-weights recipe to a new hardware and software stack. Using a single slice of 3,072 Cloud TPU v4 chips, the team pushed a mixture-of-experts model through 14 trillion tokens in just 17.8 days, achieving a peak model FLOPS utilization of roughly 30 percent.\n\nThe new 72.6-billion-parameter architecture relies on a sparse layout where only 4.1 billion parameters are active per token, combining Kimi Delta Attention with a 7:1 hybrid attention ratio. Early tests confirm that the resulting model performs on par with or better than Olmo 3 32B while chewing through roughly 70 percent less training compute.\n\nThe pretraining run demanded careful mechanical adjustments along the way. Engineers had to modify the expert routing strategy mid-run after discovering that looking ahead across entire documents created an inference mismatch that crippled performance on short introductory tokens.",
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-12-10T16:32:48.835473+00:00",
-   "published_at": "2026-12-10T15:05:52+00:00",
-   "batch_at": "2026-12-10T16:31:20.691967+00:00"
-  },
-  {
-   "title": "Honoring human rights defenders",
-   "subtitle": "How AI tools intersect with the high-stakes work of human rights defenders",
-   "original_title": "Honoring human rights defenders",
-   "link": "https://openai.com/index/honoring-human-rights-defenders",
-   "source": "OpenAI",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "OpenAI marks Human Rights Day by highlighting how activists, lawyers, and journalists are beginning to deploy artificial intelligence in high-stakes environments. Projects like Justicia Lab's Reclamo AI show how communities can use automated tools to fight wage theft in their own languages, proving that AI can expand the reach of small teams working under intense pressure.\n\nWhile these models help review distant materials, translate languages, and organize evidence, they also introduce severe security risks for defenders protecting sensitive sources. To counter sophisticated cyberattacks and targeted surveillance, organizations must navigate complex data controls, account lockdowns, and restricted defensive tools like Daybreak while pushing back against state-backed harassment campaigns.\n\nBy convening regional roundtables with critics and practitioners, the company attempts to align safety practices with the actual threats activists face on the ground. The ultimate goal is ensuring that technological advances strengthen the ability of human rights defenders to hold power to account rather than giving oppressors new ways to silence them.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-10T16:32:35.558342+00:00",
-   "published_at": "2026-12-10T14:00:00+00:00",
    "batch_at": "2026-12-10T16:31:20.691967+00:00"
   },
   {
