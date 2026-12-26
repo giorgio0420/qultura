@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:01:27.828171+00:00",
+ "generated_at": "2026-12-26T11:02:54.252029+00:00",
  "items": [
   {
    "title": "La Roma punta Dorgu: quel retroscena con la maglia di Dybala",
@@ -32,6 +32,22 @@
    "seen_at": "2026-12-26T10:53:41.608813+00:00",
    "published_at": "2026-12-26T07:24:02+00:00",
    "batch_at": "2026-12-26T10:52:53.621408+00:00"
+  },
+  {
+   "title": "Il caso J.K. Rowling: si può ancora amare Harry Potter?",
+   "subtitle": "La parabola di J.K. Rowling, da eroina del riscatto a icona di un fandom lacerato",
+   "original_title": "Il caso J.K. Rowling: si può ancora amare Harry Potter?",
+   "link": "https://www.youtube.com/watch?v=mmBDV6rnquk",
+   "source": "Will Media",
+   "category": "mondo",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Mentre la HBO lancia la nuova serie di Harry Potter, la saga fantasy più amata di sempre continua a fare i conti con la metamorfosi pubblica della sua creatrice. J.K. Rowling, un tempo celebrata come la madre single salvata dalla scrittura e autrice di una storia fondata sull'empatia per gli esclusi, è diventata una delle voci più polarizzanti del dibattito contemporaneo sui diritti trans. La frattura si è consumata sui social e nelle aule di tribunale, trasformando un universo narrativo nato per far sentire le persone a proprio agio in un aspro terreno di scontro politico e culturale.\n\nIl punto di svolta risale al dicembre 2019, quando la scrittrice si schiera pubblicamente a favore di Maya Forstater, una ricercatrice licenziata dopo aver sostenuto che il sesso biologico è immutabile. Da quel momento in poi, l'impegno di Rowling non si limita alle dichiarazioni online ma si traduce in atti concreti e finanziamenti: dalla fondazione nel 2022 di Beira's Place, un centro di assistenza per donne sopravvissute ad abusi riservato esclusivamente a persone cisgender, alle donazioni di migliaia di sterline all'organizzazione For Women Scotland. Questa traiettoria culmina nella storica decisione della Corte Suprema britannica dell'aprile 2025, che stabilisce che i termini uomo, donna e sesso all'interno dell'Equality Act si riferiscono unicamente al sesso biologico.\n\nQuesta deriva ha spaccato in due il mondo che ruota attorno a Hogwarts. Da un lato il cast principale dei film, da Daniel Radcliffe a Emma Watson, ha preso le distanze dalle posizioni della scrittrice per sostenere la comunità trans, mentre altri attori come Ralph Fiennes l'hanno difesa dalle minacce ricevute. Dall'altro lato, i fan si muovono tra il boicottaggio e la volontà di scindere l'opera dall'artista. Un dilemma reso complesso non solo dalla dimensione emotiva dei ricordi di milioni di lettori, ma anche da quella economica: il successo commerciale di qualsiasi iterazione di Harry Potter continua a rimpinguare le risorse che la stessa Rowling impiega per sostenere le sue battaglie legali e politiche.",
+   "relevance": 4,
+   "score": 8,
+   "seen_at": "2026-12-26T11:03:44.845884+00:00",
+   "published_at": "2026-12-26T00:00:00+00:00",
+   "batch_at": "2026-12-26T11:02:54.252029+00:00"
   },
   {
    "title": "Is It Ever Too Late for a Run?",
@@ -67,19 +83,19 @@
   },
   {
    "title": "Il piano B dell'AI locale",
-   "subtitle": "Smettetela di paragonarla ai colossi: serve per salvarsi",
+   "subtitle": "Perché i modelli open non servono a risparmiare, ma a difendersi.",
    "original_title": "I pretesti contro l'AI locale",
    "link": "https://www.youtube.com/watch?v=td65_Vmn-R4",
    "source": "antirez (YouTube)",
    "category": "ai",
    "kind": "queue",
    "lang": "it",
-   "summary": "Ridurre il dibattito sull'intelligenza artificiale locale a una gara di prestazioni con i modelli commerciali di frontiera significa non aver capito nulla della questione. L'AI locale non nasce per far risparmiare denaro sull'hardware o per battere i modelli proprietari, che restano inevitabilmente in vantaggio. La sua ragion d'essere è molto più concreta: costruire un piano B di salvaguardia. Se all'inizio questa necessità poteva sembrare prematura, oggi lo scenario è radicalmente cambiato. Da un lato la cybersecurity impone di avere sottomano modelli capaci di difenderci da attacchi che i sistemi commerciali non possono o non vogliono gestire; dall'altro il protezionismo delle aziende di frontiera è diventato soffocante, al punto che Anthropic arriva a cancellare dataset genomici per paura dei rischi legati alle biotecnologie.\n\nPer rendere questo piano B davvero efficace, il movimento open source deve smettere di clonare goffamente le interfacce delle grandi aziende e inventarsi soluzioni da hacker. Il primo fronte è l'ablazione dei modelli, che deve avvenire in tempo reale modificando lo stato nascosto con un semplice tasto, evitando così il danneggiamento tipico dei file GGUF pre-modificati. Il secondo fronte riguarda l'interfaccia utente per la programmazione agentica. Il terminale e le attuali chat app sono insoddisfacenti quando si tratta di fare il manager di un coding agent: serve un'interfaccia grafica separata, con finestre dedicate alla visione d'insieme, piccoli modelli locali che riassumano le lunghe tracce di pensiero senza i riassunti distruttivi dei grandi provider, e la possibilità di chiedere al volo una seconda opinione a un altro modello residente su disco.\n\nTutte queste considerazioni pratiche si scontrano però con un ecosistema mediatico ambiguo, popolato da creator a caccia di sensazionalismo e spinti da interessi commerciali che denigrano l'open source per strizzare l'occhio alle grandi aziende. Il punto non è stabilire l'ovvia superiorità di un modello proprietario, ma capire cosa possiamo fare nei campi in cui quei modelli non si possono usare. La questione centrale non è più la privacy e la profilazione pubblicitaria, ma il rischio reale di vedersi censurati o persino denunciati in base ai mutevoli princìpi etici autoimposti dai giganti della Silicon Valley.",
+   "summary": "Ridurre il dibattito sull'intelligenza artificiale locale a una gara di prestazioni o di risparmio economico significa non aver capito nulla della questione. I modelli open weight sono storicamente in ritardo rispetto a quelli commerciali di frontiera e ammortizzare l'hardware richiede anni. Il vero senso dell'AI locale è avere un piano B di fronte all'aumento dei prezzi, alle restrizioni normative sulla sicurezza e a un protezionismo aziendale che arriva al punto di cancellare dataset genomici per paura di rischi legali. Quando le aziende bloccano la ricerca e i sistemi commerciali iniziano a denunciare gli utenti in base a criteri morali opachi, la sovranità tecnologica non è più un capriccio da hacker ma una necessità difensiva, soprattutto in settori critici come la cybersecurity.\n\nInvece di inseguire goffamente i colossi americani copiandone i prodotti, il movimento dell'AI locale dovrebbe concentrarsi su ciò che sa fare meglio, partendo da interfacce radicalmente ripensate. L'autore contesta la persistenza del terminale e l'inadeguatezza degli attuali coding agent, sostenendo che l'utente debba agire come un product manager o un Linus Torvalds, osservando la big picture, le immagini estratte e i tool chiamati. Per gestire flussi di pensiero complessi senza ricorrere a riassunti distruttivi imposti dai provider, servono finestre dedicate dove modelli più piccoli riassumono la chain of thought. A ciò si aggiungono funzioni cruciali come lo steering in tempo reale dello hidden state per l'ablazione dei modelli e la possibilità di chiedere una seconda opinione a un altro GGUF locale con un solo tasto, superando i limiti dei sistemi a erogazione singola.\n\nLe critiche strumentali all'AI locale arrivano spesso da soggetti ambigui, mossi da interessi commerciali o dalla necessità di rincorrere il sensazionalismo per un pubblico inesperto. Secondo l'autore, la risposta non sta nel dimostrare l'equivalenza con i modelli proprietari, ma nel costruire strumenti production-ready che offrano un valore unico, dagli usi creativi con sampling non standard a interfacce pensate per chi scrive codice. Quando i modelli commerciali diventano imprevedibili e i criteri etici delle aziende si traducono in rischi legali imprevedibili, l'infrastruttura locale resta l'unica via per mantenere il controllo totale sui dati e sui progetti sensibili.",
    "relevance": 4,
    "score": 12,
-   "seen_at": "2026-12-26T11:01:55.783786+00:00",
+   "seen_at": "2026-12-26T11:03:21.793846+00:00",
    "published_at": "2026-12-25T00:00:00+00:00",
-   "batch_at": "2026-12-26T11:01:27.828171+00:00"
+   "batch_at": "2026-12-26T11:02:54.252029+00:00"
   },
   {
    "title": "IEEE Commemorates 150 Years of the Telephone",
