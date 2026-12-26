@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:52:53.621408+00:00",
+ "generated_at": "2026-12-26T11:01:27.828171+00:00",
  "items": [
   {
    "title": "La Roma punta Dorgu: quel retroscena con la maglia di Dybala",
@@ -64,6 +64,22 @@
    "seen_at": "2026-12-25T11:03:04.929376+00:00",
    "published_at": "2026-12-25T09:00:00+00:00",
    "batch_at": "2026-12-25T11:02:27.913268+00:00"
+  },
+  {
+   "title": "Il piano B dell'AI locale",
+   "subtitle": "Smettetela di paragonarla ai colossi: serve per salvarsi",
+   "original_title": "I pretesti contro l'AI locale",
+   "link": "https://www.youtube.com/watch?v=td65_Vmn-R4",
+   "source": "antirez (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Ridurre il dibattito sull'intelligenza artificiale locale a una gara di prestazioni con i modelli commerciali di frontiera significa non aver capito nulla della questione. L'AI locale non nasce per far risparmiare denaro sull'hardware o per battere i modelli proprietari, che restano inevitabilmente in vantaggio. La sua ragion d'essere è molto più concreta: costruire un piano B di salvaguardia. Se all'inizio questa necessità poteva sembrare prematura, oggi lo scenario è radicalmente cambiato. Da un lato la cybersecurity impone di avere sottomano modelli capaci di difenderci da attacchi che i sistemi commerciali non possono o non vogliono gestire; dall'altro il protezionismo delle aziende di frontiera è diventato soffocante, al punto che Anthropic arriva a cancellare dataset genomici per paura dei rischi legati alle biotecnologie.\n\nPer rendere questo piano B davvero efficace, il movimento open source deve smettere di clonare goffamente le interfacce delle grandi aziende e inventarsi soluzioni da hacker. Il primo fronte è l'ablazione dei modelli, che deve avvenire in tempo reale modificando lo stato nascosto con un semplice tasto, evitando così il danneggiamento tipico dei file GGUF pre-modificati. Il secondo fronte riguarda l'interfaccia utente per la programmazione agentica. Il terminale e le attuali chat app sono insoddisfacenti quando si tratta di fare il manager di un coding agent: serve un'interfaccia grafica separata, con finestre dedicate alla visione d'insieme, piccoli modelli locali che riassumano le lunghe tracce di pensiero senza i riassunti distruttivi dei grandi provider, e la possibilità di chiedere al volo una seconda opinione a un altro modello residente su disco.\n\nTutte queste considerazioni pratiche si scontrano però con un ecosistema mediatico ambiguo, popolato da creator a caccia di sensazionalismo e spinti da interessi commerciali che denigrano l'open source per strizzare l'occhio alle grandi aziende. Il punto non è stabilire l'ovvia superiorità di un modello proprietario, ma capire cosa possiamo fare nei campi in cui quei modelli non si possono usare. La questione centrale non è più la privacy e la profilazione pubblicitaria, ma il rischio reale di vedersi censurati o persino denunciati in base ai mutevoli princìpi etici autoimposti dai giganti della Silicon Valley.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-26T11:01:55.783786+00:00",
+   "published_at": "2026-12-25T00:00:00+00:00",
+   "batch_at": "2026-12-26T11:01:27.828171+00:00"
   },
   {
    "title": "IEEE Commemorates 150 Years of the Telephone",
