@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-26T16:36:42.959679+00:00",
+ "generated_at": "2026-12-27T11:00:42.772455+00:00",
  "items": [
+  {
+   "title": "Oltre la chat: cosa fanno davvero gli agenti AI",
+   "subtitle": "ChatGPT, Claude e Gemini alla prova dell'autonomia operativa.",
+   "original_title": "ChatGPT, Claude o Gemini, il confronto tra le migliori AI: come funzionano e quali usare",
+   "link": "https://www.geopop.it/chatgpt-claude-o-gemini-il-confronto-tra-le-migliori-ai-come-funzionano-e-quali-usare/",
+   "source": "Geopop",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Il confine tra un chatbot e un agente di intelligenza artificiale non sta nella capacità di scrivere un'e-mail o leggere un PDF, ma nella coordinazione di più passaggi per raggiungere un obiettivo. Mentre il primo produce una risposta a una singola richiesta, il secondo pianifica, sceglie gli strumenti, naviga sul web e controlla i risultati, modificando il procedimento se incontra un ostacolo.\n\nI principali attori sul mercato offrono soluzioni dedicate a questo scopo con filosofie e limiti differenti. ChatGPT punta sulle funzioni Work integrate nel cloud e nel desktop, Claude propone Cowork per l'automazione dei documenti, mentre Google affida a Gemini Task la gestione dei servizi di Workspace, pur con limitazioni geografiche che escludono l'Italia. Microsoft si muove dentro l'ecosistema 365 e Perplexity spazia dal browser Comet fino ai progetti complessi di Computer.\n\nL'uso pratico non richiede programmazione ma prompt mirati, come un confronto tra prodotti che eviti però gli acquisti automatici. Questa autonomia porta con sé rischi concreti che vanno ben oltre l'errore interpretativo: dalla divulgazione di dati riservati alla minaccia della prompt injection, dove istruzioni nascoste in pagine web possono manipolare l'agente spingendolo a compiere azioni non richieste.\n\nLa difesa migliore resta la prudenza preventiva. Concedere solo i permessi indispensabili, evitare la condivisione di dati superflui e verificare sempre ogni operazione prima dell'approvazione finale sono passaggi obbligati per governare strumenti tanto potenti quanto bisognosi di guinzagli stretti.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-27T11:00:50.448180+00:00",
+   "published_at": "2026-12-27T10:00:17+00:00",
+   "batch_at": "2026-12-27T11:00:42.772455+00:00"
+  },
+  {
+   "title": "Il crollo della Roma e il consiglio di Mancini",
+   "subtitle": "Nel cuore dei giallorossi, l'ex tacco di Dio critica la squadra: serve Estevao.",
+   "original_title": "Mancini sicuro: &quot;Estevao perfetto per Gasperini&quot;. Poi analizza il momento della Roma&nbsp;",
+   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/27-153532601/mancini_sicuro_estevao_perfetto_per_gasperini_poi_analizza_il_momento_della_roma/",
+   "source": "Corriere dello Sport",
+   "category": "calcio",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Amantino Mancini non fa sconti alla Roma dopo la tripletta di sconfitte contro Bologna, Lazio e Juventus, diagnosticando una crisi soprattutto psicologica e di stanchezza. L'ex attaccante brasiliano contesta apertamente l'atteggiamento spento visto nel derby, ricordando che una stracittadina «non si deve giocare, si deve vincere e basta», e chiede di ritrovare immediatamente la velocità, la solidità e la ferocia della vera squadra di Gasperini.\n\nPer raddrizzare la stagione e inseguire ancora il sogno scudetto, la Roma ha bisogno di ritrovare i suoi uomini chiave come Dybala e di attingere al mercato di gennaio. Il nome ideale per l'attacco giallorosso, secondo Mancini, sarebbe quello di Estevão del Chelsea: «È un ragazzo che sta avendo qualche difficoltà a trovare spazio nel Chelsea, ma ha tutte le caratteristiche che cerca Gasperini. Fa la differenza, nel calcio della Roma sarebbe decisivo».",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-27T11:01:13.926982+00:00",
+   "published_at": "2026-12-27T09:15:10+00:00",
+   "batch_at": "2026-12-27T11:00:42.772455+00:00"
+  },
+  {
+   "title": "The Absolute Best Workout to Train for a 10K",
+   "subtitle": "Coach Greg McMillan’s blueprint for mastering the ten-kilometer distance.",
+   "original_title": "The Absolute Best Workout to Train for a 10K",
+   "link": "https://www.runnersworld.com/advanced/a74794464/10k-workout-training-plan/",
+   "source": "Runner's World",
+   "category": "running",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "The 10K occupies a sweet spot for runners who want a genuine challenge without the punishing commitment of a marathon. Running coach Greg McMillan points to a single, brutal session as the ultimate preparation for the distance: three 2-mile repeats at goal pace, executed nine to twelve days before the race.\n\nBecause the final session is punishing, runners must build up to it over weeks using a sequence of mile and 2-mile repeats. This progression callouses the body to the physical and mental stress of the pace, while in-between weeks utilize 5K-effort repeats and tempo runs to make the target speed feel easier.\n\nTreat the peak workout as a dry run for race day by matching your fueling, gear, and timing to the actual event. If you can complete the three repeats, McMillan promises, \"you will achieve your goal time. Period.\"",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-27T11:01:22.812422+00:00",
+   "published_at": "2026-12-26T20:13:18+00:00",
+   "batch_at": "2026-12-27T11:00:42.772455+00:00"
+  },
   {
    "title": "Il retroscena di Istanbul: Oosterwolde e il patto di gennaio con la Roma",
    "subtitle": "Un abbraccio turco e un prestito con diritto di riscatto per Trigoria.",
@@ -3984,22 +4032,6 @@
    "seen_at": "2026-12-14T11:05:27.484967+00:00",
    "published_at": "2026-12-13T00:00:00+00:00",
    "batch_at": "2026-12-14T11:04:02.841804+00:00"
-  },
-  {
-   "title": "Il cervello dei cieli europei firmato Renzo Piano",
-   "subtitle": "Nuova sede per l'Eurocontrol Innovation Hub nel polo di Paris-Saclay",
-   "original_title": "Il cervello dei cieli europei: com’è fatto l’Eurocontrol Innovation Hub da 9.000 m² firmato Renzo Piano",
-   "link": "https://www.geopop.it/il-cervello-dei-cieli-europei-come-fatto-leurocontrol-innovation-hub-da-9-000-m%c2%b2-firmato-renzo-piano/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "L'Eurocontrol Innovation Hub si sposta da Brétigny-sur-Orge a Paris-Saclay, insediandosi in una nuova struttura da 9.000 metri quadri progettata dal Renzo Piano Building Workshop. Con un investimento massimo di 51,1 milioni di euro e una consegna prevista per l'estate del 2028, il polo ospiterà quarantadue Stati membri per testare l'integrazione dei droni, la mobilità aerea urbana e i sistemi di gestione dello spazio aereo continentale.\n\nIl progetto adotta una struttura ibrida legno-calcestruzzo per coniugare le esigenze tecniche dei simulatori di volo con la riduzione dei consumi. L'ala degli uffici sfrutta una sovrastruttura leggera in legno lamellare e pannelli CLT per stoccare carbonio, mentre le sale test ad alta complessità impiantistica si affidano al calcestruzzo armato con solai alveolari per sostenere i carichi e garantire l'isolamento.\n\nLa concentrazione di università, industrie aerospaziali e fornitori di servizi di navigazione in un unico spazio punta a ridurre i costi operativi e ad accelerare la commercializzazione delle tecnologie per i velivoli senza pilota. La strategia di sostenibilità si completa con schermature solari fisse, ventilazione naturale tramite effetto camino e un giardino alberato per mitigare l'effetto isola di calore urbana.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-12T19:26:00.279197+00:00",
-   "published_at": "2026-12-12T17:30:23+00:00",
-   "batch_at": "2026-12-12T19:25:31.964586+00:00"
   },
   {
    "title": "L'assuefazione della violenza",
