@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-27T14:45:08.815586+00:00",
+ "generated_at": "2026-12-27T16:30:43.629854+00:00",
  "items": [
+  {
+   "title": "La Roma riprende a Trigoria",
+   "subtitle": "Prova del peso e campo: Gasperini ritrova Wesley ma aspetta Mancini.",
+   "original_title": "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte",
+   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/27-153539689/la_roma_si_ritrova_a_trigoria_prova_del_peso_pranzo_e_allenamento_wesley_ok_mancini_e_molina_a_parte/",
+   "source": "Corriere dello Sport",
+   "category": "calcio",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Le vacanze sono ufficialmente archiviate in casa giallorossa, con il gruppo di nuovo riunito a Trigoria tra la classica prova del peso, il pranzo di squadra e la prima seduta sul campo in vista della ripresa del campionato.\n\nNel mirino c'è la sfida interna contro il Frosinone del 2 gennaio, per la quale Gasperini sorride grazie ai progressi di Wesley e Pellegrini, entrambi tornati a lavorare parzialmente con i compagni dopo i rispettivi infortuni.\n\nTempi più lunghi invece per la difesa: serve pazienza per Mancini, frenato da una lesione alla caviglia, mentre Molina resterà sicuramente ai box per smaltire il guaio al bicipite femorale.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-27T16:31:30.628360+00:00",
+   "published_at": "2026-12-27T14:58:44+00:00",
+   "batch_at": "2026-12-27T16:30:43.629854+00:00"
+  },
+  {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "subtitle": "Google updates Gemini policies to block AI-assisted attacks on internet cryptography.",
+   "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Modern cryptography faces accelerating risks as progress in cryptanalysis combines with artificial intelligence, prompting joint warnings from the NSA, CISA, and the Office of the National Cyber Director to speed up the migration to post-quantum encryption. Following extensive discussions with defenders and the U.S. government, Google is updating its Generative AI Prohibited Use Policy to explicitly ban using its models to reduce the security of widely used cryptographic schemes.\n\nThe company is rolling out new safeguards on its latest Gemini models to prevent users from breaking cryptographic schemes, weakening underlying hardness assumptions, or impacting computational complexity classes. These guardrails are designed to affect only a very specific set of requests, ensuring that developers and academic researchers maintain uninterrupted access for educational study, mathematical proofs, and defensive work such as porting code to post-quantum standards.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-27T16:31:11.641094+00:00",
+   "published_at": "2026-12-27T14:50:31+00:00",
+   "batch_at": "2026-12-27T16:30:43.629854+00:00"
+  },
   {
    "title": "Now’s the Time to Plan Your 2027 Training Calendar. Here’s Structure the Year for Your Best Performances.",
    "subtitle": "Stop running the same week 52 times. Periodize your year instead.",
@@ -98,6 +130,22 @@
    "batch_at": "2026-12-27T11:00:42.772455+00:00"
   },
   {
+   "title": "I Campionati Mondiali Rapid e Blitz 2026",
+   "subtitle": "La prima giornata dei Mondiali a Istanbul tra sfide di vertice e il cammino degli azzurri.",
+   "original_title": "I più forti scacchisti al mondo ai Campionati Mondiali Rapid & Blitz 2026 🏆🔥 | 2026 FWRB",
+   "link": "https://www.youtube.com/watch?v=biHaNDwwvW4",
+   "source": "Chess.com Italiano",
+   "category": "scacchi",
+   "kind": "yt",
+   "lang": "it",
+   "summary": "I Campionati Mondiali Rapid e Blitz 2026 a Istanbul si aprono con il botto e regalano subito una giornata memorabile per i colori azzurri. Lorenzo Lodici, opposto a un gigante come Levon Aronian, firma un capolavoro tattico e posizionale. In una spagnola con la variante secondaria di tre e il successivo, spiazzante B4 dell'americano, l'azzurro naviga con precisione chirurgica nelle complicazioni. Quando Aronian sceglie di semplificare con torre per F8, la posizione precipita: Lodici coglie l'attimo, attiva la donna sulla diagonale e costringe l'avversario all'abbandono dopo una combinazione letale. Anche Luca Moroni parte con il piede giusto, sconfiggendo nettamente il suo avversario in un finale di stampo posizionale con un pezzo in più.\n\nIl torneo entra nel vivo con i grandi favoriti che mantengono le attese ma non senza soffrire. Magnus Carlsen, per la prima volta sotto quota 2800 nel Rapid dopo oltre quindici anni, mostra il suo volto più aggressivo e cinico. Contro Maximovic, il norvegese sacrifica la qualità con b6 per sigillare le case bianche e domina il centro con d5, costringendo il bianco alla resa. Sulla scacchiera accanto, Ian Nepomniachtchi regala una perla assoluta contro Volokitin, sacrificando la donna con una mossa spettacolare che culmina in un matto imparabile. Tra sorprese e conferme, come la sconfitta di Abdusattorov contro Vahab Şanal e la vittoria di Gurdel su Praggnanandhaa, i primi turni confermano che il livello della competizione è altissimo e ogni distrazione costa caro.\n\nLa seconda e la terza giornata del torneo continuano a rimescolare le carte in tavola nelle posizioni di vertice. Lodici, dopo la vittoria d'autore contro Aronian, gestisce con freddezza la pressione contro l'indiano Pranav, trovando una patta preziosissima in un finale complesso dopo una difesa stoica. Luca Moroni invece combatte duramente ma deve cedere il passo a Alexei Sarana in un finale complicato, mentre gli altri azzurri lottano in un tabellone che non concede sconti. Tra i grandi nomi, la Zabit e Nihal Sarin continuano a impressionare per la freschezza e la velocità di gioco, mentre la sala di Istanbul svuota i tavoli lasciando spazio ai bilanci di una prima fase che ha già scritto pagine memorabili.",
+   "relevance": 5,
+   "score": 5,
+   "seen_at": "2026-12-27T16:31:45.631451+00:00",
+   "published_at": "2026-12-26T18:43:02+00:00",
+   "batch_at": "2026-12-27T16:30:43.629854+00:00"
+  },
+  {
    "title": "Il retroscena di Istanbul: Oosterwolde e il patto di gennaio con la Roma",
    "subtitle": "Un abbraccio turco e un prestito con diritto di riscatto per Trigoria.",
    "original_title": "Gasperini e Oosterwolde, il retroscena a Istanbul che spinge il mercato della Roma",
@@ -128,6 +176,22 @@
    "seen_at": "2026-12-26T16:32:50.399600+00:00",
    "published_at": "2026-12-26T15:30:15+00:00",
    "batch_at": "2026-12-26T16:32:41.923461+00:00"
+  },
+  {
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "subtitle": "Analog chips return to tame the data center's staggering power appetite.",
+   "original_title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "link": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "IEEE Spectrum",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Data centers are notorious gluttons for power, largely because traditional GPUs waste immense energy and time shuttling data back and forth across the von Neumann bottleneck. Modern AI has thoroughly outgrown its hardware transport infrastructure, forcing expensive processors to idle for more than half the time on average simply waiting for their data to arrive.\n\nTo escape this congestion, chip designers are reviving analog computation to perform calculations directly inside the computer memory. While historical analog hardware struggled with fuzzy accuracy and vulnerability to temperature variations, companies like Mythic AI and EnCharge are engineering hybrid analog-digital systems to tackle heavy-duty workloads.\n\nBy mating switched capacitors or flash memory with digital logic, these hybrid chips handle neural-network matrix multiplications at a fraction of standard power costs. Although significant hurdles remain in scaling these designs to massive models, innovators are already eyeing the third dimension to finally pull skyrocketing AI energy demands back to earth.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-27T16:30:52.479476+00:00",
+   "published_at": "2026-12-26T15:00:02+00:00",
+   "batch_at": "2026-12-27T16:30:43.629854+00:00"
   },
   {
    "title": "Should Your Easy Run Pace Get Faster as Your Race Times Improve?",
