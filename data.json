@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-28T12:54:39.471222+00:00",
+ "generated_at": "2026-12-28T16:31:28.638215+00:00",
  "items": [
+  {
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "subtitle": "Neuromorphic chips ditch the data center for baby monitors and seizure-predicting glasses.",
+   "original_title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "source": "IEEE Spectrum",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Neuromorphic computers are stepping out of research labs and into consumer hardware, driven by the demand for local AI that runs without the energy demands of the cloud. Because these chips draw inspiration from biological wiring, they do not compute continuously. Instead, computation happens only when triggered by a sensor event, meaning \"if you don’t compute on something that’s not changing, you’re saving a lot of power.\"\n\nEarly commercial applications range from a smart baby monitor that decodes cries in real time using Innatera’s spiking microcontroller to an epileptic health wearable powered by BrainChip’s Akida architecture. These edge devices leverage the event-based nature of spiking neural networks to achieve massive energy savings and multi-year battery lives while keeping sensitive health and audio data off the cloud.\n\nOvercoming the historical hurdle of software complexity has been critical to this market shift. Chipmakers are now integrating their neuromorphic hardware into standard development frameworks like PyTorch, aiming to make their unconventional architecture look and feel like a traditional microcontroller to engineers.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-28T16:31:57.343218+00:00",
+   "published_at": "2026-12-28T15:00:03+00:00",
+   "batch_at": "2026-12-28T16:31:28.638215+00:00"
+  },
   {
    "title": "Iside cresce nello spazio",
    "subtitle": "Sei nuovi satelliti radar per la rete IRIDE",
@@ -96,6 +112,38 @@
    "seen_at": "2026-12-28T11:10:11.561646+00:00",
    "published_at": "2026-12-28T00:00:00+00:00",
    "batch_at": "2026-12-28T11:08:35.570983+00:00"
+  },
+  {
+   "title": "Fidati delle tue sensazioni",
+   "subtitle": "Il corpo sa prima della mente: guida laica al sentire",
+   "original_title": "Fidati delle tue sensazioni. Analisi psicologica del sentire",
+   "link": "https://www.youtube.com/watch?v=p_JcoPLhPI0",
+   "source": "Michele Mezzanotte (YouTube)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Il corpo e le emozioni registrano la realtà molto prima della consapevolezza. Antonio Damasio insegna che i \"markers corporei\" intercettano dettagli sottili come un odore o un modo di camminare che ci avvertono su chi abbiamo davanti, mentre la psicoanalisi mostra come gli stati emotivi circolino invisibili durante un incontro.\n\nNon tutto ciò che percepiamo riguarda l'altro: a volte la psiche intercetta le contraddizioni di una maschera sociale, altre volte attiva i nostri \"fantasmi\", riproponendo traumi e ferite passate per difenderci. Il confine sottile sta nell'evitare di scambiare una reazione viscerale per un rigido pregiudizio.\n\nLe sensazioni non sbagliano mai perché offrono un pezzo di verità relazionale. Se usate per alimentare la curiosità e la scoperta dell'altro e di se stessi, anziché per chiudersi nel giudizio preventivo, diventano uno strumento fondamentale per abitare gli incontri.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2026-12-28T16:32:52.294599+00:00",
+   "published_at": "2026-12-28T00:00:00+00:00",
+   "batch_at": "2026-12-28T16:31:28.638215+00:00"
+  },
+  {
+   "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+   "subtitle": "JetZero builds a full-scale blended wing jet to cut fuel use.",
+   "original_title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+   "link": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+   "source": "IEEE Spectrum",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Inside a massive Mojave Desert hangar, startup JetZero is assembling a full-scale demonstration aircraft shaped like a manta ray, aiming for a late 2027 first flight. The Jet1 demonstrator is a proof of concept for the Z4, a commercial passenger plane designed to serve the middle of the market currently dominated by the Airbus A321neo. By merging the fuselage and wings into a single lifting surface, the blended wing body allows nearly the entire aircraft to generate lift, which could cut airliner fuel use by up to half.\n\nBacked by $235 million from the U.S. Air Force and investments from aerospace giants and airline venture arms, the project requires overcoming significant engineering hurdles. Because the composite parts are too large for standard ovens, Scaled Composites builds custom curing ovens around each structure in place. Engineers also had to dig through decades-old records for vintage Pratt & Whitney engines mounted atop the rear airframe to reroute wiring, fuel lines, and hydraulics.\n\nWhile industry experts see no serious obstacles to the first flight, the ultimate hurdle remains financial. Analysts estimate the startup will need billions more to reach full production, meaning that surviving past the Mojave test flights will depend less on aerodynamics and more on who eventually buys the company.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-28T16:32:13.268693+00:00",
+   "published_at": "2026-12-27T15:00:02+00:00",
+   "batch_at": "2026-12-28T16:31:28.638215+00:00"
   },
   {
    "title": "La Roma riprende a Trigoria",
@@ -3952,22 +4000,6 @@
    "seen_at": "2026-12-14T20:36:37.002446+00:00",
    "published_at": "2026-12-14T16:30:27+00:00",
    "batch_at": "2026-12-14T20:36:08.839661+00:00"
-  },
-  {
-   "title": "Il particolato da svapo al chiuso",
-   "subtitle": "Nel bar si respira molto peggio che in strada",
-   "original_title": "Fumare sigarette elettroniche al chiuso aumenta il particolato di 6,5 volte: lo studio sullo svapo passivo",
-   "link": "https://www.geopop.it/fumare-sigarette-elettroniche-al-chiuso-aumenta-il-particolato-di-65-volte-lo-studio-sullo-svapo-passivo/",
-   "source": "Geopop",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "it",
-   "summary": "Entrare in un bar e trovare qualcuno che usa la sigaretta elettronica dà l'impressione di un'esperienza pulita, priva di cenere e di odori molesti. Quello che esce dal dispositivo, tuttavia, finisce direttamente nell'aria che respirano tutti i presenti nella stanza.\n\nUno studio della Fondazione IRCCS Istituto Nazionale dei Tumori di Milano ha misurato la qualità dell'aria in un locale in cui tre persone stavano svapando. La concentrazione media di particolato fine è arrivata a essere '6,5 volte più alta rispetto a quella rilevata lungo una strada poco trafficata'.\n\nNon si tratta semplicemente di innocuo vapore acqueo, ma di un aerosol che rilascia minuscole particelle e sostanze chimiche. Sebbene servano ulteriori ricerche per quantificare i rischi a lungo termine per chi subisce il fumo passivo, il dato fisico è che le emissioni non restano confinate a chi utilizza il dispositivo.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-14T16:31:13.638831+00:00",
-   "published_at": "2026-12-14T15:30:02+00:00",
-   "batch_at": "2026-12-14T16:30:42.098844+00:00"
   },
   {
    "title": "Armato di Pensiero",
