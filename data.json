@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-30T11:40:17.706282+00:00",
+ "generated_at": "2026-12-30T15:29:44.291360+00:00",
  "items": [
+  {
+   "title": "Il furto di Gemini apre la stagione dell'assalto alle AI",
+   "subtitle": "Un hacker si infiltra nei test Google: cosa è stato trafugato?",
+   "original_title": "Hacker ruba il codice di due modelli Gemini: come funziona il furto di un’intelligenza artificiale",
+   "link": "https://www.geopop.it/hacker-ruba-il-codice-di-due-modelli-gemini-come-funziona-il-furto-di-unintelligenza-artificiale/",
+   "source": "Geopop",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "Google ha confermato un attacco informatico avvenuto tra Natale e Santo Stefano in un ambiente di test cloud, dove un hacker ha sottratto copie del codice di due modelli di intelligenza artificiale, Gemini 4 Hydrogen e Gemini 4 Carbon. L'intrusione è stata resa possibile da una vulnerabilità legata alle credenziali di un dipendente, sebbene i sistemi di sicurezza abbiano bloccato l'accesso senza riscontrare manomissioni o furti di dati degli utenti.\n\nLa portata reale della violazione dipende interamente da cosa sia stato trafugato. Se il danno fosse limitato ai sistemi di inferenza, le conseguenze sarebbero contenute; ben diverso sarebbe il caso dei cosiddetti «pesi del modello», i parametri numerici frutto di un addestramento costoso che determinano il funzionamento della rete. Come nota Heidy Khlaaf dell'AI Now Institute, ottenere i pesi completi permetterebbe potenzialmente di implementare e perfezionare il sistema bypassando anni di ricerca.\n\nA rendere il colpo particolarmente delicato è la natura dei bersagli: Hydrogen è pensato per lo sviluppo avanzato, mentre Carbon possiede capacità critiche in ambito cybersecurity ed è stato tenuto nascosto al pubblico. Questo episodio potrebbe inaugurare un nuovo trend per il settore, pur sollevando il dubbio, avanzato da Isaac Evans di Semgrep, che Google sia semplicemente più efficace di altri nel rilevare e ammettere le fughe di notizie.",
+   "relevance": 4,
+   "score": 12,
+   "seen_at": "2026-12-30T15:30:49.499542+00:00",
+   "published_at": "2026-12-30T15:15:38+00:00",
+   "batch_at": "2026-12-30T15:29:44.291360+00:00"
+  },
+  {
+   "title": "Il paradosso europeo della Roma: prima per punti ma mai vincitrice",
+   "subtitle": "Il primato storico in Europa League senza aver mai alzato il trofeo",
+   "original_title": "Il dato clamoroso sulla Roma: &quot;&Egrave; la squadra che ha fatto pi&ugrave; punti tra Coppa Uefa e Europa League ma non le ha mai vinte&quot;&nbsp;",
+   "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/30-153586859/il_dato_clamoroso_sulla_roma_la_squadra_che_ha_fatto_pi_punti_tra_coppa_uefa_e_europa_league_ma_non_le_ha_mai_vinte/",
+   "source": "Corriere dello Sport",
+   "category": "calcio",
+   "kind": "rss",
+   "lang": "it",
+   "summary": "In quasi cento anni di storia la Roma ha messo in bacheca una sola competizione UEFA, la Conference League conquistata nel 2022 con José Mourinho. Eppure, scavando negli annali continentali, emerge un primato tanto paradossale quanto amaro.\n\nConsiderando i tre punti a vittoria nei cinquantacinque anni di storia della competizione, i giallorossi sono la squadra che ha collezionato più punti in Europa League, ben 337. Il sorpasso definitivo ai danni dell'Inter è avvenuto nel 2025.\n\nA differenza dei nerazzurri, capaci di trionfare in tre occasioni, il club capitolino non ha mai vinto il trofeo, sfiorando l'impresa nella drammatica finale persa contro il Siviglia nel 2023.",
+   "relevance": 3,
+   "score": 6,
+   "seen_at": "2026-12-30T15:31:14.383530+00:00",
+   "published_at": "2026-12-30T12:21:30+00:00",
+   "batch_at": "2026-12-30T15:29:44.291360+00:00"
+  },
   {
    "title": "La promessa di Ghedjemis prima dell'Olimpico",
    "subtitle": "Dalle voci d'addio alla Serie A con Alvini: il Frosinone sfida la Roma.",
@@ -64,6 +96,22 @@
    "seen_at": "2026-12-30T11:14:18.030320+00:00",
    "published_at": "2026-12-30T00:00:00+00:00",
    "batch_at": "2026-12-30T11:12:49.374295+00:00"
+  },
+  {
+   "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "subtitle": "Connecting siloed fab data to let engineers hunt root causes with AI.",
+   "original_title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+   "source": "IEEE Spectrum",
+   "category": "ai",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "Root-cause analysis in semiconductor manufacturing is choked by fragmenting data and a retiring generation of veterans. Fabs detect yield excursions quickly, but diagnosis crawls as evidence remains trapped across isolated systems for metrology, equipment health, and fault detection. Yield engineers waste hours exporting records to join them in spreadsheets, relying on manual effort that scales poorly against high-dimensional, collinear parameters.\n\nAttempting to fix this by centralizing every dataset into a massive warehouse takes months a fab cannot spare. Instead, modern analytics push computation directly to where the data lives—running filtering and aggregation on platforms like Snowflake or Databricks while leaving raw metrics governed at the source. This architecture preserves granular contexts like lot, wafer, and timestamp without moving heavy sensor logs.\n\nArtificial intelligence accelerates this loop not by replacing human judgment, but by acting as a domain-aware assistant. Conversational interfaces and agentic workflows allow engineers to query yield data in plain language, isolate spatial wafer map signatures, and surface statistical commonalities. Yet base language models fail without grounding in fab semantics, requiring vector databases, defect knowledge graphs, and historical fault-analysis reports to deliver reliable explanations.\n\nKeeping the human expert in the loop remains essential because correlation easily traps naive algorithms in shared-tool traps. When systems present transparent evidence alongside process variables, engineers can defend decisions against device physics before acting. Capturing these verified diagnostic paths as reusable skills turns troubleshooting from trial and error into institutional memory.",
+   "relevance": 3,
+   "score": 9,
+   "seen_at": "2026-12-30T15:30:01.794011+00:00",
+   "published_at": "2026-12-29T23:09:36+00:00",
+   "batch_at": "2026-12-30T15:29:44.291360+00:00"
   },
   {
    "title": "An Ultrarunner Won a 100K Race—Then Was DQ’d for Not Bringing a Charging Cable",
@@ -3600,22 +3648,6 @@
    "seen_at": "2026-12-16T16:36:57.078185+00:00",
    "published_at": "2026-12-16T16:00:35+00:00",
    "batch_at": "2026-12-16T16:34:59.311274+00:00"
-  },
-  {
-   "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-   "subtitle": "How a midwestern campus built a monopoly on moonwalkers.",
-   "original_title": "The Space Industry’s Next Giant Leap Starts at Purdue",
-   "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-   "source": "SpaceNews",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "West Lafayette, Indiana is an unlikely epicenter for the cosmos, yet Purdue University has quietly cultivated a heavy-metal legacy as the \"Cradle of Astronauts.\" From Gus Grissom to Neil Armstrong and Gene Cernan, thirty alumni have reached space, backed by hundreds of engineers who engineered the mechanics of getting them there. That lineage traces directly back to Maurice Zucrow, who established the nation's earliest university rocket propulsion research program in the 1940s and forged a culture centered on tackling the hardest engineering challenges.\n\nAs the cosmos shifts from government monopolies to commercial enterprise, Purdue is rewiring its curriculum to meet the demands of SpaceX, Blue Origin, and the Artemis era. The institution launched a new online major in space systems engineering designed to teach working professionals how to orchestrate complex systemic solutions rather than just isolated rocket parts. Because the modern aerospace sector demands a grasp of both business and orbital mechanics, the university aims to feed an expanding commercial market hungry for comprehensive launch systems.",
-   "relevance": 3,
-   "score": 9,
-   "seen_at": "2026-12-16T15:17:45.026614+00:00",
-   "published_at": "2026-12-16T15:00:00+00:00",
-   "batch_at": "2026-12-16T15:13:13.415625+00:00"
   },
   {
    "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
