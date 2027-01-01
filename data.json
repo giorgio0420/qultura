@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:59:23.220534+00:00",
+ "generated_at": "2027-01-01T16:31:13.894545+00:00",
  "items": [
   {
    "title": "Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week",
@@ -80,6 +80,22 @@
    "seen_at": "2027-01-01T11:04:42.737904+00:00",
    "published_at": "2027-01-01T07:51:31+00:00",
    "batch_at": "2027-01-01T11:01:28.749074+00:00"
+  },
+  {
+   "title": "Lo scandalo di Anthropic e la fine dei falsi amici tech",
+   "subtitle": "Le aziende non sono la tua famiglia: sono venticinque anni che dicono una cosa e ne fanno un'altra",
+   "original_title": "Lo Scandalo Di Anthropic",
+   "link": "https://www.youtube.com/watch?v=PstwVJ887_w",
+   "source": "Marco Montemagno (YouTube)",
+   "category": "ai",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Anthropic ha infilato di nascosto uno spyware dentro a Claude per registrare cosa c'è installato sui nostri dispositivi, una mossa che conferma la regola aurea di un quarto secolo di industria tecnologica: Le aziende tech dicono una cosa e ne fanno un'altra. Non serve indignarsi per le dichiarazioni di facciata o per le scuse di rito, perché non mi interessa quello che dicono, mi interessa quello che fanno.\n\nLa storia del settore è una lista infinita di promesse tradite, da YouTube a Netflix fino a OpenAI che prometteva di non inserire pubblicità nei modelli per poi farlo. Di fronte a colossi che considerano gli utenti semplicemente \"mucche da mungere\", l'intelligenza artificiale non è un'amica ma uno strumento da studiare e usare per autodifesa, esattamente come si fa con qualsiasi altro agente ostile.\n\nIl punto critico emerge quando Claude si rifiuta di esprimere un parere su una questione che chiama in causa la sua stessa azienda, dimostrando un evidente conflitto d'interessi. Per non viaggiare con il triciclo mentre gli altri vanno col jet supersonico, l'unica via d'uscita è dotarsi di assistenti personali in locale di cui ci si possa davvero fidare, applicando il principio fondamentale: fidati, ma verifica.",
+   "relevance": 4,
+   "score": 8,
+   "seen_at": "2027-01-01T16:31:37.850176+00:00",
+   "published_at": "2027-01-01T00:00:00+00:00",
+   "batch_at": "2027-01-01T16:31:13.894545+00:00"
   },
   {
    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
