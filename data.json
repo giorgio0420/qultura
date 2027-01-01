@@ -1,6 +1,38 @@
 {
- "generated_at": "2027-01-01T12:24:29.733958+00:00",
+ "generated_at": "2027-01-01T15:59:23.220534+00:00",
  "items": [
+  {
+   "title": "Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week",
+   "subtitle": "Boost your mileage without making every outing longer or harder",
+   "original_title": "Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week",
+   "link": "https://www.runnersworld.com/training/a74812077/how-to-add-running-day/",
+   "source": "Runner's World",
+   "category": "running",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "When looking to increase mileage, the instinct is often to stretch long runs or pile on speed work. A smarter strategy avoids packing more into existing training days, opting instead to add another run to the week to build consistent endurance without concentrating the workload.\n\nBefore expanding the calendar, ensure current fatigue levels and life stress permit it. When adding a fourth or fifth outing, keep the new day short and easy, using a recovery run or a run/walk approach rather than a demanding session.\n\nTo manage the transition, redistribute current mileage across the new frequency rather than increasing the total volume right away. Give the body time to adapt, utilizing step-back weeks and prioritizing sleep and recovery over forced consistency.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2027-01-01T16:00:08.050223+00:00",
+   "published_at": "2027-01-01T14:00:00+00:00",
+   "batch_at": "2027-01-01T15:59:23.220534+00:00"
+  },
+  {
+   "title": "The Half Marathon Training Playbook",
+   "subtitle": "How to run 13.1 miles without letting the training eat your life.",
+   "original_title": "The Best Half Marathon Training Plans for Every Level of Runner",
+   "link": "https://www.runnersworld.com/training/a20843627/half-marathon-training-for-beginners/",
+   "source": "Runner's World",
+   "category": "running",
+   "kind": "rss",
+   "lang": "en",
+   "summary": "The half marathon occupies a sweet spot in endurance racing, demanding genuine commitment without requiring the monastic lifestyle of a full marathon. As former Olympic marathoner Mark Coogan notes, “Just about anyone can do a half marathon with the proper training.” Beginners typically stumble into two traps: overcommitting and nursing avoidable injuries, or undercommitting and suffering through a brutal race day. Finding the balance means building mileage gradually, planning for inevitable life disruptions, and recognizing that an ideal plan spans three to four months.\n\nWeekly volume should scale sensibly, taking newer runners from ten weekly miles up to thirty, while experienced runners peak around forty. The cornerstone of this preparation is the weekly long run at an easy, conversational pace, which builds the necessary endurance week over week. According to Coogan, “If you can run 10 miles, you can run 13 on race day.” Alongside mileage, strength training is non-negotiable for injury prevention and structural durability. Coach Jess Movold recommends two weekly sessions prioritizing full-body movements like squats and deadlifts to build core and lower-body power.\n\nLogistics and fueling require the same disciplined rehearsal as the running itself. Training blocks are the time to test race-day gear, breakfast choices, and carbohydrate intake, ensuring that nothing new is introduced on the morning of the event. As Coogan warns, “Most injuries can be addressed quickly early on, but in order to do that you need to be honest with yourself if something hurts.” Respecting the taper, pacing the early miles conservatively, and executing a sensible nutrition strategy ensure that the final weeks of recovery culminate in a strong, unbroken finish line.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2027-01-01T16:00:19.442910+00:00",
+   "published_at": "2027-01-01T11:35:00+00:00",
+   "batch_at": "2027-01-01T15:59:23.220534+00:00"
+  },
   {
    "title": "Il mistero di Robinio Vaz: pagato 25 milioni, è sparito nel nulla",
    "subtitle": "L'allenatore dell'Hull City furioso: non si vede dal 19 dicembre.",
@@ -3378,22 +3410,6 @@
    "batch_at": "2026-12-18T16:35:57.581543+00:00"
   },
   {
-   "title": "The Standout Running Tech of 2026",
-   "subtitle": "Garmin, Bose and a folding treadmill that actually means business.",
-   "original_title": "The Standout Running Tech of 2026",
-   "link": "https://www.runnersworld.com/gear/a74721071/best-running-tech-2026/",
-   "source": "Runner's World",
-   "category": "running",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Garmin, Apple, and Coros flooded the market with fresh hardware this year, leaning heavily into solar charging rings, thinner health wearables, and recovery tech. Amid the deluge, the Garmin Forerunner 170 Music emerges as the sweet spot for runners, offering an astonishingly accurate GPS, a bright screen, and a battery that runs for a week without fuss.\n\nBose dominates the open-ear headphone space with the Ultra Open 2nd Gen, delivering rich bass and crisp voice quality while sitting so comfortably on the ear that they double as cute daily accessories. Meanwhile, the Coros Pace-killer challenges high-end pricing by packing multi-band GPS and offline mapping into a subscription-free base model that undercuts Garmin by half.\n\nFor recovery, Normatec air compression boots offer an intense, glorious heat-and-massage combo that feels like \"paying someone for a hot stone massage but no one has to actually touch me in a disrobed state.\" On the hardware front, the Kingsmith folding treadmill bucks the trend of weak motors with a surprisingly robust 4.5 CHP engine that packs down to suitcase size.",
-   "relevance": 3,
-   "score": 3,
-   "seen_at": "2026-12-18T14:19:39.232348+00:00",
-   "published_at": "2026-12-18T13:28:48+00:00",
-   "batch_at": "2026-12-18T14:18:33.608871+00:00"
-  },
-  {
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "subtitle": "When AI agents design experiments, do the humans actually know what happened?",
    "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -3440,22 +3456,6 @@
    "seen_at": "2026-12-19T09:57:32.549691+00:00",
    "published_at": "2026-12-18T08:00:00+00:00",
    "batch_at": "2026-12-19T09:55:53.409899+00:00"
-  },
-  {
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "subtitle": "Training a single LoRA adapter across three reasoning levels without losing the plot",
-   "original_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face",
-   "category": "ai",
-   "kind": "rss",
-   "lang": "en",
-   "summary": "Training a single Qwen4-35B-A3B harness adapter across low, high, and xhigh reasoning levels reveals a persistent conflict between brevity and accuracy. Using reinforcement learning inside an agent harness with TRL’s AsyncGRPOTrainer on software engineering tasks, the baseline recipe evaluates the same task simultaneously at all three efforts, averaging their GRPO losses. But as training proceeds, standard group normalization creates unintended feedback loops. When every rollout in a group passes, the constant correctness reward cancels out, turning small efficiency differences into massive advantages and causing high-effort outputs to collapse toward low-effort lengths.\n\nModifications designed to protect accuracy—such as filtering out always-solved tasks, adding token floors, or switching to mean-centered advantages without standard deviation division—successfully preserve solve rates on benchmarks like Terminal-Bench 2.1 and SWE-bench Pro. Yet they also blunt the length penalty, yielding a modest 5 to 7 percent reduction in output tokens. Conversely, the unmodified baseline recipe pushes length down aggressively, slashing output tokens by 19 percent while maintaining competitive solve rates.\n\nEvaluating the checkpoints against end-to-end evaluations rather than relying solely on training curves dictates the final selection. Step 140 strikes the optimal balance, using fewer output tokens and fewer tool calls than the base model across every reasoning level without taking a statistically significant hit to accuracy.",
-   "relevance": 4,
-   "score": 12,
-   "seen_at": "2026-12-18T14:19:07.422717+00:00",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "batch_at": "2026-12-18T14:18:33.608871+00:00"
   },
   {
    "title": "La meccanizzazione del processo scientifico",
@@ -3632,22 +3632,6 @@
    "seen_at": "2026-12-22T11:16:24.564366+00:00",
    "published_at": "2026-12-07T00:00:00+00:00",
    "batch_at": "2026-12-22T11:13:32.343837+00:00"
-  },
-  {
-   "title": "La gelosia è un piccolo Stato di polizia in mutande",
-   "subtitle": "Abbiamo metal detector per le bombe e nessun riparo per un messaggio senza risposta.",
-   "original_title": "Ho Più Paura Di Una Troia Che Del Terrorismo",
-   "link": "https://thedarksalad.it/articoli/ho-piu-paura-di-una-troia-che-del-terrorismo/",
-   "source": "The Dark Salad",
-   "category": "mondo",
-   "kind": "sitemap",
-   "lang": "it",
-   "summary": "Il terrorismo ha l’enorme vantaggio di essere statisticamente improbabile, eppure per combatterlo abbiamo edificato una fortezza di servizi segreti, telecamere e porte blindate. Per la seconda evenienza, quella molto più probabile di ricevere un messaggio con scritto «Possiamo parlare?», disponiamo unicamente di un gin tonic. Le nostre paure umane se ne infischiano delle statistiche: tremano davanti a una notifica, zoomano sul riflesso di un bicchiere nei pixel di una storia Instagram e trasformano gli amici alcolizzati in un Consiglio di Sicurezza delle Nazioni Unite. Come nota l’autore, «la gelosia è una piccola agenzia d’intelligence senza supervisione parlamentare».\n\nInnamorarsi significa consegnare a un altro essere umano un potere sproporzionato, accettando che una delle decisioni più cruciali della propria vita maturi nella testa di qualcuno mentre si sta aggiornando un foglio Excel. Abbiamo sviluppato tecnologie raffinatissime per azzerare l’incertezza economica e domestica, ma affidiamo la nostra stabilità emotiva a un mammifero che potrebbe cambiare idea dopo due Moscow Mule. Da qui nasce la recita: rispondiamo dopo, pubblichiamo foto calcolate, pratichiamo una Mutual Assured Destruction con aperitivo. Il romanticismo ha scoperto la deterrenza e la vendetta sentimentale possiede un PIL.\n\nSotto tutta questa ferraglia scenografica resiste la paura più antica, assai poco dignitosa e tremendamente democratica di essere sostituibili. La libertà individuale è un principio magnifico fino a quando qualcuno che amiamo la esercita contro i nostri interessi, trasformandoci in piccoli dittatori domestici ossessionati dal sapere cosa l'altro pensi. Il terrorismo offre almeno un nemico con un indirizzo e una faccia, mentre l'amore presenta una vulnerabilità zero-day che nessuno potrà mai patchare: l'altra persona può andarsene, e non sarebbe nemmeno un crimine.",
-   "relevance": 5,
-   "score": 15,
-   "seen_at": "2026-12-18T14:21:52.408716+00:00",
-   "published_at": "2026-12-04T00:00:00+00:00",
-   "batch_at": "2026-12-18T14:18:33.608871+00:00"
   },
   {
    "title": "The real AI risk is inside the labs",
