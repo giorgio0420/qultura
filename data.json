@@ -1,37 +1,53 @@
 {
- "generated_at": "2027-01-02T11:01:41.638391+00:00",
+ "generated_at": "2027-01-02T11:03:15.724180+00:00",
  "items": [
   {
-   "title": "The Chain Reaction of a Boston Qualifier",
-   "subtitle": "How Mirthe van Veen fixed her chronic running injuries by training the whole chain.",
+   "title": "Il cobalto e il nichel di Cuba",
+   "subtitle": "La geopolitica delle terre rare dietro gli attacchi all'Avana.",
+   "original_title": "Il cobalto e il nichel di Cuba",
+   "link": "https://www.youtube.com/watch?v=LmaYcR5hwZE",
+   "source": "BarbaSophia (Matteo Saudino)",
+   "category": "filosofia",
+   "kind": "queue",
+   "lang": "it",
+   "summary": "Dietro la retorica della democrazia e la pressione imperialista su Cuba c'è il controllo delle materie prime strategiche per la transizione ecologica e l'intelligenza artificiale. L'attacco statunitense all'isola caraibica trova immediato riscontro nei mercati finanziari, dove il titolo della canadese Sherwood è balzato del settantacinque percento alla Borsa di Toronto grazie alla sua concessione al cinquant percento con lo Stato cubano sui giacimenti di Moa, che custodiscono la quinta riserva mondiale di cobalto.\n\nLa competizione geoeconomica del ventunesimo secolo tra Stati Uniti e Cina si gioca sull'approvvigionamento di cobalto e nichel necessari per batterie e droni. Mentre in Africa e in Indonesia la Cina si è mossa d'anticipo, e l'accesso alla Russia è precluso, Washington punta a mettere le mani sulle risorse cubane rovesciando il regime, replicando una logica predatoria che accomuna le grandi potenze imperialiste e smentisce la narrazione dei paladini della libertà.\n\nIl sogno americano si svela così per quello che è nei territori periferici: un incubo funzionale all'estrazione di ricchezza e al controllo geopolitico, in una continuità spietata tra amministrazioni democratiche e repubblicane che mantengono l'embargo. Di fronte a questo scontro per un mondo unipolare o multipolare, l'Europa resta subalterna e incapace di un reale dissenso, come dimostrano le parole di facciata e la coerenza mancata delle istituzioni italiane.",
+   "relevance": 3,
+   "score": 3,
+   "seen_at": "2027-01-02T11:04:09.312292+00:00",
+   "published_at": "2027-01-02T00:00:00+00:00",
+   "batch_at": "2027-01-02T11:03:15.724180+00:00"
+  },
+  {
+   "title": "Fixing the Chain to Boston",
+   "subtitle": "How one runner traded mileage for foot yoga and hip airplanes to beat chronic injuries.",
    "original_title": "These 6 Running Exercises Helped One Runner Overcome Injury to Qualify for Boston. Here’s How to Try Them for Yourself.",
    "link": "https://www.runnersworld.com/training/a74722227/running-strength-exercises-boston/",
    "source": "Runner's World",
    "category": "running",
    "kind": "rss",
    "lang": "en",
-   "summary": "Mirthe van Veen watched a promising string of marathon personal bests grind to a halt as severe hip pain radiated down to her knees, arches, and heels. Between launching a run club, starting a demanding consulting job, and ramping up her mileage, her body simply revolted under the accumulated stress of life and training. Doctors found no structural damage, diagnosing her instead with an overstressed system and posterior tibial tendinitis born from overpronation and weak feet.\n\nStepping away from running entirely did nothing to heal the pain, leading her to a fascia specialist who diagnosed a fundamental lack of foot strength and stabilization. She learned to abandon the isolated approach of treating only the site of the pain. “There are so many people that have pain in their hip and they go on to strengthen only their hip,” van Veen notes, shifting instead to treating the body as an interconnected kinetic chain.\n\nReturning with a drastically stripped-down schedule of twenty to twenty-five miles a week, cycling, and targeted strength work, she ran the Berlin Marathon pain-free to requalify for Boston. Her turnaround relies on unglamorous, tough movements that build stability from the ground up: toe yoga to wake up dormant ankle stabilizers, Copenhagen planks for adductor control, hip airplanes for single-leg stability, bent-knee calf raises to spare the Achilles, pogo hops for running economy, and Nordic curls for unbreakable hamstrings.",
+   "summary": "Mirthe van Veen’s trajectory from a Munich 5K runner to a sub-3:15 marathoner hit a wall of compounding injuries. Between launching a run club, a full-time consulting job, and heavy training blocks, severe hip pain cascaded into her knees, arches, and heels until she had to drop out of the Berlin Marathon entirely. Physicians found no structural damage, diagnosing instead a system strained by overpronation, weak foot stabilization, and the inevitable compensation patterns of distance running.\n\nA fascia specialist shifted her perspective away from isolated symptom-chasing. “There are so many people that have pain in their hip and they go on to strengthen only their hip,” van Veen notes, adopting a philosophy of treating the entire kinetic chain. She scrapped massive weekly mileage in favor of unglamorous, strength-focused stabilization work every other day, pairing lower run volumes with long cycling tours.\n\nThat rehabilitation protocol—anchored by toe yoga for ankle stability, Copenhagen planks for trunk control, multi-planar hip airplanes, bent-knee calf raises to protect the Achilles and soleus, explosive pogo hops, and hamstring-saving Nordic curls—cleared her path back. Returning to the 2026 Berlin Marathon completely pain-free, she ran a 3:15:24 and punched her ticket back to Boston on a fraction of her previous volume.",
    "relevance": 4,
    "score": 4,
-   "seen_at": "2027-01-02T11:02:22.284884+00:00",
+   "seen_at": "2027-01-02T11:03:58.728448+00:00",
    "published_at": "2027-01-01T17:00:00+00:00",
-   "batch_at": "2027-01-02T11:01:41.638391+00:00"
+   "batch_at": "2027-01-02T11:03:15.724180+00:00"
   },
   {
    "title": "The Trillion-Dollar Dead Heat in R&D Spending",
-   "subtitle": "US and China tie at a trillion in R&D, but the real story is where the money goes.",
+   "subtitle": "US and China tie at a trillion in R&D, but spending type dictates the real return.",
    "original_title": "The Trillion-Dollar Dead Heat in R&D Spending",
    "link": "https://spectrum.ieee.org/rd-spending",
    "source": "IEEE Spectrum",
    "category": "ai",
    "kind": "rss",
    "lang": "en",
-   "summary": "The United States and China are running a neck-and-neck race in research and development, both breaking the one-trillion-dollar mark in 2024. When corrected for purchasing power parity, China spent $859 billion while the US put up $848 billion, based on a multiyear analysis normalizing figures to 2020 US dollars. While these investments heavily influence productivity and GDP, the impact depends entirely on the nature of the work, with benefits often taking decades to materialize or failing to appear at all.\n\nAs a percentage of GDP, the US is outspent by nations like Israel, South Korea, and Taiwan, whose heavy R&D focus fueled their rise into semiconductor powerhouses. Meanwhile, European nations like France lag behind due to massive social welfare commitments, and Italy remains a laggard reliant on traditional sectors like fashion and tourism, having recently been surpassed by Türkiye.\n\nCrucially, a recent Rand Corp. study reveals that while US spending on basic and applied research consistently boosts productivity, development spending—the largest category—tends to have an adverse effect. This divergence occurs because federal development funds are heavily concentrated in defense and space missions, where \"the productivity returns to this type of work may flow only weakly to the economic productivity measures captured in this analysis.\"",
+   "summary": "The United States and China are locked in a near-exact dead heat in research and development, with both economies breaking the one trillion dollar mark in 2024. When corrected for purchasing power parity, China spent 859 billion dollars against the U.S. ante of 848 billion, dwarfing other nations in sheer capital injection even as smaller tech powerhouses like South Korea and Taiwan outspent them relative to GDP.\n\nWhile R&D drives productivity and GDP, the payoff depends entirely on the nature of the work and can take decades to materialize, or fail entirely. A 67-year Rand Corp. analysis reveals a counterintuitive reality for the United States: while basic and applied research consistently boost productivity, heavy development spending has an adverse effect because it is heavily concentrated in defense and space missions where returns “flow only weakly to the economic productivity measures.”",
    "relevance": 4,
    "score": 12,
-   "seen_at": "2027-01-02T11:01:47.420920+00:00",
+   "seen_at": "2027-01-02T11:03:21.492675+00:00",
    "published_at": "2027-01-01T14:00:02+00:00",
-   "batch_at": "2027-01-02T11:01:41.638391+00:00"
+   "batch_at": "2027-01-02T11:03:15.724180+00:00"
   },
   {
    "title": "Want to Run More in 2027? This Simple Schedule Change Adds Miles Without Overloading Your Week",
@@ -130,20 +146,20 @@
    "batch_at": "2027-01-01T16:31:13.894545+00:00"
   },
   {
-   "title": "Dentro la mente e il passo di André, il nuovo incursore del Napoli",
-   "subtitle": "Un box-to-box brasiliano che corre come Fofana e spacca le partite in conduzione.",
+   "title": "Dentro la mente e il passo di André",
+   "subtitle": "Il nuovo centrocampista del Napoli tra strappi fisici e difetti di costruzione.",
    "original_title": "ECCO PERCHÈ IL NAPOLI HA SCELTO ANDRÈ (Nazionale Brasialiano) | Con Immagini e Lavagna Tattica",
    "link": "https://www.youtube.com/watch?v=haTqN_4Mu74",
    "source": "Il Critico Calcistico",
    "category": "calcio",
    "kind": "queue",
    "lang": "it",
-   "summary": "Il Napoli ha acquistato dal Corinthians il ventenne André, centrocampista brasiliano già impiegato da Carlo Ancelotti come mezzala di sinistra contro il Giappone. Nelle sette partite analizzate dal Corinthians alla Nazionale, il giocatore mostra una spiccata tendenza ad agire come incursore puro, disinteressandosi quasi del tutto della fase di costruzione bassa per cercare lo spazio tra le linee.\n\nFisicamente André ricorda Youssouf Fofana, con leve lunghe, falcate ampie e una corsa a skip alto che lo rende esteticamente sgraziato ma devastante sul lungo. Se nel primo controllo e nella gestione della palla da fermo palesa evidenti difficoltà, palla al piede in conduzione cambia volto: sa difendere la sfera col corpo spalle alla porta, eludere la pressione e puntare la porta avversaria con una notevole potenza.\n\nDal punto di vista tattico e difensivo il ragazzo deve ancora crescere molto. Risulta spesso passivo nel giro palla, compassato nel dettare i passaggi in zona luce e in ritardo nei contrasti o nelle uscite sul terzino avversario. Compensa però con un'ottima occupazione dell'area di rigore in fase di rifinitura e con una conclusione di collo secca e tesa, doti che in Serie A, dove la conduzione spacca-partite paga sempre, possono renderlo un'arma preziosa.\n\nIn Italia atterra un prospetto grezzo ma dai tratti moderni, capace di ribaltare il campo con una forza fisica che non passa inosservata. Non è un regista e non ama il palleggio sterile, ma sa come attaccare lo spazio e arrivare al tiro.",
+   "summary": "Il Napoli ha scommesso su André, ventenne brasiliano ex Corinthians e già visto con la Nazionale maggiore di Carlo Ancelotti da titolare contro il Giappone. Nonostante un primo controllo ancora ruvido e una certa tendenza a nascondersi durante la manovra, il ragazzo mostra una falcata e una dinamica di corsa che ricordano da vicino quelle di Fofana. Nelle sette partite analizzate, il centrocampista predilige partire dal centrosinistra per poi accentrarsi, usando indifferentemente entrambi i piedi per orientarsi e calciare forte in porta.\n\nIl suo habitat naturale è la trequarti, dove sa riconoscere lo spazio tra le linee con ottima intelligenza senza palla, buttandosi dentro l'area quando l'azione si sviluppa sugli esterni, come dimostra il gol di testa segnato contro l'Internacional. Quando ha metri di campo davanti, la conduzione palla al piede diventa devastante per rompere le linee avversarie, sfruttando un fisico longilineo che gli permette di eludere i raddoppi avversari con la forza e la progressione sulla lunga distanza.\n\nRestano però limiti evidenti su cui lavorare in Europa. André appare spesso passivo nella fase di costruzione e fin troppo molle nei contrasti e nelle uscite difensive, arrivando spesso in ritardo sul portatore di palla avversario. In Italia servirà una crescita radicale nella gestione del corpo e nella partecipazione attiva al giropalla, ma le basi di un centrocampista box-to-box capace di spaccare le partite in conduzione ci sono tutte.",
    "relevance": 4,
    "score": 8,
-   "seen_at": "2027-01-02T11:02:16.344081+00:00",
+   "seen_at": "2027-01-02T11:03:52.858406+00:00",
    "published_at": "2027-01-01T00:00:00+00:00",
-   "batch_at": "2027-01-02T11:01:41.638391+00:00"
+   "batch_at": "2027-01-02T11:03:15.724180+00:00"
   },
   {
    "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
